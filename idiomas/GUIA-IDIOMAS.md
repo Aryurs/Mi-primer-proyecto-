@@ -62,3 +62,15 @@ AdSense de la dueña y deben declarar su país real.
 4. País real, idioma del canal, «No es contenido para niños» por defecto.
 5. Descripción, enlaces y palabras clave del canal en su idioma.
 6. Revisar todo antes de subir el primer video.
+
+### Nombres e identificadores (propuesta)
+
+| Canal | Nombre | @identificador | Lema del banner |
+|---|---|---|---|
+| Español (existente) | Oraciones Mi Conexión Divina | @OracionesMiConexiónDivina | Unidos en oración |
+| Inglés | Prayers My Divine Connection | @PrayersMyDivineConnection | United in prayer |
+| Portugués (Brasil) | Orações Minha Conexão Divina | @OracoesMinhaConexaoDivina | Unidos em oração |
+
+Identificadores sin tildes ni «ç» para que se escriban fácil en cualquier teclado (máximo 30 caracteres).
+Si alguno está ocupado: @MyDivineConnectionPrayers · @OracoesConexaoDivina.
+La foto de perfil y el banner del canal en español llevan texto en español: hay que hacer versiones traducidas.
