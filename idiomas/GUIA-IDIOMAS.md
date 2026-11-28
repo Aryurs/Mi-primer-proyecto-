@@ -45,3 +45,20 @@ Elegir una por canal y no mezclarlas dentro del mismo video.
 Las mismas fotos de cada video sirven en los tres idiomas. Cambian: la voz, los subtítulos,
 el título de apertura, «Oremos», la portada y la tarjeta final
 (SUBSCRIBE/FOLLOW · INSCREVA-SE/SIGA).
+
+## Decisión (28 de noviembre de 2026)
+
+Se abren **dos canales separados** (inglés y portugués de Brasil) en lugar de subir pistas de audio en otros
+idiomas al canal en español, porque los subtítulos van integrados en la imagen y en un video doblado seguirían
+viéndose en español. Cada canal se monetiza por separado (mismos requisitos); los tres comparten la cuenta de
+AdSense de la dueña y deben declarar su país real.
+
+### Pasos para crearlos (en orden)
+
+0. Seguridad de la cuenta de Google: verificación en dos pasos, teléfono y correo de recuperación, códigos de respaldo.
+1. Decidir nombre, @identificador y descripción de cada canal.
+2. Crear el canal como cuenta de marca desde la computadora (youtube.com → Configuración → Agregar o administrar canales).
+3. Foto de perfil (la misma del canal en español) y banner traducido.
+4. País real, idioma del canal, «No es contenido para niños» por defecto.
+5. Descripción, enlaces y palabras clave del canal en su idioma.
+6. Revisar todo antes de subir el primer video.
