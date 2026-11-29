@@ -1,0 +1,27 @@
+# Dolor crónico · imágenes para el Short y el Reel
+
+Hora: **Protección** (verde azulado). Portada: familia **Horizonte**. Ver `videos/PLAN-SANIDAD.md`.
+Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agujas.
+
+| # | Foto | Entra con | Qué buscar | Buscar |
+|---|---|---|---|---|
+| 1 | calendario | Introducción | Calendario con muchos días tachados, luz baja | `calendar crossed out days` |
+| 2 | bosque | «Bendito y soberano Dios, Padre de amor y de misericordia,» | Bosque de pinos con rayos de luz entre los árboles | `pine forest light rays` |
+| 3 | santa-cena | «…amparados por la sangre de tu Hijo amado, Jesucristo,» | Copa de comunión y pan sobre una mesa de madera | `communion cup bread` |
+| 4 | orando-juntas | «…para interceder por todas aquellas personas…» | Grupo de personas orando juntas con la cabeza inclinada | `women praying together` |
+| 5 | espalda | «…que despiertan cada mañana con molestias en sus cuerpos…» | Persona sentada al borde de la cama tocándose la espalda baja, luz de mañana | `back pain morning bed` |
+| 6 | compresa | «…a pesar de los esfuerzos por encontrar alivio,» | Bolsa de agua caliente o compresa sobre la rodilla o la espalda | `hot water bottle knee` |
+| 7 | arbol-viento | «…continúan enfrentando esta difícil condición.» | Árbol solitario doblado por el viento que sigue en pie | `tree bent by wind` |
+| 8 | manos-artritis | «Padre amado, tú conoces cada padecimiento…» | Manos envejecidas, nudosas, abiertas sobre las rodillas | `old hands arthritis close up` |
+| 9 | sandalias | «…Jesucristo, quien recorrió esta tierra sanando toda enfermedad…» | Sandalias caminando por un sendero polvoriento con luz cálida | `sandals walking dusty path` |
+| 10 | niebla-valle | «Te pedimos que disipes todo dolor que persiste…» | Niebla que se levanta de un valle con el sol saliendo | `fog lifting valley sunrise` |
+| 11 | kintsugi | «Que tu poder restaurador alcance no solo los síntomas, sino también las causas…» | Vasija rota reparada con oro (kintsugi) | `kintsugi bowl gold` |
+| 12 | fisioterapia | «También te pedimos que guíes a los profesionales de la salud…» | Manos de un fisioterapeuta tratando una rodilla o un hombro | `physiotherapist hands knee` |
+| 13 | jaula | «No queremos que los dolores constantes se conviertan en una sentencia…» | Pájaro saliendo de una jaula abierta | `bird flying out of open cage` |
+| 14 | abrazo-tierno | «Padre amado, que tu abrazo tierno y restaurador nos rodee,» | Abrazo de una hija a su madre mayor, luz cálida | `daughter hugging elderly mother` |
+| 15 | mostaza | «…devolviéndonos la capacidad de creer en tus milagros.» | Semillas de mostaza en la palma de la mano (Mateo 17:20) | `mustard seeds in palm` |
+| 16 | camino-montana | «Gracias, Señor, porque tú tienes el control.» | Camino que serpentea entre montañas al amanecer, visto desde arriba | `winding road mountains sunrise` |
+| 17 | horizonte | «En el nombre poderoso de Jesús. Amén.» + llamado final | Horizonte del mar al amanecer en tonos azul verdoso | `sea horizon sunrise teal` |
+
+Portada (exclusiva): persona pequeña de pie en la orilla de un mar en calma mirando el horizonte, tonos azul verdoso.
+`person standing shore calm sea horizon`. Etiqueta: «ORACIÓN POR EL DOLOR CRÓNICO».
