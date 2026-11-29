@@ -79,6 +79,8 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
 
 - **Inglés — creado el 28 nov 2026.** Prayers My Divine Connection · @PrayersMyDivineConnection.
   Foto, banner y descripción publicados. País: Colombia. Palabras clave en inglés. Público: «no creado para niños».
-  Pendiente: verificar el canal con el teléfono (studio → Configuración → Canal → Acceso a funciones), y luego
-  el primer video.
-- **Portugués — pendiente.** Mismos pasos, con perfil-pt.jpg, banner-pt.jpg y la descripción en portugués.
+  Pendiente: el primer video.
+- **Portugués — creado el 29 nov 2026.** Orações Minha Conexão Divina · @OracoesMinhaConexaoDivina.
+  Foto, banner y descripción publicados. País: Colombia. Palabras clave en portugués. Público: «no creado para niños».
+- **Verificación por teléfono:** pendiente en los dos canales nuevos (el número de la dueña ya verificó 2 cuentas
+  este año). No hace falta para subir Shorts. Opciones: esperar un año o usar el número de un familiar de confianza.
