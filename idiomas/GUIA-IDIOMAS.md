@@ -74,3 +74,11 @@ AdSense de la dueña y deben declarar su país real.
 Identificadores sin tildes ni «ç» para que se escriban fácil en cualquier teclado (máximo 30 caracteres).
 Si alguno está ocupado: @MyDivineConnectionPrayers · @OracoesConexaoDivina.
 La foto de perfil y el banner del canal en español llevan texto en español: hay que hacer versiones traducidas.
+
+### Estado
+
+- **Inglés — creado el 28 nov 2026.** Prayers My Divine Connection · @PrayersMyDivineConnection.
+  Foto, banner y descripción publicados. País: Colombia. Palabras clave en inglés. Público: «no creado para niños».
+  Pendiente: verificar el canal con el teléfono (studio → Configuración → Canal → Acceso a funciones), y luego
+  el primer video.
+- **Portugués — pendiente.** Mismos pasos, con perfil-pt.jpg, banner-pt.jpg y la descripción en portugués.
