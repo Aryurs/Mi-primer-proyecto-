@@ -13,7 +13,7 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 | 6 | rodilla | «…a pesar de los esfuerzos por encontrar alivio,» | Mano masajeando la rodilla para aliviar el dolor (ya elegida) | — |
 | 7 | arbol-viento | «…continúan enfrentando esta difícil condición.» | Árbol solitario doblado por el viento que sigue en pie | `tree bent by wind` |
 | 8 | manos-artritis | «Padre amado, tú conoces cada padecimiento…» | Manos envejecidas, nudosas, abiertas sobre las rodillas | `old hands arthritis close up` |
-| 9 | sandalias | «…Jesucristo, quien recorrió esta tierra sanando toda enfermedad…» | Sandalias caminando por un sendero polvoriento con luz cálida | `sandals walking dusty path` |
+| 9 | huellas | «…Jesucristo, quien recorrió esta tierra sanando toda enfermedad…» | Huellas de pies descalzos en la arena junto al mar (ya elegida; oscurecer el reflejo de las piernas arriba a la derecha) | — |
 | 10 | niebla-valle | «Te pedimos que disipes todo dolor que persiste…» | Niebla que se levanta de un valle con el sol saliendo | `fog lifting valley sunrise` |
 | 11 | kintsugi | «Que tu poder restaurador alcance no solo los síntomas, sino también las causas…» | Vasija rota reparada con oro (kintsugi) | `kintsugi bowl gold` |
 | 12 | fisioterapia | «También te pedimos que guíes a los profesionales de la salud…» | Manos de un fisioterapeuta tratando una rodilla o un hombro | `physiotherapist hands knee` |
