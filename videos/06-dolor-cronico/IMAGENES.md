@@ -5,7 +5,7 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 
 | # | Foto | Entra con | Qué buscar | Buscar |
 |---|---|---|---|---|
-| 1 | zapatillas | Introducción | Zapatillas o tenis olvidados en un rincón, junto a una ventana (lo que ya no se puede hacer) | `old sneakers by window` |
+| 1 | banca | Introducción | Dos señoras mayores sentadas en una banca frente al mar, con un andador al lado (ya elegida) | — |
 | 2 | bosque | «Bendito y soberano Dios, Padre de amor y de misericordia,» | Bosque de pinos con rayos de luz entre los árboles | `pine forest light rays` |
 | 3 | santa-cena | «…amparados por la sangre de tu Hijo amado, Jesucristo,» | Copa de comunión y pan sobre una mesa de madera | `communion cup bread` |
 | 4 | orando-juntas | «…para interceder por todas aquellas personas…» | Grupo de personas orando juntas con la cabeza inclinada | `women praying together` |
