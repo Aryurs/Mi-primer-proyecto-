@@ -27,3 +27,4 @@ Portada (exclusiva): persona pequeña de pie en la orilla de un mar en calma mir
 `person standing shore calm sea horizon`. Etiqueta: «ORACIÓN POR EL DOLOR CRÓNICO». Titular: «DEPOSITO EN TI MI **DOLOR**».
 Retoques: santa-cena → difuminar la inscripción del anillo de la copa (x .20-.34, y .41-.44).
 Recortes especiales: orando-juntas → (centro x .40, alto .80, centro y .52) para dejar fuera la camiseta roja con letras; difuminar lo que quede de letras.
+Retoques: niebla-valle → disimular el reflejo rojo de lente (x .45-.53, y .68-.72).
