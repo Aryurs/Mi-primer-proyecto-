@@ -2,7 +2,7 @@ Esta oración está dirigida a todas aquellas personas que padecen dolores crón
 
 Oremos.
 
-Bendito y soberano Dios, Padre de amor y de misericordia, nos presentamos ante ti en oración, amparados por la sangre de tu Hijo amado, Jesucristo, para interceder por todas aquellas personas que llevan tiempo padeciendo dolores persistentes, que despiertan cada mañana con molestias en sus cuerpos y que, a pesar de los esfuerzos por encontrar alivio, continúan enfrentando esta difícil condición.
+Bendito y soberano Dios, Padre de amor y de misericordia, nos presentamos ante ti en oración, amparados por la sangre de tu Hijo amado, Jesucristo, para interceder por todas aquellas personas que llevan tiempo padeciendo dolores persistentes. Cada mañana despiertan con molestias en sus cuerpos y, a pesar de los esfuerzos por encontrar alivio, continúan enfrentando esta difícil condición.
 
 Padre amado, tú conoces cada padecimiento, cada aflicción, cada deterioro y cada lugar donde el dolor se ha hecho presente. Hoy clamamos en el nombre de Jesucristo, quien recorrió esta tierra sanando toda enfermedad y devolviendo la esperanza a los afligidos.
 
