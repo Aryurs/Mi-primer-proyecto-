@@ -10,7 +10,7 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 | 3 | santa-cena | «…amparados por la sangre de tu Hijo amado, Jesucristo,» | Copa de comunión y pan sobre una mesa de madera | `communion cup bread` |
 | 4 | orando-juntas | «…para interceder por todas aquellas personas…» | Grupo de personas orando juntas con la cabeza inclinada | `women praying together` |
 | 5 | espalda | «…que despiertan cada mañana con molestias en sus cuerpos…» | Persona sentada al borde de la cama tocándose la espalda baja, luz de mañana | `back pain morning bed` |
-| 6 | compresa | «…a pesar de los esfuerzos por encontrar alivio,» | Bolsa de agua caliente o compresa sobre la rodilla o la espalda | `hot water bottle knee` |
+| 6 | rodilla | «…a pesar de los esfuerzos por encontrar alivio,» | Mano masajeando la rodilla para aliviar el dolor (ya elegida) | — |
 | 7 | arbol-viento | «…continúan enfrentando esta difícil condición.» | Árbol solitario doblado por el viento que sigue en pie | `tree bent by wind` |
 | 8 | manos-artritis | «Padre amado, tú conoces cada padecimiento…» | Manos envejecidas, nudosas, abiertas sobre las rodillas | `old hands arthritis close up` |
 | 9 | sandalias | «…Jesucristo, quien recorrió esta tierra sanando toda enfermedad…» | Sandalias caminando por un sendero polvoriento con luz cálida | `sandals walking dusty path` |
