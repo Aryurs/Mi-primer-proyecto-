@@ -5,7 +5,7 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 
 | # | Foto | Entra con | Qué buscar | Buscar |
 |---|---|---|---|---|
-| 1 | calendario | Introducción | Calendario con muchos días tachados, luz baja | `calendar crossed out days` |
+| 1 | zapatillas | Introducción | Zapatillas o tenis olvidados en un rincón, junto a una ventana (lo que ya no se puede hacer) | `old sneakers by window` |
 | 2 | bosque | «Bendito y soberano Dios, Padre de amor y de misericordia,» | Bosque de pinos con rayos de luz entre los árboles | `pine forest light rays` |
 | 3 | santa-cena | «…amparados por la sangre de tu Hijo amado, Jesucristo,» | Copa de comunión y pan sobre una mesa de madera | `communion cup bread` |
 | 4 | orando-juntas | «…para interceder por todas aquellas personas…» | Grupo de personas orando juntas con la cabeza inclinada | `women praying together` |
@@ -24,4 +24,4 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 | 17 | horizonte | «En el nombre poderoso de Jesús. Amén.» + llamado final | Horizonte del mar al amanecer en tonos azul verdoso | `sea horizon sunrise teal` |
 
 Portada (exclusiva): persona pequeña de pie en la orilla de un mar en calma mirando el horizonte, tonos azul verdoso.
-`person standing shore calm sea horizon`. Etiqueta: «ORACIÓN POR EL DOLOR CRÓNICO».
+`person standing shore calm sea horizon`. Etiqueta: «ORACIÓN POR EL DOLOR CRÓNICO». Titular: «DEPOSITO EN TI MI **DOLOR**».
