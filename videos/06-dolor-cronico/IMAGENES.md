@@ -18,7 +18,7 @@ Sin repetir símbolos de 01 a 05. Verticales, sin textos, marcas ni caras mirand
 | 11 | kintsugi | «Que tu poder restaurador alcance no solo los síntomas, sino también las causas…» | Vasija rota reparada con oro (kintsugi) | `kintsugi bowl gold` |
 | 12 | fisioterapia | «También te pedimos que guíes a los profesionales de la salud…» | Manos de un fisioterapeuta tratando una rodilla o un hombro | `physiotherapist hands knee` |
 | 13 | jaula | «No queremos que los dolores constantes se conviertan en una sentencia…» | Jaula vacía con las puertas abiertas, colgada en un jardín (ya elegida) | — |
-| 14 | abrazo-tierno | «Padre amado, que tu abrazo tierno y restaurador nos rodee,» | Abrazo de una hija a su madre mayor, luz cálida | `daughter hugging elderly mother` |
+| 14 | abrazo-tierno | «Padre amado, que tu abrazo tierno y restaurador nos rodee,» | Padre abrazando a su hija pequeña, en blanco y negro (ya elegida; darle un tono cálido suave) | — |
 | 15 | mostaza | «…devolviéndonos la capacidad de creer en tus milagros.» | Semillas de mostaza en la palma de la mano (Mateo 17:20) | `mustard seeds in palm` |
 | 16 | camino-montana | «Gracias, Señor, porque tú tienes el control.» | Camino que serpentea entre montañas al amanecer, visto desde arriba | `winding road mountains sunrise` |
 | 17 | horizonte | «En el nombre poderoso de Jesús. Amén.» + llamado final | Horizonte del mar al amanecer en tonos azul verdoso | `sea horizon sunrise teal` |
