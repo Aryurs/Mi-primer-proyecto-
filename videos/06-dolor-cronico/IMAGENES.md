@@ -30,3 +30,4 @@ Recortes especiales: orando-juntas → (centro x .40, alto .80, centro y .52) pa
 Retoques: niebla-valle → disimular el reflejo rojo de lente (x .45-.53, y .68-.72).
 Recortes especiales: kintsugi (horizontal) → franja vertical con centro x .40 (se ve la línea de oro completa).
 Retoques: camino-montana → disimular la torre eléctrica pequeña a la izquierda (x .14-.18, y .37-.40).
+Agua en movimiento: horizonte (el agua empieza en y .37).
