@@ -18,3 +18,10 @@ león, luna, velas, cascada, caminos con niebla, puente en la niebla, roca y ola
 
 Las oraciones de sanidad no deben sugerir dejar el tratamiento médico ni prometer curas seguras
 (política de información médica errónea). Pedir sanidad, fortaleza y sabiduría para los médicos está bien.
+
+## Video largo de la serie (pendiente)
+
+Cuando estén los 5 de la serie (04, 05, 06, 07, 08): armar un video largo horizontal (16:9) uniendo las
+oraciones con sus mismas fotos y voces (`videos/NN/voz.mp3`), la misma música y transiciones suaves entre
+oraciones. Título de trabajo: «Oraciones de sanidad». No gasta créditos de ElevenLabs.
+Repetir la idea en los canales de inglés y portugués cuando tengan sus versiones.
