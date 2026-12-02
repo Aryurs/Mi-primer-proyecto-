@@ -8,7 +8,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 1 | fotos-antiguas | Introducción | Fotos antiguas de familia sobre una mesa de madera, luz cálida | `old family photographs table` |
 | 2 | nubes-amanecer | «Bendito y soberano Dios, magnificamos tu nombre…» | Amanecer sobre un mar de nubes visto desde lo alto | `above the clouds sunrise` |
 | 3 | hojas-doradas | «Que nuestra vida entera sea un testimonio de tu bondad…» | Sol que atraviesa hojas doradas de otoño | `golden autumn leaves sunlight` |
-| 4 | abuela-bebe | «Suplicamos por todas aquellas personas que enfrentan enfermedades hereditarias» | Abuela sosteniendo a un bebé en brazos | `grandmother holding baby` |
+| 4 | bebe-manos | «Suplicamos por todas aquellas personas que enfrentan enfermedades hereditarias» | Puño de un bebé sobre las palmas de dos adultos (ya elegida) | — |
 | 5 | raices | «…transmitida de generación en generación.» | Raíces grandes de un árbol sobre la tierra | `exposed tree roots` |
 | 6 | vitral | «Señor, venimos a solicitar tu intervención divina,» | Luz de colores entrando por un vitral (sin santos ni figuras) | `stained glass light abstract` |
 | 7 | embarazada | «…un futuro lleno de incertidumbres y angustias anticipadas.» | Mujer embarazada con las manos en el vientre, mirando por la ventana (vestida) | `pregnant woman window thoughtful` |
@@ -24,5 +24,5 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 17 | tres-generaciones | «Gracias, Señor, porque tú tienes el control.» | Abuela, madre e hija juntas al atardecer, de espaldas | `three generations women sunset` |
 | 18 | trigo | «En el poderoso nombre de Jesús. Amén.» + llamado final | Campo de trigo dorado al atardecer | `golden wheat field sunset` |
 
-Portada (exclusiva): manos de tres generaciones (abuela, madre, niña) una sobre otra, luz cálida.
-`three generations hands`. Etiqueta: «ORACIÓN POR SANIDAD GENERACIONAL». Titular: «NO ES TU **DESTINO**».
+Portada (exclusiva, ya elegida): manos de una joven y una anciana entrelazadas sobre fondo oscuro (portada-manos.jpg).
+Reservas: reserva-manos-nino.jpg, reserva-manos-mar.jpg. Etiqueta: «ORACIÓN POR SANIDAD GENERACIONAL». Titular: «NO ES TU **DESTINO**».
