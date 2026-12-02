@@ -29,4 +29,3 @@ Reservas: reserva-manos-nino.jpg, reserva-manos-mar.jpg. Etiqueta: «ORACIÓN PO
 Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41-.45), la plaquita del tronco (x .44-.47, y .44-.46) y las letras grabadas en la rama derecha (x .88-.97, y .24-.27).
 
 Reserva: reserva-carretera-luz.jpg (carretera con rayos de sol; tiene señales de tránsito y postes).
-Recortes especiales: tormenta-mar → recortar desde y .15 hacia abajo (quedan fuera los bañistas arriba a la izquierda).
