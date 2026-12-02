@@ -26,3 +26,4 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 
 Portada (exclusiva, ya elegida): manos de una joven y una anciana entrelazadas sobre fondo oscuro (portada-manos.jpg).
 Reservas: reserva-manos-nino.jpg, reserva-manos-mar.jpg. Etiqueta: «ORACIÓN POR SANIDAD GENERACIONAL». Titular: «NO ES TU **DESTINO**».
+Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41-.45), la plaquita del tronco (x .44-.47, y .44-.46) y las letras grabadas en la rama derecha (x .88-.97, y .24-.27).
