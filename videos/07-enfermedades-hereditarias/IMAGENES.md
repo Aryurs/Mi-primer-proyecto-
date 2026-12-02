@@ -15,7 +15,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Sendero que se divide en dos en un bosque de abedules (ya elegida) | — |
 | 9 | sombra | «…aceptando la enfermedad como si fuera parte de su identidad.» | Sombra de una persona en la luz de una ventana enrejada sobre la pared (ya elegida) | — |
 | 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
-| 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | La ola que llega a la arena y se detiene en una línea (Job 38:11: «Hasta aquí llegarás») | `wave edge on sand` |
+| 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | Rompeolas de rocas que detiene el mar en calma (Job 38:11: «Hasta aquí llegarás»; ya elegida) | — |
 | 12 | paz | «Rechazamos el pánico y la ansiedad…» | Mujer con los ojos cerrados y la mano en el pecho, en paz, luz dorada | `woman hand on heart eyes closed` |
 | 13 | escalones | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Escalones de piedra que suben hacia la luz | `stone steps uphill sunlight` |
 | 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
@@ -29,3 +29,4 @@ Reservas: reserva-manos-nino.jpg, reserva-manos-mar.jpg. Etiqueta: «ORACIÓN PO
 Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41-.45), la plaquita del tronco (x .44-.47, y .44-.46) y las letras grabadas en la rama derecha (x .88-.97, y .24-.27).
 
 Reserva: reserva-carretera-luz.jpg (carretera con rayos de sol; tiene señales de tránsito y postes).
+Agua en movimiento: hasta-aqui (el agua llega hasta y .40).
