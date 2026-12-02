@@ -1,0 +1,28 @@
+# Enfermedades hereditarias · imágenes para el Short y el Reel
+
+Hora: **Gratitud** (dorado cálido). Portada: familia **Manos**. Ver `videos/PLAN-SANIDAD.md` (símbolos ya usados).
+Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agujas.
+
+| # | Foto | Entra con | Qué buscar | Buscar |
+|---|---|---|---|---|
+| 1 | fotos-antiguas | Introducción | Fotos antiguas de familia sobre una mesa de madera, luz cálida | `old family photographs table` |
+| 2 | nubes-amanecer | «Bendito y soberano Dios, magnificamos tu nombre…» | Amanecer sobre un mar de nubes visto desde lo alto | `above the clouds sunrise` |
+| 3 | hojas-doradas | «Que nuestra vida entera sea un testimonio de tu bondad…» | Sol que atraviesa hojas doradas de otoño | `golden autumn leaves sunlight` |
+| 4 | abuela-bebe | «Suplicamos por todas aquellas personas que enfrentan enfermedades hereditarias» | Abuela sosteniendo a un bebé en brazos | `grandmother holding baby` |
+| 5 | raices | «…transmitida de generación en generación.» | Raíces grandes de un árbol sobre la tierra | `exposed tree roots` |
+| 6 | vitral | «Señor, venimos a solicitar tu intervención divina,» | Luz de colores entrando por un vitral (sin santos ni figuras) | `stained glass light abstract` |
+| 7 | embarazada | «…un futuro lleno de incertidumbres y angustias anticipadas.» | Mujer embarazada con las manos en el vientre, mirando por la ventana (vestida) | `pregnant woman window thoughtful` |
+| 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Camino que se divide en dos en un bosque | `fork in the road forest` |
+| 9 | sombra | «…aceptando la enfermedad como si fuera parte de su identidad.» | Sombra de una persona sobre una pared | `shadow of person on wall` |
+| 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
+| 11 | domino | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | Mano que detiene una fila de fichas de dominó que caen | `hand stopping falling dominoes` |
+| 12 | paz | «Rechazamos el pánico y la ansiedad…» | Mujer con los ojos cerrados y la mano en el pecho, en paz, luz dorada | `woman hand on heart eyes closed` |
+| 13 | escalones | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Escalones de piedra que suben hacia la luz | `stone steps uphill sunlight` |
+| 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
+| 15 | microscopio | «Encomendamos a tu cuidado a los médicos, científicos e investigadores,» | Científico mirando por un microscopio, laboratorio | `scientist microscope lab` |
+| 16 | medica | «…para que encuentren tratamientos eficaces…» | Médica tomando las manos de un paciente mayor | `doctor holding elderly patient hands` |
+| 17 | tres-generaciones | «Gracias, Señor, porque tú tienes el control.» | Abuela, madre e hija juntas al atardecer, de espaldas | `three generations women sunset` |
+| 18 | trigo | «En el poderoso nombre de Jesús. Amén.» + llamado final | Campo de trigo dorado al atardecer | `golden wheat field sunset` |
+
+Portada (exclusiva): manos de tres generaciones (abuela, madre, niña) una sobre otra, luz cálida.
+`three generations hands`. Etiqueta: «ORACIÓN POR SANIDAD GENERACIONAL». Titular: «NO ES TU **DESTINO**».

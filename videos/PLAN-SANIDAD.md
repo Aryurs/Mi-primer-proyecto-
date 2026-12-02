@@ -11,8 +11,8 @@ león, luna, velas, cascada, caminos con niebla, puente en la niebla, roca y ola
 |---|---|---|---|---|---|---|---|
 | 05 | Diagnóstico desalentador | Noche → amanecer | Cielo abierto: figura pequeña bajo un cielo inmenso | ORACIÓN ANTE UN DIAGNÓSTICO DIFÍCIL | DIOS TIENE LA **ÚLTIMA** PALABRA | Isaías 38:5 (Ezequías: «he visto tus lágrimas; añadiré a tus días») | reloj de arena, sobre de resultados cerrado, lágrima, pared (Ezequías se volvió a la pared), amanecer tras la noche, árbol que rebrota de un tronco cortado (Job 14:7) |
 | 06 | Dolor crónico | Protección | Horizonte | ORACIÓN POR EL DOLOR CRÓNICO | BÁSTATE MI **GRACIA** | 2 Corintios 12:9 | vasija rota reparada con oro (kintsugi), alfarero y barro, árbol doblado por el viento que sigue en pie, bolsa de agua caliente, calendario |
-| 07 | La enfermedad como identidad | Amanecer | Ventana | ORACIÓN DE SANIDAD INTERIOR | NO ERES TU **ENFERMEDAD** | Marcos 5:34 («Hija, tu fe te ha hecho salva») · 2 Corintios 5:17 | espejo empañado que se limpia, oruga y mariposa, abrigo pesado que se deja, etiqueta o nombre tachado, mano que toca el borde de un manto |
-| 08 | Enfermedades heredadas | Gratitud | Manos | ORACIÓN POR SANIDAD GENERACIONAL | UNA NUEVA **GENERACIÓN** | Gálatas 3:13 · Éxodo 20:6 | manos de tres generaciones, fotos antiguas de familia, raíces de un árbol, semilla nueva, niño en brazos de su abuelo |
+| 08 | La enfermedad como identidad | Amanecer | Ventana | ORACIÓN DE SANIDAD INTERIOR | NO ERES TU **ENFERMEDAD** | Marcos 5:34 («Hija, tu fe te ha hecho salva») · 2 Corintios 5:17 | espejo empañado que se limpia, oruga y mariposa, abrigo pesado que se deja, etiqueta o nombre tachado, mano que toca el borde de un manto |
+| 07 | Enfermedades heredadas | Gratitud | Manos | ORACIÓN POR SANIDAD GENERACIONAL | UNA NUEVA **GENERACIÓN** | Gálatas 3:13 · Éxodo 20:6 | manos de tres generaciones, fotos antiguas de familia, raíces de un árbol, semilla nueva, niño en brazos de su abuelo |
 
 ## Cuidado con YouTube
 
