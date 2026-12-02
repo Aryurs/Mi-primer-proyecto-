@@ -15,7 +15,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Camino que se divide en dos en un bosque | `fork in the road forest` |
 | 9 | sombra | «…aceptando la enfermedad como si fuera parte de su identidad.» | Sombra de una persona sobre una pared | `shadow of person on wall` |
 | 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
-| 11 | domino | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | Mano que detiene una fila de fichas de dominó que caen | `hand stopping falling dominoes` |
+| 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | La ola que llega a la arena y se detiene en una línea (Job 38:11: «Hasta aquí llegarás») | `wave edge on sand` |
 | 12 | paz | «Rechazamos el pánico y la ansiedad…» | Mujer con los ojos cerrados y la mano en el pecho, en paz, luz dorada | `woman hand on heart eyes closed` |
 | 13 | escalones | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Escalones de piedra que suben hacia la luz | `stone steps uphill sunlight` |
 | 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
