@@ -34,3 +34,4 @@ Retoques: paz → difuminar el objeto brillante desenfocado arriba a la izquierd
 Retoques: confianza → difuminar la etiqueta pequeña de la manga (x .48-.52, y .56-.58).
 Retoques: de-la-mano → oscurecer la señal de tránsito de la derecha (x .91-1.0, y .27-.38) y el farol de la izquierda (x .04-.08, y .45-.52).
 Reserva: reserva-enfermera.jpg (si se usa, recortar hasta y .62 para dejar fuera el objeto rojo de abajo).
+Retoques: trigo → pasar el cielo turquesa a dorado de atardecer (como la cruz del video 03).
