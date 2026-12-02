@@ -13,7 +13,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 6 | vitral | «Señor, venimos a solicitar tu intervención divina,» | Luz de colores entrando por un vitral (sin santos ni figuras) | `stained glass light abstract` |
 | 7 | embarazada | «…un futuro lleno de incertidumbres y angustias anticipadas.» | Mujer embarazada con las manos en el vientre, mirando por la ventana (vestida) | `pregnant woman window thoughtful` |
 | 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Sendero que se divide en dos en un bosque de abedules (ya elegida) | — |
-| 9 | huella | «…aceptando la enfermedad como si fuera parte de su identidad.» | Primer plano de la yema de un dedo con su huella dactilar, luz cálida | `fingerprint close up` |
+| 9 | sombra | «…aceptando la enfermedad como si fuera parte de su identidad.» | Sombra de una persona en la luz de una ventana enrejada sobre la pared (ya elegida) | — |
 | 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
 | 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | La ola que llega a la arena y se detiene en una línea (Job 38:11: «Hasta aquí llegarás») | `wave edge on sand` |
 | 12 | paz | «Rechazamos el pánico y la ansiedad…» | Mujer con los ojos cerrados y la mano en el pecho, en paz, luz dorada | `woman hand on heart eyes closed` |
