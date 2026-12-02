@@ -20,7 +20,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 13 | confianza | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Hombre sentado en el pasto al atardecer, mirando al cielo con calma (ya elegida) | — |
 | 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
 | 15 | microscopio | «Encomendamos a tu cuidado a los médicos, científicos e investigadores,» | Científico mirando por un microscopio, laboratorio | `scientist microscope lab` |
-| 16 | medica | «…para que encuentren tratamientos eficaces…» | Médica tomando las manos de un paciente mayor | `doctor holding elderly patient hands` |
+| 16 | medica | «…para que encuentren tratamientos eficaces…» | Mano con bata blanca y anillo con el pez cristiano sosteniendo la mano del paciente (ya elegida) | — |
 | 17 | tres-generaciones | «Gracias, Señor, porque tú tienes el control.» | Abuela, madre e hija juntas al atardecer, de espaldas | `three generations women sunset` |
 | 18 | trigo | «En el poderoso nombre de Jesús. Amén.» + llamado final | Campo de trigo dorado al atardecer | `golden wheat field sunset` |
 
@@ -33,3 +33,4 @@ Agua en movimiento: hasta-aqui (el agua llega hasta y .40).
 Retoques: paz → difuminar el objeto brillante desenfocado arriba a la izquierda (x .0-.15, y .18-.40); bajar un poco el rojo del vestido.
 Retoques: confianza → difuminar la etiqueta pequeña de la manga (x .48-.52, y .56-.58).
 Retoques: de-la-mano → oscurecer la señal de tránsito de la derecha (x .91-1.0, y .27-.38) y el farol de la izquierda (x .04-.08, y .45-.52).
+Reserva: reserva-enfermera.jpg (si se usa, recortar hasta y .62 para dejar fuera el objeto rojo de abajo).
