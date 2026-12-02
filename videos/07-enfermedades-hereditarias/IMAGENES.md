@@ -30,3 +30,4 @@ Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41
 
 Reserva: reserva-carretera-luz.jpg (carretera con rayos de sol; tiene señales de tránsito y postes).
 Agua en movimiento: hasta-aqui (el agua llega hasta y .40).
+Retoques: paz → difuminar el objeto brillante desenfocado arriba a la izquierda (x .0-.15, y .18-.40); bajar un poco el rojo del vestido.
