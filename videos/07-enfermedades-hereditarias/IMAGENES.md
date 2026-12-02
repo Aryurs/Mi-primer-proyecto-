@@ -12,7 +12,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 5 | raices | «…transmitida de generación en generación.» | Raíces grandes de un árbol sobre la tierra | `exposed tree roots` |
 | 6 | vitral | «Señor, venimos a solicitar tu intervención divina,» | Luz de colores entrando por un vitral (sin santos ni figuras) | `stained glass light abstract` |
 | 7 | embarazada | «…un futuro lleno de incertidumbres y angustias anticipadas.» | Mujer embarazada con las manos en el vientre, mirando por la ventana (vestida) | `pregnant woman window thoughtful` |
-| 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Carretera en curva en el bosque con rayos de sol que la iluminan (ya elegida) | — |
+| 8 | dos-caminos | «Que nadie viva bajo la idea de que su destino está marcado,» | Sendero que se divide en dos en un bosque de abedules (ya elegida) | — |
 | 9 | huella | «…aceptando la enfermedad como si fuera parte de su identidad.» | Primer plano de la yema de un dedo con su huella dactilar, luz cálida | `fingerprint close up` |
 | 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
 | 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | La ola que llega a la arena y se detiene en una línea (Job 38:11: «Hasta aquí llegarás») | `wave edge on sand` |
@@ -28,4 +28,4 @@ Portada (exclusiva, ya elegida): manos de una joven y una anciana entrelazadas s
 Reservas: reserva-manos-nino.jpg, reserva-manos-mar.jpg. Etiqueta: «ORACIÓN POR SANIDAD GENERACIONAL». Titular: «NO ES TU **DESTINO**».
 Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41-.45), la plaquita del tronco (x .44-.47, y .44-.46) y las letras grabadas en la rama derecha (x .88-.97, y .24-.27).
 
-Retoques: dos-caminos → difuminar las señales de tránsito (x .52-.57, y .41-.47) y oscurecer el poste de luz de la izquierda (x .0-.15, y .23-.28).
+Reserva: reserva-carretera-luz.jpg (carretera con rayos de sol; tiene señales de tránsito y postes).
