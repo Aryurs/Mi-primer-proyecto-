@@ -21,7 +21,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
 | 15 | microscopio | «Encomendamos a tu cuidado a los médicos, científicos e investigadores,» | Científico mirando por un microscopio, laboratorio | `scientist microscope lab` |
 | 16 | medica | «…para que encuentren tratamientos eficaces…» | Mano con bata blanca y anillo con el pez cristiano sosteniendo la mano del paciente (ya elegida) | — |
-| 17 | tres-generaciones | «Gracias, Señor, porque tú tienes el control.» | Abuela, madre e hija juntas al atardecer, de espaldas | `three generations women sunset` |
+| 17 | tres-generaciones | «Gracias, Señor, porque tú tienes el control.» | Abuela y nieto sentados de la mano frente al agua al atardecer, de espaldas (ya elegida) | — |
 | 18 | trigo | «En el poderoso nombre de Jesús. Amén.» + llamado final | Campo de trigo dorado al atardecer | `golden wheat field sunset` |
 
 Portada (exclusiva, ya elegida): manos de una joven y una anciana entrelazadas sobre fondo oscuro (portada-manos.jpg).
