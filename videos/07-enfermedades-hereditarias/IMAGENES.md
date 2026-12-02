@@ -17,7 +17,7 @@ Verticales, sin textos, marcas ni caras mirando a cámara; nada de sangre ni agu
 | 10 | tormenta-mar | «Señor Jesús… así como reprendiste las olas del mar y los vientos embravecidos,» | Olas grandes en un mar agitado | `stormy sea waves` |
 | 11 | hasta-aqui | «…levantes ahora tu voz de autoridad… y detengas su avance. Neutraliza…» | Rompeolas de rocas que detiene el mar en calma (Job 38:11: «Hasta aquí llegarás»; ya elegida) | — |
 | 12 | paz | «Rechazamos el pánico y la ansiedad…» | Mujer con los ojos cerrados y la mano en el pecho, en paz, luz dorada | `woman hand on heart eyes closed` |
-| 13 | escalones | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Escalones de piedra que suben hacia la luz | `stone steps uphill sunlight` |
+| 13 | confianza | «Señor, ayúdanos a no negar ni ignorar la realidad física,» | Hombre sentado en el pasto al atardecer, mirando al cielo con calma (ya elegida) | — |
 | 14 | de-la-mano | «…tú caminas con nosotros sobre las aguas de la adversidad.» | Dos personas caminando de la mano al amanecer, de espaldas | `holding hands walking sunrise` |
 | 15 | microscopio | «Encomendamos a tu cuidado a los médicos, científicos e investigadores,» | Científico mirando por un microscopio, laboratorio | `scientist microscope lab` |
 | 16 | medica | «…para que encuentren tratamientos eficaces…» | Médica tomando las manos de un paciente mayor | `doctor holding elderly patient hands` |
@@ -31,3 +31,4 @@ Retoques: raices → disimular el letrero verde a la izquierda (x .07-.13, y .41
 Reserva: reserva-carretera-luz.jpg (carretera con rayos de sol; tiene señales de tránsito y postes).
 Agua en movimiento: hasta-aqui (el agua llega hasta y .40).
 Retoques: paz → difuminar el objeto brillante desenfocado arriba a la izquierda (x .0-.15, y .18-.40); bajar un poco el rojo del vestido.
+Retoques: confianza → difuminar la etiqueta pequeña de la manga (x .48-.52, y .56-.58).
