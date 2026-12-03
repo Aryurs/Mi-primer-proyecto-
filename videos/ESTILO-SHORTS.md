@@ -47,6 +47,6 @@ El cierre hablado se acorta (antes ~23 s, ahora ~11 s). La tarjeta final ya mues
 
 > Gracias, Señor, porque tú tienes el control. En el nombre poderoso de Jesús. Amén.
 >
-> Si esta oración bendijo tu vida, escribe AMÉN, dale «Me gusta» y compártela. Así nos ayudas a llevar la palabra de Dios a más corazones.
+> Si esta oración bendijo tu vida, escribe AMÉN, dale «Me gusta» y compártela. Así nos ayudas a llevar el mensaje de Dios a más corazones.
 >
 > ¡Dios te bendiga!
