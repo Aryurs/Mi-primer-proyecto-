@@ -40,3 +40,10 @@ Elegido el 19 de noviembre de 2026, a partir de los Shorts anteriores del canal.
 ## Cómo se hace
 - `01-proteccion-manana/alinear.py`: sincroniza cada palabra con la voz usando sus pausas.
 - `01-proteccion-manana/render_short.py`: arma el Short con este estilo.
+
+## Llamado final (desde el video 08)
+El cierre hablado se acorta (antes ~23 s, ahora ~8 s). La tarjeta final ya muestra los botones
+(SUSCRÍBETE/SÍGUEME y DALE LIKE), así que la voz solo invita a escribir AMÉN y compartir:
+
+> Gracias, Señor, porque tú tienes el control. En el nombre poderoso de Jesús. Amén.
+> Si esta oración te bendijo, escribe AMÉN y compártela con alguien que la necesite. ¡Dios te bendiga!
