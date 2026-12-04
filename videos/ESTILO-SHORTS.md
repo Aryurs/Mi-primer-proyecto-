@@ -50,3 +50,7 @@ El cierre hablado se acorta (antes ~23 s, ahora ~11 s). La tarjeta final ya mues
 > Si esta oración bendijo tu vida, escribe AMÉN, dale «Me gusta» y compártela. Así nos ayudas a llevar el mensaje de Dios a más corazones.
 >
 > ¡Dios te bendiga!
+
+## Posición del título en la portada
+Siempre en la parte de arriba o al centro, nunca abajo: YouTube tapa la parte de abajo con las vistas y el título
+del video (aprendido con «No es tu destino», que tenía el título abajo).
