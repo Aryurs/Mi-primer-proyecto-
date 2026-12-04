@@ -12,7 +12,7 @@ Rompe toda creencia que les haga pensar que no pueden avanzar ni encontrar un pr
 
 También te pedimos que les concedas sabiduría para cuidar de su salud y buscar la ayuda médica y emocional que necesitan.
 
-Señor Jesús, que puedan encontrar en ti nuevas esperanzas y descubrir que todavía hay motivos para sonreír, soñar y agradecer.
+Señor Jesús, que puedan encontrar en ti una nueva esperanza y descubrir que todavía hay motivos para sonreír, soñar y agradecer.
 
 Gracias, Señor, porque tú tienes el control.
 
