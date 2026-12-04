@@ -6,13 +6,17 @@ Bendito y soberano Dios, dueño de la vida, nos presentamos ante ti, no por nues
 
 Intercedemos delante de ti por todas aquellas personas que han hecho de una enfermedad su propia identidad, que han dejado de reconocerse por sus virtudes y capacidades a causa del padecimiento físico y emocional.
 
-Señor, ministra en sus corazones y ayúdales a reconocer sus necesidades sin tener que aferrarse a la enfermedad para sentirse amadas, escuchadas o consideradas. Rompe toda creencia que les haga pensar que no pueden avanzar ni encontrar un propósito más allá de sus limitaciones físicas.
+Señor, ministra en sus corazones y ayúdales a expresar sus necesidades y a sentirse amadas, escuchadas y consideradas, sin que la enfermedad tenga que ser el centro de su vida.
+
+Rompe toda creencia que les haga pensar que no pueden avanzar ni encontrar un propósito más allá de sus limitaciones físicas.
 
 También te pedimos que les concedas sabiduría para cuidar de su salud y buscar la ayuda médica y emocional que necesitan.
 
 Señor Jesús, que puedan encontrar en ti nuevas esperanzas y descubrir que todavía hay motivos para sonreír, soñar y agradecer.
 
-Gracias, Señor, porque tú tienes el control. En el nombre poderoso de Jesús. Amén.
+Gracias, Señor, porque tú tienes el control.
+
+En el nombre poderoso de Jesús. Amén.
 
 Si esta oración bendijo tu vida, escribe AMÉN, dale «Me gusta» y compártela. Así nos ayudas a llevar el mensaje de Dios a más corazones.
 
