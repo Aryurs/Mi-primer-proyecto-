@@ -42,7 +42,7 @@ for k, (titulo, lema) in TEXTOS.items():
     claro = Image.new("RGBA", (W, H), (255, 252, 244, 0)); claro.putalpha(velo.filter(ImageFilter.GaussianBlur(60)))
     im.alpha_composite(claro)
     cx = W // 2
-    halo(im, (cx, int(H * .20)), titulo, ajustar(titulo, 118, 740), (22, 42, 88, 255), (255, 252, 240), 12, 1.6)
+    halo(im, (cx, int(H * .20)), titulo, ajustar(titulo, 118, 810), (22, 42, 88, 255), (255, 252, 240), 12, 1.6)
     yl = int(H * .36); d = ImageDraw.Draw(im)
     d.line([(cx - 190, yl), (cx - 24, yl)], fill=(22, 42, 88, 230), width=3)
     d.line([(cx + 24, yl), (cx + 190, yl)], fill=(22, 42, 88, 230), width=3)
