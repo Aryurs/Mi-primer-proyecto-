@@ -54,3 +54,8 @@ El cierre hablado se acorta (antes ~23 s, ahora ~11 s). La tarjeta final ya mues
 ## Posición del título en la portada
 Siempre en la parte de arriba o al centro, nunca abajo: YouTube tapa la parte de abajo con las vistas y el título
 del video (aprendido con «No es tu destino», que tenía el título abajo).
+
+## Tipo de imágenes (desde el video 08)
+Preferir **paisajes y naturaleza** que transmitan paz y esperanza. Pocas personas, y nunca imágenes que
+puedan verse tristes, médicas o perturbadoras. Cuando una idea necesite una persona, usar siluetas o de
+espaldas en un paisaje.

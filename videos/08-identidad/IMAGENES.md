@@ -1,24 +1,25 @@
 # Sanidad interior (la enfermedad como identidad) · imágenes para el Short y el Reel
 
-Hora: **Amanecer** (rosado y claro). Portada: familia **Ventana**. Video más corto (~1:45): 13 fotos.
-Recorrido: de la oruga a la mariposa. Ver `videos/PLAN-SANIDAD.md` (no repetir símbolos de 01 a 07).
-Verticales, sin textos, marcas, tatuajes ni caras mirando a cámara.
+Hora: **Amanecer** (rosado y claro). Video corto (~1:45): 13 fotos.
+**Solo paisajes y naturaleza**, que transmitan paz y esperanza (preferencia de la dueña desde el video 08).
+Verticales, sin textos ni marcas. Ver `videos/PLAN-SANIDAD.md` para no repetir símbolos.
 
 | # | Foto | Entra con | Qué buscar | Buscar |
 |---|---|---|---|---|
-| 1 | espejo | Introducción | Reflejo borroso de una persona en un espejo empañado | `foggy mirror reflection` |
+| 1 | reflejo | Introducción | Montañas reflejadas en un lago en calma, con neblina suave | `mountain reflection lake mist` |
 | 2 | lavanda | «Bendito y soberano Dios, dueño de la vida,» | Campo de lavanda al amanecer, cielo rosado | `lavender field sunrise` |
-| 3 | lirios | «…no por nuestros propios méritos, sino por el poder de tu gracia…» | Lirios blancos con luz suave (Mateo 6:28) | `white lilies sunlight` |
-| 4 | oruga | «Intercedemos… han hecho de una enfermedad su propia identidad,» | Oruga sobre una hoja | `caterpillar on leaf` |
-| 5 | guitarra | «…han dejado de reconocerse por sus virtudes y capacidades…» | Guitarra (o pinceles) olvidada en un rincón, luz tenue | `old guitar in corner` |
-| 6 | puerta | «Señor, ministra en sus corazones…» | Puerta entreabierta con luz que entra a un cuarto oscuro | `door ajar light dark room` |
-| 7 | amigas | «…para sentirse amadas, escuchadas o consideradas.» | Dos mujeres conversando, una escucha con cariño | `friends talking listening comfort` |
-| 8 | crisalida | «Rompe toda creencia que les haga pensar que no pueden avanzar…» | Mariposa saliendo de su crisálida | `butterfly emerging chrysalis` |
-| 9 | proposito | «…ni encontrar un propósito más allá de sus limitaciones físicas.» | Persona en silla de ruedas en un jardín o pintando, contenta | `woman wheelchair garden` |
-| 10 | consulta | «…sabiduría para cuidar de su salud y buscar la ayuda médica y emocional…» | Médica o terapeuta escuchando a una paciente en consulta | `doctor listening patient consultation` |
-| 11 | mariposa | «Señor Jesús, que puedan encontrar en ti nuevas esperanzas» | Mariposa volando con luz de sol | `butterfly flying sunlight` |
-| 12 | sonrisa | «…motivos para sonreír, soñar y agradecer.» | Mujer riendo en un campo de flores, de perfil | `woman laughing flower field` |
-| 13 | cerezos | «Gracias, Señor… Amén.» + llamado final | Cerezos en flor con cielo rosado de amanecer | `cherry blossom sunrise` |
+| 3 | lirios | «…sino por el poder de tu gracia…» | Lirios blancos con luz suave (Mateo 6:28) | `white lilies sunlight` |
+| 4 | invierno | «…han hecho de una enfermedad su propia identidad,» | Árbol sin hojas en un campo con neblina, tonos suaves | `bare tree foggy field` |
+| 5 | capullo | «…han dejado de reconocerse por sus virtudes y capacidades…» | Capullo de flor todavía cerrado, con gotas de rocío | `flower bud closed dew` |
+| 6 | colina-sol | «Señor, ministra en sus corazones…» | Sol que asoma detrás de una colina con neblina | `sun rising behind hill mist` |
+| 7 | dos-arboles | «…amadas, escuchadas y consideradas…» | Dos árboles juntos en un prado al atardecer | `two trees together meadow` |
+| 8 | crisalida | «Rompe toda creencia…» | Mariposa saliendo de su crisálida | `butterfly emerging chrysalis` |
+| 9 | flor-roca | «…un propósito más allá de sus limitaciones físicas.» | Flor que crece en una grieta de la roca | `flower growing in rock crack` |
+| 10 | arroyo | «…sabiduría para cuidar de su salud y buscar la ayuda…» | Arroyo cristalino entre piedras con musgo | `clear stream mossy rocks` |
+| 11 | mariposa | «Señor Jesús, que puedan encontrar en ti una nueva esperanza» | Mariposa volando con luz de sol | `butterfly flying sunlight` |
+| 12 | flores-silvestres | «…motivos para sonreír, soñar y agradecer.» | Campo de flores silvestres al amanecer | `wildflower meadow sunrise` |
+| 13 | cerezos | «Gracias, Señor…» + llamado final | Cerezos en flor con cielo rosado | `cherry blossom sunrise` |
 
-Portada (exclusiva): mujer de espaldas frente a una ventana con luz rosada de amanecer. `woman window sunrise light`.
-Etiqueta: «ORACIÓN DE SANIDAD INTERIOR». Titular: «NO ERES TU **ENFERMEDAD**» o «ERES MÁS QUE TU **ENFERMEDAD**».
+Portada (exclusiva): lago en calma con reflejo rosado del amanecer y flores en la orilla. `pink sunrise lake reflection flowers`.
+Título **arriba**: «ORACIÓN DE SANIDAD INTERIOR · NO ERES TU **ENFERMEDAD**».
+Reservas: reserva-espejo.jpg, reserva-charco.jpg.
