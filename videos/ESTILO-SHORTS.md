@@ -61,6 +61,6 @@ cruz, velas, luz entrando por una ventana, mesa con café junto a la ventana, pe
 lugares tranquilos. Todo debe transmitir paz, esperanza, consuelo, fe, fortaleza, confianza, gratitud y aliento.
 Nunca imágenes médicas, de dolor, caras tristes o perturbadoras. Si alguna no le gusta a la dueña, se cambia.
 
-## Letra del título de la portada (desde el video 08)
-Oswald (peso 700) para el título grande: es más angosta y deja ver más la imagen. La etiqueta pequeña de arriba
-sigue en Poppins ExtraBold. La fuente está guardada en `videos/fuentes/`.
+## Letra del título de la portada
+Poppins ExtraBold, como siempre (se probó Oswald en el video 08 y la dueña prefirió Poppins). Si el título es
+largo (3 líneas), bajar un poco el tamaño (~94 px) para que no ocupe tanto.

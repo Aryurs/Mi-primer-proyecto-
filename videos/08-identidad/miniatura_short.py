@@ -1,4 +1,4 @@
-"""Portada vertical del Short «Tu enfermedad no define tu identidad» (título en Oswald), con el estilo de los Shorts del canal.
+"""Portada vertical del Short «Tu enfermedad no define tu identidad», con el estilo fijo de los Shorts del canal.
 
 Uso: python3 -I miniatura_short.py <foto.jpg> <carpeta_fuentes> <salida.jpg>
 """
@@ -35,13 +35,8 @@ a = a * (1 - A) + np.array([255, 214, 140], np.float32) * A
 im = Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert("RGBA")
 
 def F(px): return ImageFont.truetype(os.path.join(FUENTES, "Poppins-ExtraBold.ttf"), px)
-
-def FT(px):
-    f = ImageFont.truetype(os.path.join(FUENTES, "Oswald%5Bwght%5D.ttf"), px)
-    f.set_variation_by_axes([700])
-    return f
-def texto(lineas, px, y_centro, interlinea=1.08, fuente=None):
-    f = (fuente or F)(px); d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1))); esp = d0.textlength(" ", font=f)
+def texto(lineas, px, y_centro, interlinea=1.08):
+    f = F(px); d0 = ImageDraw.Draw(Image.new("RGBA", (1, 1))); esp = d0.textlength(" ", font=f)
     txt = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(txt)
     lh = px * interlinea; y = y_centro - lh * len(lineas) / 2
     for l in lineas:
@@ -57,6 +52,6 @@ def texto(lineas, px, y_centro, interlinea=1.08, fuente=None):
     return out
 
 im.alpha_composite(texto([[("ORACIÓN", True), ("DE", True), ("SANIDAD", True), ("INTERIOR", True)]], 46, 240))
-im.alpha_composite(texto([[("TU", False), ("ENFERMEDAD", False)], [("NO", False), ("DEFINE", False), ("TU", False)], [("IDENTIDAD", True)]], 100, 440, 1.12, FT))
+im.alpha_composite(texto([[("TU", False), ("ENFERMEDAD", False)], [("NO", False), ("DEFINE", False), ("TU", False)], [("IDENTIDAD", True)]], 94, 455))
 im.convert("RGB").save(SALIDA, quality=94)
 print("listo", SALIDA)
