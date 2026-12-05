@@ -96,15 +96,15 @@ for k in range(len(BLOQUES) - 1):           # cada bloque dura hasta que entra e
 # Fotos de la carpeta fotos/<nombre>.jpg: centro x del recorte, alto relativo, centro y
 FOTO = {
  "reflejo": (.50, 1.0, .5), "lavanda": (.50, 1.0, .5), "biblia-flores": (.48, 1.0, .5), "invierno": (.42, 1.0, .5),
- "capullo": (.50, 1.0, .5), "colina-sol": (.52, 1.0, .5), "dos-tazas": (.64, 1.0, .5), "salida-bosque": (.48, 1.0, .5),
+ "capullo": (.50, 1.0, .5), "colina-sol": (.52, 1.0, .5), "dos-tazas": (.53, .60, .74), "salida-bosque": (.46, .70, .62),
  "flor-roca": (.55, 1.0, .5), "manos-oracion": (.42, 1.0, .5), "mariposa": (.50, 1.0, .5),
  "flores-silvestres": (.45, 1.0, .5), "cerezos": (.40, 1.0, .5),
 }
 AGUA = {"reflejo": .58}
 AGUA_ARRIBA = {}
 # Altura de los subtítulos según la foto (fracción del alto); por defecto .55
-SUB_Y = {"reflejo": .82, "lavanda": .30, "biblia-flores": .16, "invierno": .20, "capullo": .22, "colina-sol": .30,
-         "dos-tazas": .52, "salida-bosque": .82, "flor-roca": .20, "manos-oracion": .22, "mariposa": .20,
+SUB_Y = {"reflejo": .30, "lavanda": .30, "biblia-flores": .16, "invierno": .20, "capullo": .22, "colina-sol": .30,
+         "dos-tazas": .25, "salida-bosque": .22, "flor-roca": .20, "manos-oracion": .22, "mariposa": .20,
          "flores-silvestres": .22, "cerezos": .30}
 # Hora Amanecer: 0 = suave neutro · 1 = rosado y dorado pleno
 TONO = {"reflejo": .5, "lavanda": .6, "biblia-flores": .5, "invierno": .3, "capullo": .5, "colina-sol": .7,
@@ -270,7 +270,7 @@ PROGRESIVO = "--bloques" not in sys.argv     # estilo fijo: palabra por palabra 
 
 def sub_y(t):
     c = [c for c, a, _ in PLANOS if a <= t + .35]
-    return H * SUB_Y.get(c[-1] if c else None, .55)
+    return H * min(.40, SUB_Y.get(c[-1] if c else None, .30))   # zona segura: YouTube tapa la mitad de abajo
 
 def sprites_bloque(b):
     """Una imagen pequeña por palabra, ya colocada donde va en la línea completa."""
@@ -308,21 +308,21 @@ def tarjeta_final():
     manos = emoji("🙏", 170).getchannel("A")
     contorno = ImageChops.subtract(manos.filter(ImageFilter.MaxFilter(7)), manos.filter(ImageFilter.MinFilter(5)))
     icono = Image.new("RGBA", manos.size, DORADO + (0,)); icono.putalpha(contorno)
-    capa.alpha_composite(icono, ((W - icono.width) // 2, 650))
-    capa.alpha_composite(capa_texto([[("¿TE", False), ("BENDIJO", False), ("ESTA", False), ("ORACIÓN?", False)]], 50, 1000))
+    capa.alpha_composite(icono, ((W - icono.width) // 2, 230))
+    capa.alpha_composite(capa_texto([[("¿TE", False), ("BENDIJO", False), ("ESTA", False), ("ORACIÓN?", False)]], 50, 560))
     botones = []
     b1 = Image.new("RGBA", (580, 128), (0, 0, 0, 0)); d = ImageDraw.Draw(b1)
     # YouTube: «SUSCRÍBETE» en rojo · Facebook (--facebook): «SÍGUEME» en azul
     etiqueta, color = ("SÍGUEME", (24, 119, 242)) if FACEBOOK else ("SUSCRÍBETE", (232, 52, 28))
     d.rounded_rectangle([0, 0, 579, 127], radius=26, fill=color, outline=BLANCO, width=5)
     f = F("Poppins-ExtraBold.ttf", 62); tw = d.textlength(etiqueta, font=f)
-    d.text(((580 - tw) / 2, 20), etiqueta, font=f, fill=BLANCO); botones.append((b1, 1085))
+    d.text(((580 - tw) / 2, 20), etiqueta, font=f, fill=BLANCO); botones.append((b1, 640))
     b2 = Image.new("RGBA", (430, 104), (0, 0, 0, 0)); d = ImageDraw.Draw(b2)
     d.rounded_rectangle([0, 0, 429, 103], radius=24, fill=BLANCO, outline=DORADO, width=5)
     pulgar = emoji("👍", 56).getchannel("A"); negro = Image.new("RGBA", pulgar.size, (20, 20, 20, 0)); negro.putalpha(pulgar)
     f = F("Poppins-ExtraBold.ttf", 48); tw = d.textlength("DALE LIKE", font=f); x0 = (430 - (pulgar.width + 14 + tw)) / 2
     b2.alpha_composite(negro, (int(x0), (104 - pulgar.height) // 2)); d.text((x0 + pulgar.width + 14, 18), "DALE LIKE", font=f, fill=(20, 20, 20))
-    botones.append((b2, 1250))
+    botones.append((b2, 800))
     return capa, botones
 TARJ, BOTONES = tarjeta_final()
 

@@ -64,3 +64,10 @@ Nunca imágenes médicas, de dolor, caras tristes o perturbadoras. Si alguna no 
 ## Letra del título de la portada
 Poppins ExtraBold, como siempre (se probó Oswald en el video 08 y la dueña prefirió Poppins). Si el título es
 largo (3 líneas), bajar un poco el tamaño (~94 px) para que no ocupe tanto.
+
+## Zona segura de la pantalla (desde el video 08)
+YouTube (y Facebook/Instagram) tapan la mitad de abajo con el nombre del canal, el título, la descripción y los
+botones (de ~45 % del alto hacia abajo) y la columna derecha con me gusta/comentarios. Por eso:
+- **Subtítulos siempre en la parte de arriba** (entre 12 % y 40 % del alto), nunca abajo.
+- **Tarjeta final** («¿Te bendijo esta oración?» y botones) también arriba (≈ 12 %–47 %).
+- Títulos de portada y de apertura, arriba.
