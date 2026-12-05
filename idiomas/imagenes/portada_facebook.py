@@ -42,10 +42,10 @@ for k, (titulo, lema) in TEXTOS.items():
     claro = Image.new("RGBA", (W, H), (255, 252, 244, 0)); claro.putalpha(velo.filter(ImageFilter.GaussianBlur(60)))
     im.alpha_composite(claro)
     cx = W // 2
-    halo(im, (cx, int(H * .20)), titulo, ajustar(titulo, 118, 980), (22, 42, 88, 255), (255, 252, 240), 12, 1.6)
+    halo(im, (cx, int(H * .20)), titulo, ajustar(titulo, 118, 740), (22, 42, 88, 255), (255, 252, 240), 12, 1.6)
     yl = int(H * .36); d = ImageDraw.Draw(im)
-    d.line([(cx - 230, yl), (cx - 24, yl)], fill=(22, 42, 88, 230), width=3)
-    d.line([(cx + 24, yl), (cx + 230, yl)], fill=(22, 42, 88, 230), width=3)
+    d.line([(cx - 190, yl), (cx - 24, yl)], fill=(22, 42, 88, 230), width=3)
+    d.line([(cx + 24, yl), (cx + 190, yl)], fill=(22, 42, 88, 230), width=3)
     halo(im, (cx, yl - 2), "♥", ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 30), (22, 42, 88, 255), (255, 252, 240), 6, 1.2)
     halo(im, (cx, yl + 42), lema, sans(38), (30, 48, 80, 255), (255, 252, 240), 10, 1.6, esp=3)
     im.convert("RGB").save(os.path.join(SALIDA, f"portada-facebook-{k}.jpg"), quality=93)
