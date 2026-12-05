@@ -23,3 +23,4 @@ Verticales, sin textos ni marcas. Ver `videos/PLAN-SANIDAD.md` para no repetir s
 Portada (exclusiva): lago en calma con reflejo rosado del amanecer y flores en la orilla. `pink sunrise lake reflection flowers`.
 Título **arriba**: «ORACIÓN DE SANIDAD INTERIOR · NO ERES TU **ENFERMEDAD**».
 Reservas: reserva-espejo.jpg, reserva-charco.jpg.
+Retoques: biblia-flores → difuminar las páginas (texto en inglés) (x .17-.75, y .69-.93).
