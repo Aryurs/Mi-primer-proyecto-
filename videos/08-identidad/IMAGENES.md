@@ -25,3 +25,4 @@ Título **arriba**: «ORACIÓN DE SANIDAD INTERIOR · NO ERES TU **ENFERMEDAD**�
 Reservas: reserva-espejo.jpg, reserva-charco.jpg.
 Retoques: biblia-flores → difuminar las páginas (texto en inglés) (x .17-.75, y .69-.93).
 Retoques: invierno → bajar un poco el verde intenso del pasto de abajo.
+Retoques: dos-tazas → dar un tono más cálido (la foto es muy azulada) y bajar el verde de la pared.
