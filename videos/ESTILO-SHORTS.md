@@ -60,3 +60,7 @@ Mezclar **naturaleza** (la mayoría) con otras imágenes serenas que acerquen a 
 cruz, velas, luz entrando por una ventana, mesa con café junto a la ventana, personas de espaldas o en silueta en
 lugares tranquilos. Todo debe transmitir paz, esperanza, consuelo, fe, fortaleza, confianza, gratitud y aliento.
 Nunca imágenes médicas, de dolor, caras tristes o perturbadoras. Si alguna no le gusta a la dueña, se cambia.
+
+## Letra del título de la portada (desde el video 08)
+Oswald (peso 700) para el título grande: es más angosta y deja ver más la imagen. La etiqueta pequeña de arriba
+sigue en Poppins ExtraBold. La fuente está guardada en `videos/fuentes/`.
