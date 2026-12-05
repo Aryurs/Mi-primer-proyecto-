@@ -13,7 +13,7 @@ Verticales, sin textos ni marcas. Ver `videos/PLAN-SANIDAD.md` para no repetir s
 | 5 | capullo | «…han dejado de reconocerse por sus virtudes y capacidades…» | Capullo de flor todavía cerrado, con gotas de rocío | `flower bud closed dew` |
 | 6 | colina-sol | «Señor, ministra en sus corazones…» | Sol que asoma detrás de una colina con neblina | `sun rising behind hill mist` |
 | 7 | dos-tazas | «…amadas, escuchadas y consideradas…» | Dos tazas de café en una mesa junto a la ventana, luz cálida | `two coffee cups window warm light` |
-| 8 | amanecer-ventana | «Rompe toda creencia…» | Ventana que se abre a un amanecer, cortinas movidas por el viento | `open window sunrise curtains` |
+| 8 | salida-bosque | «Rompe toda creencia…» | Camino que sale del bosque hacia un campo abierto (ya elegida; darle luz cálida de mañana al cielo gris) | — |
 | 9 | flor-roca | «…un propósito más allá de sus limitaciones físicas.» | Flor que crece en una grieta de la roca | `flower growing in rock crack` |
 | 10 | manos-oracion | «…sabiduría para cuidar de su salud y buscar la ayuda…» | Manos juntas en oración con luz cálida de ventana | `praying hands window light` |
 | 11 | mariposa | «Señor Jesús, que puedan encontrar en ti una nueva esperanza» | Mariposa volando con luz de sol | `butterfly flying sunlight` |
