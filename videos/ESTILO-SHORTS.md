@@ -56,6 +56,7 @@ Siempre en la parte de arriba o al centro, nunca abajo: YouTube tapa la parte de
 del video (aprendido con «No es tu destino», que tenía el título abajo).
 
 ## Tipo de imágenes (desde el video 08)
-Preferir **paisajes y naturaleza** que transmitan paz y esperanza. Pocas personas, y nunca imágenes que
-puedan verse tristes, médicas o perturbadoras. Cuando una idea necesite una persona, usar siluetas o de
-espaldas en un paisaje.
+Mezclar **naturaleza** (la mayoría) con otras imágenes serenas que acerquen a Dios: Biblia abierta, manos en oración,
+cruz, velas, luz entrando por una ventana, mesa con café junto a la ventana, personas de espaldas o en silueta en
+lugares tranquilos. Todo debe transmitir paz, esperanza, consuelo, fe, fortaleza, confianza, gratitud y aliento.
+Nunca imágenes médicas, de dolor, caras tristes o perturbadoras. Si alguna no le gusta a la dueña, se cambia.
