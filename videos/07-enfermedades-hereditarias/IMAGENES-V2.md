@@ -29,3 +29,4 @@ Portada (exclusiva): sol dorado naciendo sobre un valle con niebla. `golden sunr
 Título **arriba**: «ORACIÓN POR SANIDAD GENERACIONAL · NO ES TU **DESTINO**».
 
 Audio: se conserva la voz hasta «Amén». Solo se genera el llamado final corto (~170 créditos) y se une.
+Retoques v2: nido → disimular la manguera negra arriba (diagonal x .05-.60, y .0-.22) y a la izquierda (x .0-.05, y .55-.78).
