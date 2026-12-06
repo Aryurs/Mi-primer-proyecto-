@@ -30,3 +30,4 @@ Título **arriba**: «ORACIÓN POR SANIDAD GENERACIONAL · NO ES TU **DESTINO**�
 
 Audio: se conserva la voz hasta «Amén». Solo se genera el llamado final corto (~170 créditos) y se une.
 Retoques v2: nido → disimular la manguera negra arriba (diagonal x .05-.60, y .0-.22) y a la izquierda (x .0-.05, y .55-.78).
+Retoques v2: neblina-lago → disimular la banderita sobre el muelle (x .56-.59, y .39-.44). Agua en movimiento desde y .60.
