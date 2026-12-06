@@ -56,10 +56,11 @@ Siempre en la parte de arriba o al centro, nunca abajo: YouTube tapa la parte de
 del video (aprendido con «No es tu destino», que tenía el título abajo).
 
 ## Tipo de imágenes (desde el video 08)
-Mezclar **naturaleza** (la mayoría) con otras imágenes serenas que acerquen a Dios: Biblia abierta, manos en oración,
-cruz, velas, luz entrando por una ventana, mesa con café junto a la ventana, personas de espaldas o en silueta en
-lugares tranquilos. Todo debe transmitir paz, esperanza, consuelo, fe, fortaleza, confianza, gratitud y aliento.
-Nunca imágenes médicas, de dolor, caras tristes o perturbadoras. Si alguna no le gusta a la dueña, se cambia.
+No tienen que ser solo de naturaleza. Cualquier imagen sirve si encaja con la frase y transmite paz, esperanza,
+consuelo, fe, fortaleza, confianza, gratitud o aliento: naturaleza, Biblia, manos en oración, cruz, velas, luz en
+una ventana, objetos cotidianos con sentido, personas de espaldas o en silueta en lugares tranquilos, etc.
+Evitar: imágenes médicas, de dolor, caras tristes o perturbadoras, tatuajes, marcas o textos. Si alguna no le gusta
+a la dueña, se cambia.
 
 ## Letra del título de la portada
 Poppins ExtraBold, como siempre (se probó Oswald en el video 08 y la dueña prefirió Poppins). Si el título es
