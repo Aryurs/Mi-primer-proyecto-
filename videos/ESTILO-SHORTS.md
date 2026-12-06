@@ -71,3 +71,8 @@ botones (de ~45 % del alto hacia abajo) y la columna derecha con me gusta/coment
 - **Subtítulos siempre en la parte de arriba** (entre 12 % y 40 % del alto), nunca abajo.
 - **Tarjeta final** («¿Te bendijo esta oración?» y botones) también arriba (≈ 12 %–47 %).
 - Títulos de portada y de apertura, arriba.
+
+## Volumen de la música (desde el 6 de diciembre de 2026)
+La dueña notó que casi no se escuchaba con -22 dB. Ahora la música va a -16 dB antes de la mezcla:
+queda unos 7 dB por debajo de la voz (antes unos 12 dB). Para remezclar un video ya hecho sin volver a armarlo,
+se rehace solo el audio con el mismo filtro y se une con `-c:v copy`.
