@@ -52,6 +52,6 @@ def texto(lineas, px, y_centro, interlinea=1.08):
     return out
 
 im.alpha_composite(texto([[("ORACIÓN", True), ("POR", True), ("SANIDAD", True), ("GENERACIONAL", True)]], 44, 170))
-im.alpha_composite(texto([[("VENCE", False), ("EL", False), ("TEMOR", True)], [("A", False), ("LAS", False), ("ENFERMEDADES", False)], [("HEREDITARIAS", False)]], 92, 360))
+im.alpha_composite(texto([[("VENCE", False), ("EL", False), ("TEMOR", True)], [("A", False), ("LAS", False), ("ENFERMEDADES", False)], [("HEREDITARIAS", False)]], 84, 395))
 im.convert("RGB").save(SALIDA, quality=94)
 print("listo", SALIDA)
