@@ -1,4 +1,4 @@
-"""Portada vertical del Short «No es tu destino» (versión 2), con el estilo fijo de los Shorts del canal.
+"""Portada vertical del Short «Vence el temor a las enfermedades hereditarias», con el estilo fijo de los Shorts del canal.
 
 Uso: python3 -I miniatura_short.py <foto.jpg> <carpeta_fuentes> <salida.jpg>
 """
@@ -52,6 +52,6 @@ def texto(lineas, px, y_centro, interlinea=1.08):
     return out
 
 im.alpha_composite(texto([[("ORACIÓN", True), ("POR", True), ("SANIDAD", True), ("GENERACIONAL", True)]], 44, 170))
-im.alpha_composite(texto([[("NO", False), ("ES", False), ("TU", False)], [("DESTINO", True)]], 118, 330))
+im.alpha_composite(texto([[("VENCE", False), ("EL", False), ("TEMOR", True)], [("A", False), ("LAS", False), ("ENFERMEDADES", False)], [("HEREDITARIAS", False)]], 92, 360))
 im.convert("RGB").save(SALIDA, quality=94)
 print("listo", SALIDA)
