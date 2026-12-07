@@ -40,6 +40,7 @@ Y una nota de IA: «This video was made with the help of AI tools (voice and edi
 - Una voz nativa por idioma (en la biblioteca de voces filtrar por idioma y acento: *English (American)*, *Portuguese (Brazilian)*).
   Usar la voz en español para otro idioma deja acento.
 - Misma voz y misma configuración en todos los videos de cada canal.
+- Inglés: **Lauren - Mystery Storyteller** (desde «Come and rest», 7 dic 2026). Portugués: pendiente, voz de mujer brasileña.
 
 ## Títulos, descripciones y hashtags
 
