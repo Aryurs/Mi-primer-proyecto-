@@ -78,3 +78,9 @@ La dueña notó que casi no se escuchaba con -22 dB, pero lo principal es la voz
 Ahora la música va a -19 dB antes de la mezcla (unos 10 dB por debajo de la voz; antes unos 12 dB).
 **Confirmado por la dueña con «Vence el temor…»: este es el volumen fijo para todos los videos siguientes.**
 Para remezclar un video ya hecho sin volver a armarlo, se rehace solo el audio con el mismo filtro y se une con `-c:v copy`.
+
+## Margen de arriba en la portada (desde el 7 de diciembre de 2026)
+En la cuadrícula del canal, YouTube recorta un poco arriba y abajo de la portada. Con la etiqueta dorada a
+y=170 (de 1920) quedaba pegada al borde («montada arriba»). Regla: la etiqueta dorada nunca más arriba de
+y≈280, y el título grande empieza debajo, con su separación (como en «Tu enfermedad no define tu identidad»,
+que se ve bien con la etiqueta a y=240 y el título en tres líneas desde ~y=330).
