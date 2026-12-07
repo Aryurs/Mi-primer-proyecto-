@@ -93,3 +93,11 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
   Enlace: Canal do YouTube → youtube.com/@OracoesMinhaConexaoDivina.
 - No hay páginas duplicadas: Facebook muestra cada página dos veces en «Tus páginas» (una con «Cambiar», para
   usar Facebook como la página, y otra con «Administrar página», que abre Meta Business Suite).
+
+### Reglas para los videos doblados (7 dic 2026)
+Se aplican las mismas reglas de `videos/ESTILO-SHORTS.md`: subtítulos, títulos y tarjeta final arriba (zona
+segura), portada con el título arriba y margen superior, música a -19 dB, llamado final corto, video de menos
+de 2 minutos cuando se pueda, etiqueta de IA al publicar, nada de promesas médicas o económicas.
+Textos de pantalla traducidos (título de apertura, «Let us pray» / «Oremos», tarjeta final:
+DID THIS PRAYER BLESS YOU? · SUBSCRIBE/FOLLOW · LIKE — ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE/SIGA · CURTIR).
+La dueña no tiene quien revise inglés o portugués: revisar las traducciones con especial cuidado.
