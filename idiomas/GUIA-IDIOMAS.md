@@ -89,7 +89,7 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
 - **Inglés — creada el 7 dic 2026:** Prayers: My Divine Connection · Creador(a) digital · foto perfil-en.jpg,
   portada portada-facebook-en.jpg, bio «Christian prayers for every moment of your life. United in prayer 🙏»,
   enlace YouTube Channel → youtube.com/@PrayersMyDivineConnection.
-- **Portugués — pendiente.** Bio: «Orações cristãs para cada momento da sua vida. Unidos em oração 🙏».
+- **Portugués — creada el 7 dic 2026:** Orações: Minha Conexão Divina · Creador(a) digital · perfil-pt.jpg, portada-facebook-pt.jpg. Bio: «Orações cristãs para cada momento da sua vida. Unidos em oração 🙏».
   Enlace: Canal do YouTube → youtube.com/@OracoesMinhaConexaoDivina.
 - No hay páginas duplicadas: Facebook muestra cada página dos veces en «Tus páginas» (una con «Cambiar», para
   usar Facebook como la página, y otra con «Administrar página», que abre Meta Business Suite).
