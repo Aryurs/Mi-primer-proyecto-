@@ -18,11 +18,7 @@ Nós te agradecemos, Senhor, porque tu estás no controle.
 
 No poderoso nome de Jesus. Amém.
 
-Se esta oração abençoou a sua vida, deixe o seu like, escreva AMÉM nos comentários e compartilhe com alguém que precisa ouvir estas palavras.
-
-Se você gosta do nosso conteúdo, siga o canal para receber cada nova oração.
-
-A sua interação nos ajuda a levar a mensagem de Deus a mais corações!
+Se esta oração abençoou a sua vida, escreva AMÉM, deixe o seu like e compartilhe. Assim você nos ajuda a levar a mensagem de Deus a mais corações.
 
 Deus abençoe você!
 

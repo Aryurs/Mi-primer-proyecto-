@@ -18,11 +18,7 @@ Thank you, Lord, because you are in control.
 
 In the mighty name of Jesus. Amen.
 
-If this prayer has blessed your life, give it a like, write AMEN in the comments, and share it with someone who needs to hear these words.
-
-If you enjoy our content, follow us to receive every new prayer.
-
-Your interaction helps us carry God's message to more hearts!
+If this prayer blessed your life, write AMEN, give it a like and share it. This way you help us carry God's message to more hearts.
 
 God bless you!
 
