@@ -34,7 +34,9 @@ A prayer for the weary heart. If you are tired in body, mind and soul, bring it 
 
 Write AMEN if you receive this prayer, and share it with someone who needs rest today.
 
-[NIV credit line, copied from Biblica's permissions page]
+Scripture quotations taken from The Holy Bible, New International Version® NIV® Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide.
+
+This video was made with the help of AI tools (voice and editing).
 
 #shorts #prayer #christianprayer #jesus #faith #rest #matthew1128 #prayertime #godisgood #encouragement
 
