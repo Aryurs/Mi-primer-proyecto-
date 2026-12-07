@@ -20,6 +20,12 @@ Cada video traducido vive en su carpeta: `videos/NN-nombre/en.md` y `videos/NN-n
 
 Elegir una por canal y no mezclarlas dentro del mismo video.
 
+**Decisión (7 dic 2026, la dueña lo deja a criterio de Claude):** inglés con **NIV** y portugués con **ARC** en todos los videos.
+La descripción lleva siempre, al final y antes de los hashtags, la línea de crédito de la versión:
+- NIV: «Scripture quotations taken from The Holy Bible, New International Version® NIV® Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide.»
+- ARC: «Texto bíblico: Almeida Revista e Corrigida (ARC), © Sociedade Bíblica do Brasil.»
+Y una nota de IA: «This video was made with the help of AI tools (voice and editing).» / «Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).»
+
 ## Cómo adaptar
 
 - **Inglés:** «Heavenly Father», «Lord», «in the mighty name of Jesus. Amen.» Frases cortas; nada de «thee/thou» fuera de citas KJV.

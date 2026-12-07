@@ -34,6 +34,10 @@ Uma oração para o coração cansado. Se você está esgotado no corpo, na ment
 
 Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa de descanso hoje.
 
+Texto bíblico: Almeida Revista e Corrigida (ARC), © Sociedade Bíblica do Brasil.
+
+Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).
+
 #shorts #oração #oraçãopoderosa #jesus #fé #palavradedeus #descanso #mateus1128 #deus #evangelho
 
 ## Textos da tela
