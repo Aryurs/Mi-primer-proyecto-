@@ -84,3 +84,6 @@ En la cuadrícula del canal, YouTube recorta un poco arriba y abajo de la portad
 y=170 (de 1920) quedaba pegada al borde («montada arriba»). Regla: la etiqueta dorada nunca más arriba de
 y≈280, y el título grande empieza debajo, con su separación (como en «Tu enfermedad no define tu identidad»,
 que se ve bien con la etiqueta a y=240 y el título en tres líneas desde ~y=330).
+Además, el botón de tres puntos de la cuadrícula tapa la esquina superior derecha: con la etiqueta a y=330 y
+de lado a lado («PRAYER FOR THE WEARY SOUL», 7 dic 2026) los puntos tocaban la última letra. Si la etiqueta es
+larga, bajarla a y≈380 o achicarla para que deje ~90 px libres a cada lado.
