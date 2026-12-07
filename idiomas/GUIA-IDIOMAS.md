@@ -91,5 +91,5 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
   enlace YouTube Channel → youtube.com/@PrayersMyDivineConnection.
 - **Portugués — pendiente.** Bio: «Orações cristãs para cada momento da sua vida. Unidos em oração 🙏».
   Enlace: Canal do YouTube → youtube.com/@OracoesMinhaConexaoDivina.
-- **Pendiente:** revisar las dos páginas «Oraciones: Mi Conexión Divina» (posible duplicado al reiniciarse la app);
-  no borrar hasta confirmar cuál tiene los seguidores y los Reels.
+- No hay páginas duplicadas: Facebook muestra cada página dos veces en «Tus páginas» (una con «Cambiar», para
+  usar Facebook como la página, y otra con «Administrar página», que abre Meta Business Suite).
