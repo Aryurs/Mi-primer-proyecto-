@@ -10,7 +10,7 @@ FOTOS, VOZ, MUSICA, FUENTES, SALIDA = sys.argv[1:6]
 TRABAJO = os.path.join(os.path.dirname(os.path.abspath(SALIDA)), "trabajo-" + os.path.splitext(os.path.basename(SALIDA))[0])
 os.makedirs(TRABAJO, exist_ok=True)
 W, H, FPS = 1080, 1920, 30
-FIN_VOZ = 128.8
+FIN_VOZ = float(sys.argv[sys.argv.index("--fin") + 1]) if "--fin" in sys.argv else 128.8   # --fin: otra voz
 TARJETA = 5.0                       # «¿Te bendijo esta oración?» al final
 DURACION = FIN_VOZ + TARJETA
 DORADO, BLANCO = (253, 184, 19), (255, 255, 255)
@@ -57,7 +57,7 @@ def silabas(p):
     return max(1, len(re.findall(r"[aeiouy]+", p)))
 
 import json
-PALABRAS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "palabras-pt.json"), encoding="utf-8"))
+PALABRAS = json.load(open(sys.argv[sys.argv.index("--palabras") + 1] if "--palabras" in sys.argv else os.path.join(os.path.dirname(os.path.abspath(__file__)), "palabras-pt.json"), encoding="utf-8"))
 def tiempos_frases():
     """Inicio y fin de cada frase según la sincronía palabra por palabra (alinear.py)."""
     out, k = [], 0
