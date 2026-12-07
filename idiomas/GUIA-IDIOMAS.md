@@ -101,6 +101,10 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
 - No hay páginas duplicadas: Facebook muestra cada página dos veces en «Tus páginas» (una con «Cambiar», para
   usar Facebook como la página, y otra con «Administrar página», que abre Meta Business Suite).
 
+### Instagram
+Solo hay Instagram en español (@oracionesmiconexiondivina). Los videos en inglés y portugués van a YouTube y
+a la página de Facebook de su idioma; no se suben a Instagram.
+
 ### Reglas para los videos doblados (7 dic 2026)
 Se aplican las mismas reglas de `videos/ESTILO-SHORTS.md`: subtítulos, títulos y tarjeta final arriba (zona
 segura), portada con el título arriba y margen superior, música a -19 dB, llamado final corto, video de menos
