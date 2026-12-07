@@ -84,3 +84,12 @@ La foto de perfil y el banner del canal en español llevan texto en español: ha
   Foto, banner y descripción publicados. País: Colombia. Palabras clave en portugués. Público: «no creado para niños».
 - **Verificación por teléfono:** pendiente en los dos canales nuevos (el número de la dueña ya verificó 2 cuentas
   este año). No hace falta para subir Shorts. Opciones: esperar un año o usar el número de un familiar de confianza.
+
+### Páginas de Facebook
+- **Inglés — creada el 7 dic 2026:** Prayers: My Divine Connection · Creador(a) digital · foto perfil-en.jpg,
+  portada portada-facebook-en.jpg, bio «Christian prayers for every moment of your life. United in prayer 🙏»,
+  enlace YouTube Channel → youtube.com/@PrayersMyDivineConnection.
+- **Portugués — pendiente.** Bio: «Orações cristãs para cada momento da sua vida. Unidos em oração 🙏».
+  Enlace: Canal do YouTube → youtube.com/@OracoesMinhaConexaoDivina.
+- **Pendiente:** revisar las dos páginas «Oraciones: Mi Conexión Divina» (posible duplicado al reiniciarse la app);
+  no borrar hasta confirmar cuál tiene los seguidores y los Reels.
