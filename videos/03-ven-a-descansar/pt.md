@@ -44,7 +44,7 @@ Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).
 
 ## Textos da tela
 
-- Capa: ORAÇÃO PARA A ALMA CANSADA · VINDE E **DESCANSAI**
+- Capa: ORAÇÃO PARA A ALMA CANSADA · VINDE A MIM E **DESCANSAI**
 - Título de abertura: ORAÇÃO PARA · QUEM ESTÁ PASSANDO · POR UM **CANSAÇO PROFUNDO**
 - Oremos: O R E M O S
 - Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR
