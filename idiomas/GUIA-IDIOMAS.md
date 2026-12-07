@@ -24,6 +24,7 @@ Elegir una por canal y no mezclarlas dentro del mismo video.
 La descripción lleva siempre, al final y antes de los hashtags, la línea de crédito de la versión:
 - NIV: «Scripture quotations taken from The Holy Bible, New International Version® NIV® Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide.»
 - ARC: «Texto bíblico: Almeida Revista e Corrigida (ARC), © Sociedade Bíblica do Brasil.»
+Luego el crédito de las fotos, sin «.com» para que Facebook no muestre la tarjeta del enlace: «Images from Unsplash and Pexels.» / «Imagens do Unsplash e do Pexels.»
 Y una nota de IA: «This video was made with the help of AI tools (voice and editing).» / «Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).»
 
 ## Cómo adaptar

@@ -36,6 +36,8 @@ Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precis
 
 Texto bíblico: Almeida Revista e Corrigida (ARC), © Sociedade Bíblica do Brasil.
 
+Imagens do Unsplash e do Pexels.
+
 Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).
 
 #shorts #oração #oraçãopoderosa #jesus #fé #palavradedeus #descanso #mateus1128 #deus #evangelho
