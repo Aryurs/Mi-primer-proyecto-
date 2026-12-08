@@ -16,7 +16,7 @@ Te pedimos que destruyas toda estructura de carencia, pobreza y escasez. Dios vi
 
 Señor, restaura lo que se ha perdido y devuelve las oportunidades que nos fueron arrebatadas.
 
-En el poderoso nombre de Jesús, creemos que llega a su fin toda etapa de oscuridad que ha venido afectando nuestras finanzas, y que entramos en una nueva temporada marcada por tu provisión, tu gracia y tu favor.
+En el poderoso nombre de Jesús, creemos que llega a su fin toda etapa de oscuridad que ha venido afectando nuestras finanzas, y que entramos en una nueva temporada marcada por tu provisión y tu gracia.
 
 Gracias, Señor, porque tú tienes el control. En el nombre poderoso de Jesús. Amén.
 
