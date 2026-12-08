@@ -37,7 +37,7 @@ Los videos terminados (mp4) no se guardan en el repositorio: pesan mucho. Se reh
 
 - Español: videos 01 a 08 publicados.
 - Inglés y portugués: «Ven a descansar» (03) hecho y publicado en YouTube y Facebook.
-  Voces: inglés **Lauren - Mystery Storyteller**; portugués **Angel - Warm & Soothing** (acento brasileño).
+  Voces: español **Jhenny - Gentle, Soothing and Meditative**; inglés **Lauren - Mystery Storyteller**; portugués **Angel - Warm & Soothing** (acento brasileño).
   Instagram solo en español.
 - Páginas de Facebook en inglés y portugués creadas, con su publicación de bienvenida fijada.
 
