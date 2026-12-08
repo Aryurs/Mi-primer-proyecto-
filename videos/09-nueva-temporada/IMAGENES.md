@@ -10,7 +10,7 @@ No repetir: trigo/espigas no se ha usado; tampoco tierra agrietada, yugo, cadena
 | 1 | trigal | Introducción | Campo de trigo dorado al amanecer, con cielo despejado arriba | `wheat field sunrise` |
 | 2 | rayos | «Bendito y soberano Dios…» | Rayos de sol entre nubes sobre montañas, cielo inmenso | `sun rays through clouds mountains` |
 | 3 | tierra-seca | «Clamamos por quienes viven bajo el yugo de la escasez…» | Tierra seca y agrietada, quizá con una planta pequeña | `dry cracked earth` |
-| 4 | biblia-trigo | «Señor, creemos en tu fidelidad…» | Biblia abierta en una mesa de madera con espigas de trigo, luz cálida | `bible wheat wooden table` |
+| 4 | biblia | «Señor, creemos en tu fidelidad…» | Biblia abierta en una mesa de madera con espigas de trigo, luz cálida | `bible wheat wooden table` |
 | 5 | manos-semillas | «Confiamos en que tu mano proveedora…» | Manos abiertas sosteniendo granos o semillas | `hands holding grain` |
 | 6 | cadena | «Te pedimos que destruyas toda estructura de carencia…» | Cadenas que caen sobre una mano abierta, fondo negro (ya elegida) | — |
 | 7 | rio-desierto | «Dios vivo y eterno, manifiéstate…» | Río que corre entre rocas del desierto o un cañón | `river desert canyon` |
@@ -29,5 +29,5 @@ Título **arriba**: «ORACIÓN CONTRA LA ESCASEZ · UNA NUEVA TEMPORADA DE **PRO
 
 Retoques: arado → borrar la firma «© Saáiii» abajo al centro (x .45-.56, y .95-.98). Recorte vertical centrado en x≈.42
 para que entren el campesino y los bueyes.
-Retoques: biblia-trigo → difuminar todo el texto de las páginas (en inglés y legible, con el subtítulo «Warning Against
-Sexual Sin», que no debe verse): páginas x .00-.80, y .14-.68. Dar un tono más cálido (la foto es muy blanca).
+Retoques: biblia (Biblia abierta en los Salmos sobre mesa de madera) → difuminar un poco el texto de las páginas
+(x .26-.80, y .37-.64). Reserva: reservas/biblia-trigo.jpg (texto legible con un subtítulo inadecuado).
