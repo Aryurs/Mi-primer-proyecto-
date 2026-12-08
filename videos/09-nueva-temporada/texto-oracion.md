@@ -25,3 +25,19 @@ Gracias, Señor, porque tú tienes el control. En el nombre poderoso de Jesús. 
 Si esta oración bendijo tu vida, escribe AMÉN, dale «Me gusta» y compártela. Así nos ayudas a llevar el mensaje de Dios a más corazones.
 
 ¡Dios te bendiga!
+
+## Título
+
+Oración para romper los ciclos de escasez | Una nueva temporada de provisión
+
+## Descripción
+
+Una oración para quienes atraviesan escasez y dificultades económicas. Pon tu confianza en Dios, nuestro proveedor: Él conoce cada una de tus necesidades.
+
+«Mi Dios, pues, suplirá todo lo que os falta conforme a sus riquezas en gloria en Cristo Jesús». Filipenses 4:19 (RVR1960)
+
+Escribe AMÉN si recibes esta oración y compártela con alguien que la necesite hoy.
+
+Imágenes tomadas de Unsplash y Pexels.
+
+#shorts #oración #oraciónpoderosa #provisión #fe #Dios #Jesús #filipenses419 #oraciónporlasfinanzas #palabradeDios
