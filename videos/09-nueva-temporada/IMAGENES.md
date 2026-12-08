@@ -26,3 +26,6 @@ No repetir: trigo/espigas no se ha usado; tampoco tierra agrietada, yugo, cadena
 Portada (exclusiva): camino de tierra entre campos dorados de trigo con el sol bajo, mucho cielo arriba.
 `road through wheat field sunset`.
 Título **arriba**: «ORACIÓN CONTRA LA ESCASEZ · UNA NUEVA TEMPORADA DE **PROVISIÓN**».
+
+Retoques: arado → borrar la firma «© Saáiii» abajo al centro (x .45-.56, y .95-.98). Recorte vertical centrado en x≈.42
+para que entren el campesino y los bueyes.
