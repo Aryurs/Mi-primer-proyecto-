@@ -29,3 +29,5 @@ Título **arriba**: «ORACIÓN CONTRA LA ESCASEZ · UNA NUEVA TEMPORADA DE **PRO
 
 Retoques: arado → borrar la firma «© Saáiii» abajo al centro (x .45-.56, y .95-.98). Recorte vertical centrado en x≈.42
 para que entren el campesino y los bueyes.
+Retoques: biblia-trigo → difuminar todo el texto de las páginas (en inglés y legible, con el subtítulo «Warning Against
+Sexual Sin», que no debe verse): páginas x .00-.80, y .14-.68. Dar un tono más cálido (la foto es muy blanca).
