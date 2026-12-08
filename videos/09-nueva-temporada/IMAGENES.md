@@ -16,7 +16,7 @@ No repetir: trigo/espigas no se ha usado; tampoco tierra agrietada, yugo, cadena
 | 7 | rio-desierto | «Dios vivo y eterno, manifiéstate…» | Río que corre entre rocas del desierto o un cañón | `river desert canyon` |
 | 8 | yugo | «Restablece nuestra economía…» | Yugo de madera antiguo apoyado en el pasto o una cerca | `old wooden yoke` |
 | 9 | pan | «Que nuestras manos nunca más vuelvan a estar vacías.» | Canasta con pan casero en una mesa, luz de ventana | `bread basket rustic table` |
-| 10 | sembrar | «Abre puertas de trabajo digno…» | Manos plantando una plántula en la tierra | `hands planting seedling` |
+| 10 | sembrar | «Provee empleos estables…» | Manos plantando una plántula en la tierra | `hands planting seedling` |
 | 11 | puerta | «Señor, restaura lo que se ha perdido…» | Puerta abierta de madera con luz que entra, o hacia un campo | `open door sunlight` |
 | 12 | nubes-abren | «…llega a su fin toda etapa de oscuridad…» | Nubes de tormenta que se abren y dejan pasar el sol sobre un campo | `storm clouds clearing sunlight field` |
 | 13 | cosecha | «…una nueva temporada marcada por tu provisión…» | Fardos de trigo o campo cosechado con luz dorada | `harvest hay bales golden` |
