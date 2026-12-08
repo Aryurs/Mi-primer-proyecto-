@@ -3,6 +3,8 @@
 1. **Serie de finanzas** (3 oraciones). Cuidado con YouTube: no prometer dinero, riqueza o milagros económicos
    seguros; no pedir dinero ni «siembras»; nada de «comparte y recibirás». Pedir provisión, sabiduría para
    administrar, trabajo, paz ante las deudas y confianza en Dios está bien.
+   - 09 «Una nueva temporada de provisión» (escasez y provisión, con trabajo digno).
+   - Próxima: oración por la administración financiera (sabiduría para administrar).
 2. **Varias oraciones de agradecimiento** (el tema que mejor funcionó: 2.9 K vistas, 101,5 % de retención,
    muy compartido por WhatsApp). Títulos con lo que la gente busca: «oración de agradecimiento a Dios».
 3. **Páginas de Facebook en inglés y portugués** (portadas ya hechas en `idiomas/imagenes/`).
