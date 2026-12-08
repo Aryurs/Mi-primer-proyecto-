@@ -32,3 +32,4 @@ para que entren el campesino y los bueyes.
 Retoques: biblia (Biblia abierta en los Salmos sobre mesa de madera) → difuminar un poco el texto de las páginas
 (x .26-.80, y .37-.64). Reserva: reservas/biblia-trigo.jpg (texto legible con un subtítulo inadecuado).
 Retoques: puerta → oscurecer el pedacito de vitral de colores arriba al centro (x .49-.68, y .00-.06) para que no distraiga.
+Retoques: nubes-abren → disimular la torre eléctrica a la izquierda (x .06-.10, y .69-.75); la foto tiene grano, no subir nitidez.
