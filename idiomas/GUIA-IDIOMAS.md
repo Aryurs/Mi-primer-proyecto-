@@ -41,7 +41,7 @@ Y una nota de IA: «This video was made with the help of AI tools (voice and edi
   Usar la voz en español para otro idioma deja acento.
 - Misma voz y misma configuración en todos los videos de cada canal.
 - Español: **Jhenny - Gentle, Soothing and Meditative** (desde el primer video; ajustes s50, sim75, modelo v4).
-- Inglés: **Lauren - Mystery Storyteller** (desde «Come and rest», 7 dic 2026). Portugués: **Angel - Warm & Soothing** (acento brasileño, 7 dic 2026; se comparó con otra voz casi idéntica y se eligió esta).
+- Inglés: **Lauren - Mystery Storyteller** (usada en «Come and rest», 7 dic 2026). La dueña piensa cambiarla (8 dic): buscar una voz de mujer suave y meditativa, parecida a Jhenny. Portugués: **Angel - Warm & Soothing** (acento brasileño, 7 dic 2026; se comparó con otra voz casi idéntica y se eligió esta). **Fija** (confirmado el 8 dic 2026).
 
 ## Títulos, descripciones y hashtags
 
