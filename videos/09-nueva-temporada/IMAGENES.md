@@ -12,9 +12,9 @@ No repetir: trigo/espigas no se ha usado; tampoco tierra agrietada, yugo, cadena
 | 3 | tierra-seca | «Clamamos por quienes viven bajo el yugo de la escasez…» | Tierra seca y agrietada, quizá con una planta pequeña | `dry cracked earth` |
 | 4 | biblia-trigo | «Señor, creemos en tu fidelidad…» | Biblia abierta en una mesa de madera con espigas de trigo, luz cálida | `bible wheat wooden table` |
 | 5 | manos-semillas | «Confiamos en que tu mano proveedora…» | Manos abiertas sosteniendo granos o semillas | `hands holding grain` |
-| 6 | cadena | «Te pedimos que destruyas toda estructura de carencia…» | Cadena rota, fondo sencillo | `broken chain` |
+| 6 | cadena | «Te pedimos que destruyas toda estructura de carencia…» | Cadenas que caen sobre una mano abierta, fondo negro (ya elegida) | — |
 | 7 | rio-desierto | «Dios vivo y eterno, manifiéstate…» | Río que corre entre rocas del desierto o un cañón | `river desert canyon` |
-| 8 | yugo | «Restablece nuestra economía…» | Yugo de madera antiguo apoyado en el pasto o una cerca | `old wooden yoke` |
+| 8 | arado | «Restablece nuestra economía…» | Bueyes arando con su yugo, o un campo recién arado al amanecer (no se encontró el yugo solo) | `oxen plowing field` · `plowed field sunrise` |
 | 9 | pan | «Que nuestras manos nunca más vuelvan a estar vacías.» | Canasta con pan casero en una mesa, luz de ventana | `bread basket rustic table` |
 | 10 | sembrar | «Provee empleos estables…» | Manos plantando una plántula en la tierra | `hands planting seedling` |
 | 11 | puerta | «Señor, restaura lo que se ha perdido…» | Puerta abierta de madera con luz que entra, o hacia un campo | `open door sunlight` |
