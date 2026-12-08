@@ -8,6 +8,8 @@ Duración estimada: 1:55.
 
 Esta oración está dirigida a romper los ciclos de escasez y abrir paso a una nueva temporada de provisión.
 
+Oremos.
+
 Bendito y soberano Dios, exaltamos tu grandeza y reconocemos que tu poder es infinito e ilimitado.
 
 Clamamos por quienes viven bajo el yugo de la escasez y las limitaciones económicas. Señor, creemos en tu fidelidad y nos aferramos a tu Palabra. Confiamos en que tu mano proveedora suplirá nuestras necesidades conforme a tus riquezas en gloria en Cristo Jesús.
