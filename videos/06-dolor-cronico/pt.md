@@ -1,7 +1,7 @@
 # Entrego a ti a minha dor · Português do Brasil (YouTube Shorts / Reels do Facebook)
 
 Bíblia: ARC no versículo da descrição (1 Pedro 5:7). As mesmas fotos, na mesma ordem do vídeo em espanhol.
-Voz: Angel - Warm & Soothing. Política de saúde: a oração pede a Deus e ora pelos profissionais da saúde; nada sugere
+Voz: Aninha - Warm, Calm and Soothing. Política de saúde: a oração pede a Deus e ora pelos profissionais da saúde; nada sugere
 deixar o tratamento nem promete cura.
 
 ## Texto para o ElevenLabs
