@@ -7,7 +7,10 @@ cd "$(dirname "$0")"
 D="$1"; LG="$2"; A="$3"
 cp "$A" "$D/voz-$LG.mp3"
 [ -f "$D/alinear_$LG.py" ] || cp "09-nueva-temporada/alinear_$LG.py" "$D/"
-FIN=$(ffmpeg -i "$D/voz-$LG.mp3" -af silencedetect=n=-45dB:d=0.1 -f null - 2>&1 | grep -o "silence_start: [0-9.]*" | tail -1 | awk '{print $2}')
+# fin de voz: inicio del silencio final; si el audio termina sin silencio, la duración menos 0,1 s
+DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$D/voz-$LG.mp3")
+FIN=$(ffmpeg -i "$D/voz-$LG.mp3" -af silencedetect=n=-45dB:d=0.1 -f null - 2>&1 | grep -o "silence_\(start\|end\): [0-9.]*" | \
+      awk -v dur="$DUR" '/start/{s=$2; e=""} /end/{e=$2} END{if (s=="" || (e!="" && e < dur-0.05)) printf "%.2f", dur-0.1; else print s}')
 ffmpeg -i "$D/voz-$LG.mp3" -af silencedetect=n=-40dB:d=0.15 -f null - 2>&1 | grep -o "silence_\(start\|end\): [0-9.]*" | awk '{print $2}' | paste -sd' ' > "$D/pausas-$LG.txt"
 python3 -I - "$D/doblaje.json" "$LG" "$FIN" <<'E'
 import json, sys
