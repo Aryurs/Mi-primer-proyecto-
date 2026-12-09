@@ -38,7 +38,7 @@ Los videos terminados (mp4) no se guardan en el repositorio: pesan mucho. Se reh
 - Español: videos 01 a 09 publicados (09 con la introducción más pausada: `voz-original.mp3` es la de ElevenLabs).
 - Inglés y portugués: «Ven a descansar» (03) y «Nueva temporada de provisión» (09) hechos.
   Voces: español **Jhenny - Gentle, Soothing and Meditative**; inglés **Clara - Relaxing, Calm and Soothing** (desde el 09;
-  el 03 quedó con Lauren y no se rehace); portugués **Angel - Warm & Soothing** (acento brasileño).
+  el 03 quedó con Lauren y no se rehace); portugués **Miranda - Calm & Serene** desde el 9 dic (antes Angel - Warm & Soothing en 03, 06, 09 y 02).
   Base para doblar: `09-nueva-temporada/render_short_en.py` / `render_short_pt.py` (aceptan `--fin`). En PT detectar pausas
   con `silencedetect=n=-40dB:d=0.15` (con d=0.25 se pierden pausas y la alineación se corre).
 - Instagram (solo en español, @oracionesmiconexiondivina) creado el 3 dic 2026. Estadísticas de «Deposito en ti mi dolor»
