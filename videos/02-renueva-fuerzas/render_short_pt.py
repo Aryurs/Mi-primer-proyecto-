@@ -10,7 +10,7 @@ FOTOS, VOZ, MUSICA, FUENTES, SALIDA = sys.argv[1:6]
 TRABAJO = os.path.join(os.path.dirname(os.path.abspath(SALIDA)), "trabajo-" + os.path.splitext(os.path.basename(SALIDA))[0])
 os.makedirs(TRABAJO, exist_ok=True)
 W, H, FPS = 1080, 1920, 30
-FIN_VOZ = float(sys.argv[sys.argv.index("--fin") + 1]) if "--fin" in sys.argv else 0
+FIN_VOZ = float(sys.argv[sys.argv.index("--fin") + 1]) if "--fin" in sys.argv else 114.42
 TARJETA = 5.0                       # «¿Te bendijo esta oración?» al final
 DURACION = FIN_VOZ + TARJETA
 DORADO, BLANCO = (253, 184, 19), (255, 255, 255)
@@ -238,8 +238,8 @@ def sprites_bloque(b):
     return out
 
 TITULO = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-TITULO.alpha_composite(capa_texto([[("ORAÇÃO", False), ("PARA", False)]], 40, H * 0.14))
-TITULO.alpha_composite(capa_texto([[("RENOVAR", True), ("AS", True), ("FORÇAS", True)], [("DIANTE", False), ("DO", False)], [("ESGOTAMENTO", False)]], 76, H * 0.25))
+TITULO.alpha_composite(capa_texto([[("ORAÇÃO", True), ("PARA", True)]], 40, H * .14))
+TITULO.alpha_composite(capa_texto([[("RENOVAR", True)], [("AS", False), ("FORÇAS", True)], [("DIANTE", False), ("DO", False)], [("ESGOTAMENTO", False)]], 76, H * .25))
 OREMOS = capa_texto([[("O R E M O S", True)]], 80, H * .24)
 
 def emoji(ch, px):

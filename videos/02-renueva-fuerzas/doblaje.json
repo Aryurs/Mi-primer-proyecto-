@@ -135,7 +135,7 @@
    "clamor",
    "vida"
   ],
-  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"PARA\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"RENOVAR\", True), (\"AS\", True), (\"FORÇAS\", True)], [(\"DIANTE\", False), (\"DO\", False)], [(\"ESGOTAMENTO\", False)]], 76, H * 0.25))",
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", True), (\"PARA\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"RENOVAR\", True)], [(\"AS\", False), (\"FORÇAS\", True)], [(\"DIANTE\", False), (\"DO\", False)], [(\"ESGOTAMENTO\", False)]], 76, H * .25))",
   "portada": [
    "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"CONTRA\", True), (\"O\", True), (\"CANSAÇO\", True)]], 46, 330))",
    "im.alpha_composite(texto([[(\"RENOVA\", False)], [(\"AS\", False), (\"MINHAS\", False)], [(\"FORÇAS\", True)]], 112, 560))"
@@ -152,6 +152,7 @@
    "Título de abertura: ORAÇÃO PARA · **RENOVAR AS FORÇAS** / DIANTE DO / ESGOTAMENTO",
    "Oremos: O R E M O S",
    "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
-  ]
+  ],
+  "fin": 114.42
  }
 }
