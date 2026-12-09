@@ -49,7 +49,11 @@ Los videos terminados (mp4) no se guardan en el repositorio: pesan mucho. Se reh
 
 ## Pendiente
 
-- Doblar al inglés y al portugués los demás videos (02, 04 a 08), usando `03-ven-a-descansar/render_short_en.py` y
-  `render_short_pt.py` como base.
+- Doblajes EN/PT: 03, 06 y 09 entregados. 02, 04, 05, 07 (versión 2) y 08: guiones, renders y portadas listos con
+  `videos/doblar.py` (datos en `NN/doblaje.json`); falta que la dueña genere los audios. Al recibir cada audio:
+  copiar a `voz-<lg>.mp3`, pausas con `silencedetect=n=-40dB:d=0.15` → `pausas-<lg>.txt`, fin de voz con -45dB,
+  `alinear_<lg>.py` (copiar de 09), poner `fin` en doblaje.json o pasar `--fin`, revisar tramos, renderizar con
+  `--fotos` de doblaje.json (07 usa fotos-v2). La dueña los guarda en el teléfono y los sube los días sin video nuevo.
+- 01 no tiene las fotos en el proyecto (solo las tenía la dueña): para doblarlo hay que pedirle las fotos otra vez.
 - Tres oraciones de finanzas (cuidar la política de YouTube), luego varias de gratitud (las de gratitud funcionan muy bien).
 - Video largo horizontal de la serie de sanidad cuando la dueña diga que está completa.
