@@ -44,7 +44,7 @@ Los videos terminados (mp4) no se guardan en el repositorio: pesan mucho. Se reh
 - Instagram (solo en español, @oracionesmiconexiondivina) creado el 3 dic 2026. Estadísticas de «Deposito en ti mi dolor»
   (9 dic): 70 vistas, 98,6 % no seguidores, 91 % desde la pestaña Reels, 3 seguidores nuevos; 56 % de omisiones
   (se van en los primeros 3 s) pero ~20 % ve casi toda la oración. Idea propuesta: versión para Instagram sin la portada
-  fija de 0,5 s, con frase gancho y voz desde el primer instante. Pendiente que la dueña diga si la prueba.
+  fija de 0,5 s, con frase gancho y voz desde el primer instante. Se hará con la PRÓXIMA oración (no se sube doble la del 09).
 - Páginas de Facebook en inglés y portugués creadas, con su publicación de bienvenida fijada.
 
 ## Pendiente
