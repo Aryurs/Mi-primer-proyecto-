@@ -33,12 +33,18 @@ Los videos terminados (mp4) no se guardan en el repositorio: pesan mucho. Se reh
 5. Dos versiones: Short de YouTube (botón rojo) y Reel de Facebook (botón azul). Revisar cuadros sueltos antes de enviar.
 6. Dar título, descripción y hashtags listos para copiar. Hacer commit y push.
 
-## Estado (7 de diciembre de 2026)
+## Estado (9 de diciembre de 2026)
 
-- Español: videos 01 a 08 publicados.
-- Inglés y portugués: «Ven a descansar» (03) hecho y publicado en YouTube y Facebook.
-  Voces: español **Jhenny - Gentle, Soothing and Meditative**; inglés **Lauren - Mystery Storyteller**; portugués **Angel - Warm & Soothing** (acento brasileño).
-  Instagram solo en español.
+- Español: videos 01 a 09 publicados (09 con la introducción más pausada: `voz-original.mp3` es la de ElevenLabs).
+- Inglés y portugués: «Ven a descansar» (03) y «Nueva temporada de provisión» (09) hechos.
+  Voces: español **Jhenny - Gentle, Soothing and Meditative**; inglés **Clara - Relaxing, Calm and Soothing** (desde el 09;
+  el 03 quedó con Lauren y no se rehace); portugués **Angel - Warm & Soothing** (acento brasileño).
+  Base para doblar: `09-nueva-temporada/render_short_en.py` / `render_short_pt.py` (aceptan `--fin`). En PT detectar pausas
+  con `silencedetect=n=-40dB:d=0.15` (con d=0.25 se pierden pausas y la alineación se corre).
+- Instagram (solo en español, @oracionesmiconexiondivina) creado el 3 dic 2026. Estadísticas de «Deposito en ti mi dolor»
+  (9 dic): 70 vistas, 98,6 % no seguidores, 91 % desde la pestaña Reels, 3 seguidores nuevos; 56 % de omisiones
+  (se van en los primeros 3 s) pero ~20 % ve casi toda la oración. Idea propuesta: versión para Instagram sin la portada
+  fija de 0,5 s, con frase gancho y voz desde el primer instante. Pendiente que la dueña diga si la prueba.
 - Páginas de Facebook en inglés y portugués creadas, con su publicación de bienvenida fijada.
 
 ## Pendiente
