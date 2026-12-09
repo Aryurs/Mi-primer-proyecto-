@@ -102,6 +102,7 @@ else:   # estilo más antiguo: subtítulos fijos al centro
     s = s.replace("H * .55", "H * .30")
 a = s.index("TITULO.alpha_composite("); b = s.index("\n", s.index("OREMOS = capa_texto"))
 s = s[:a] + C["titulo_apertura"] + "\n" + COMUN["oremos"] + s[b:]
+s = re.sub(r"volume=-\d+dB,afade=t=in", "volume=-16dB,afade=t=in", s)   # música de fondo audible en el teléfono
 s = s.replace("(W - icono.width) // 2, 650)", "(W - icono.width) // 2, 230)")
 s = re.sub(r'\[\("¿TE", False\), \("BENDIJO", False\), \("ESTA", False\), \("ORACIÓN\?", False\)\]\], 50, \d+\)',
            COMUN["pregunta"] + "], 50, 560)", s)
