@@ -24,3 +24,6 @@ de Unsplash o Pexels. Guardarlas en `fotos/` con el nombre de la tabla (`.jpg`).
 
 Portada (exclusiva): `portada.jpg`, amanecer dorado sobre un campo o montañas, con espacio arriba para el título.
 Buscar: `golden sunrise field mountains`.
+
+Nota técnica: el render de la 01 usa `<clave>.jpg` si existe en `fotos/` (recorte centrado). Al llegar la foto `lago`,
+revisar el efecto de agua (`HORIZONTE_LAGO`) o quitarlo, porque estaba ajustado a la foto original.

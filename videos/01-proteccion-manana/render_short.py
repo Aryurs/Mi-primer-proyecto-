@@ -57,6 +57,8 @@ FRASES = [  # (texto, foto que entra con la frase)
  ("y compártela con alguien que necesite escuchar estas palabras.", None),
  ("¡Tu interacción nos ayuda a llevar el mensaje de Dios a más corazones!", None),
 ]
+if "--texto" in sys.argv:          # texto para alinear.py
+    print(" ".join(t for t, _ in FRASES)); sys.exit(0)
 GRUPOS = [(0, 0, 0.0, 6.374), (1, 1, 7.004, 7.653), (2, 3, 8.290, 13.482), (4, 25, 13.961, 98.503),
           (26, 26, 99.013, 102.575), (27, 27, 103.130, 105.439), (28, 28, 105.924, 106.282), (29, 32, 107.234, FIN_VOZ)]
 
@@ -124,7 +126,9 @@ def preparar(clave_):
     ruta = os.path.join(TRABAJO, clave_ + ".jpg")
     if os.path.exists(ruta): return Image.open(ruta).convert("RGB")
     cod, cx, alto, cy = FOTO[clave_]
-    im = Image.open(os.path.join(FOTOS, cod + "-image.jpg")).convert("RGB"); w, h = im.size
+    nueva = os.path.join(FOTOS, clave_ + ".jpg")   # fotos nuevas para el doblaje: nombre = clave, recorte centrado
+    if os.path.exists(nueva): cx, alto, cy = .50, 1.0, .5
+    im = Image.open(nueva if os.path.exists(nueva) else os.path.join(FOTOS, cod + "-image.jpg")).convert("RGB"); w, h = im.size
     ch = h * alto; cw = ch * 9 / 16
     if cw > w: cw = w; ch = cw * 16 / 9
     x0 = min(max(0, cx * w - cw / 2), w - cw); y0 = min(max(0, cy * h - ch / 2), h - ch)

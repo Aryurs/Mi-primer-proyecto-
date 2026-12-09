@@ -1,0 +1,183 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "prado",
+  null,
+  null,
+  null,
+  "bebe",
+  "reloj",
+  "ventana",
+  null,
+  "hueco",
+  null,
+  null,
+  "colinas",
+  "rayo",
+  null,
+  "lago",
+  null,
+  "nubes",
+  null,
+  "sol",
+  null,
+  null,
+  "familia",
+  null,
+  "mano",
+  null,
+  null
+ ],
+ "foto_gracias": "brazos",
+ "foto_nombre": "cruz",
+ "fotos_cierre": [
+  "brazos",
+  "cruz",
+  null,
+  "cielo",
+  null,
+  null
+ ],
+ "en": {
+  "nombre": "Morning prayer for protection",
+  "parrafos": [
+   7,
+   13,
+   20
+  ],
+  "frases": [
+   "This prayer is for divine protection and covering throughout this new day.",
+   "Let us pray.",
+   "Good Father, at the dawn of this new day we come before you,",
+   "first of all to thank you.",
+   "Thank you for the gift of life,",
+   "because we did not wake up by chance,",
+   "but because in your great mercy you have chosen to sustain us once again",
+   "with the breath of your Spirit.",
+   "Today we lift up a prayer of protection,",
+   "asking you, Lord Jesus, to be the shield that protects us",
+   "and the armor that guards us.",
+   "May every step we take be under your care and protection,",
+   "and wherever danger lurks, may your covering arrive first,",
+   "before we come near any place.",
+   "Beloved Father, today guard our hearts",
+   "from everything that steals our peace.",
+   "Keep distractions and temptations far from us.",
+   "May your angels go before us, opening the way;",
+   "and if today we must face difficult decisions,",
+   "bring clarity to our thoughts so that we can choose wisely",
+   "and recognize what is good for us.",
+   "Today I ask you to bless my home, my family, our work",
+   "and every area of our lives.",
+   "We place this day in your hands,",
+   "trusting that, when it ends, we can say",
+   "that it was your kind hand that held us up."
+  ],
+  "clave": [
+   "protection",
+   "covering",
+   "life",
+   "mercy",
+   "spirit",
+   "shield",
+   "armor",
+   "peace",
+   "angels",
+   "wisely",
+   "family",
+   "hands",
+   "day"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"PROTECTION\", True), (\"AND\", False)], [(\"COVERING\", True), (\"ON\", False)], [(\"THIS\", False), (\"NEW\", False), (\"DAY\", False)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"MORNING\", True), (\"PRAYER\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"PROTECTION\", True)], [(\"FOR\", False), (\"THIS\", False)], [(\"NEW\", False), (\"DAY\", False)]], 112, 560))"
+  ],
+  "titulo": "Morning Prayer for Protection | Cover This New Day, Lord",
+  "descripcion": [
+   "Start your day in God's hands. A morning prayer for protection over your life, your home, your family and your work.",
+   "\"The LORD will watch over your coming and going both now and forevermore.\" Psalm 121:8 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone you want to cover in prayer today."
+  ],
+  "hashtags": "#shorts #prayer #morningprayer #protectionprayer #jesus #faith #psalm121 #christianprayer #godisgood #blessed",
+  "pantalla": [
+   "Cover: MORNING PRAYER · **PROTECTION** / FOR THIS / NEW DAY",
+   "Opening title: PRAYER FOR · **PROTECTION** AND / **COVERING** ON / THIS NEW DAY",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "Oração da manhã por proteção",
+  "parrafos": [
+   7,
+   13,
+   20
+  ],
+  "frases": [
+   "Esta oração é pela proteção e cobertura divina durante este novo dia.",
+   "Oremos.",
+   "Pai bondoso, neste novo amanhecer nos apresentamos diante de ti,",
+   "primeiramente para te agradecer.",
+   "Obrigado pelo presente da vida,",
+   "porque não acordamos por acaso,",
+   "mas porque, na tua grande misericórdia, decidiste nos sustentar mais uma vez",
+   "com o sopro do teu Espírito.",
+   "Neste dia levantamos uma oração de proteção,",
+   "pedindo que tu, Senhor Jesus, sejas o escudo que nos protege",
+   "e a couraça que nos guarda.",
+   "Que cada passo que dermos esteja sob o teu cuidado e proteção,",
+   "e que, onde o perigo estiver à espreita, chegue primeiro a tua cobertura,",
+   "antes que nos aproximemos de qualquer lugar.",
+   "Pai amado, neste dia guarda os nossos corações",
+   "de tudo aquilo que nos rouba a paz.",
+   "Afasta as distrações e as tentações.",
+   "Que os teus anjos vão adiante de nós, abrindo caminhos;",
+   "e se hoje tivermos que enfrentar decisões difíceis,",
+   "traz clareza aos nossos pensamentos para que possamos escolher com sabedoria",
+   "e reconhecer aquilo que nos convém.",
+   "Neste dia te peço que abençoes o meu lar, a minha família, o nosso trabalho",
+   "e cada uma das áreas das nossas vidas.",
+   "Entregamos este dia em tuas mãos,",
+   "confiando que, ao terminá-lo, possamos dizer",
+   "que foi a tua mão bondosa que nos sustentou."
+  ],
+  "clave": [
+   "proteção",
+   "cobertura",
+   "vida",
+   "misericórdia",
+   "espírito",
+   "escudo",
+   "couraça",
+   "paz",
+   "anjos",
+   "sabedoria",
+   "família",
+   "mãos",
+   "dia"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"PELA\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"PROTEÇÃO\", True), (\"E\", False)], [(\"COBERTURA\", True)], [(\"NESTE\", False), (\"NOVO\", False), (\"DIA\", False)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"DA\", True), (\"MANHÃ\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"PROTEÇÃO\", True)], [(\"PARA\", False), (\"ESTE\", False)], [(\"NOVO\", False), (\"DIA\", False)]], 112, 560))"
+  ],
+  "titulo": "Oração da manhã por proteção | Senhor, cobre este novo dia",
+  "descripcion": [
+   "Comece o seu dia nas mãos de Deus. Uma oração da manhã por proteção sobre a sua vida, o seu lar, a sua família e o seu trabalho.",
+   "\"O Senhor guardará a tua entrada e a tua saída, desde agora e para sempre.\" Salmos 121:8 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que você quer cobrir em oração hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãodamanhã #oraçãodeproteção #jesus #fé #salmo121 #oraçãopoderosa #bomdia #palavradedeus",
+  "pantalla": [
+   "Capa: ORAÇÃO DA MANHÃ · **PROTEÇÃO** / PARA ESTE / NOVO DIA",
+   "Título de abertura: ORAÇÃO PELA · **PROTEÇÃO** E / **COBERTURA** / NESTE NOVO DIA",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ],
+  "fin": 112.007
+ }
+}

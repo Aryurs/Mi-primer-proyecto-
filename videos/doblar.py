@@ -57,7 +57,7 @@ COMUN = {
 }[LG]
 
 frases = C["frases"] + COMUN["cierre"]
-fotos = D["fotos"] + [D["foto_gracias"], D["foto_nombre"], None, None, None, None]
+fotos = D["fotos"] + (D.get("fotos_cierre") or [D["foto_gracias"], D["foto_nombre"], None, None, None, None])
 assert len(C["frases"]) == len(D["fotos"]), (len(C["frases"]), len(D["fotos"]))
 
 # ---------- Guion (en.md / pt.md) ----------
