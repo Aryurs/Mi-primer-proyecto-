@@ -1,7 +1,7 @@
 # Quando não há diagnóstico · Português do Brasil (YouTube Shorts / Reels do Facebook)
 
 Bible / Bíblia: ARC. Isaías 53:5 citado na oração e na descrição.
-Mismas fotos y mismo orden que el video en español. Voz: Angel - Warm & Soothing (s50, sim75, v4).
+Mismas fotos y mismo orden que el video en español. Voz: Aninha - Warm, Calm and Soothing (s50, sim75, v4).
 
 ## Texto para o ElevenLabs
 

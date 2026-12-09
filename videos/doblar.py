@@ -53,7 +53,7 @@ COMUN = {
   credito="Texto bíblico: Almeida Revista e Corrigida (ARC), © Sociedade Bíblica do Brasil.",
   fotos_credito="Imagens do Unsplash e do Pexels.",
   ia="Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).",
-  voz="Angel - Warm & Soothing", biblia="ARC", idioma="Português do Brasil (YouTube Shorts / Reels do Facebook)"),
+  voz="Aninha - Warm, Calm and Soothing", biblia="ARC", idioma="Português do Brasil (YouTube Shorts / Reels do Facebook)"),
 }[LG]
 
 frases = C["frases"] + COMUN["cierre"]

@@ -42,7 +42,7 @@ Y una nota de IA: «This video was made with the help of AI tools (voice and edi
 - Misma voz y misma configuración en todos los videos de cada canal.
 - Español: **Jhenny - Gentle, Soothing and Meditative** (desde el primer video; ajustes s50, sim75, modelo v4).
 - Inglés: **Clara - Relaxing, Calm and Soothing** — **fija** desde el 9 dic 2026 (s50, sim75, v4). Se comparó con Clara - Calm, Distinctive and Narrative y Maigen - Calm Reflective Narrator; la dueña la eligió de oído. Ritmo ~2,4 palabras/seg. Antes se usó Lauren - Mystery Storyteller (solo en «Come and rest», 7 dic 2026).
-- Portugués: **Miranda - Calm & Serene** — **fija** desde el 9 dic 2026 (s50, sim75, v4). La dueña sentía a Angel «fuera de ritmo» (pausas cortas e iguales en comas y puntos, ~0,25 s). Se comparó con Aninha - Warm, Calm and Soothing (ritmo más parejo) y Miranda (más pausada, ~1 s en «Oremos» y en los puntos); la dueña eligió Miranda de oído. Los videos ya hechos con Angel (03, 06, 09, 02) se quedan así.
+- Portugués: **Aninha - Warm, Calm and Soothing** — **fija** desde el 9 dic 2026 (s50, sim75, v4). La dueña sentía a Angel «fuera de ritmo» (pausas cortas e iguales, ~0,25 s, 5,1 sílabas/seg). Se probó Miranda - Calm & Serene con la oración completa y sonó apresurada (5,0 sílabas/seg entre pausas largas). Aninha habla a ~4,8 sílabas/seg (4,6 al inicio) y hace las pausas en los puntos; la dueña la eligió de oído. Los videos ya publicados con Angel (03, 09) se quedan así; 02 y 06 se rehacen con Aninha.
 
 ## Títulos, descripciones y hashtags
 

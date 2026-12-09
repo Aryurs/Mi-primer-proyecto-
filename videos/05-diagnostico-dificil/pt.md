@@ -1,7 +1,7 @@
 # Deus tem a última palavra · Português do Brasil (YouTube Shorts / Reels do Facebook)
 
 Bible / Bíblia: ARC.
-Mismas fotos y mismo orden que el video en español. Voz: Angel - Warm & Soothing (s50, sim75, v4).
+Mismas fotos y mismo orden que el video en español. Voz: Aninha - Warm, Calm and Soothing (s50, sim75, v4).
 
 ## Texto para o ElevenLabs
 
