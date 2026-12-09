@@ -10,7 +10,7 @@ FOTOS, VOZ, MUSICA, FUENTES, SALIDA = sys.argv[1:6]
 TRABAJO = os.path.join(os.path.dirname(os.path.abspath(SALIDA)), "trabajo-short")
 os.makedirs(TRABAJO, exist_ok=True)
 W, H, FPS = 1080, 1920, 30
-FIN_VOZ = float(sys.argv[sys.argv.index("--fin") + 1]) if "--fin" in sys.argv else 0
+FIN_VOZ = float(sys.argv[sys.argv.index("--fin") + 1]) if "--fin" in sys.argv else 97.91
 TARJETA = 5.0                       # «¿Te bendijo esta oración?» al final
 DURACION = FIN_VOZ + TARJETA
 DORADO, BLANCO = (253, 184, 19), (255, 255, 255)
@@ -56,6 +56,8 @@ FRASES = [  # (texto, foto que entra con la frase)
  ("This way you help us carry God's message to more hearts.", None),
  ('God bless you!', None),
 ]
+if "--texto" in sys.argv:          # texto para alinear.py
+    print(" ".join(t for t, _ in FRASES)); sys.exit(0)
 GRUPOS = [(0, 0, 0.0, 6.374), (1, 1, 7.004, 7.653), (2, 3, 8.290, 13.482), (4, 25, 13.961, 98.503),
           (26, 26, 99.013, 102.575), (27, 27, 103.130, 105.439), (28, 28, 105.924, 106.282), (29, 32, 107.234, FIN_VOZ)]
 
