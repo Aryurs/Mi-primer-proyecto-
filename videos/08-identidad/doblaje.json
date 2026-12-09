@@ -1,0 +1,125 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada-lago.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "reflejo",
+  null,
+  "lavanda",
+  "biblia-flores",
+  "invierno",
+  "capullo",
+  "colina-sol",
+  "dos-tazas",
+  "salida-bosque",
+  "flor-roca",
+  "manos-oracion",
+  "mariposa",
+  "flores-silvestres"
+ ],
+ "foto_gracias": "cerezos",
+ "foto_nombre": null,
+ "en": {
+  "nombre": "Your illness does not define your identity",
+  "parrafos": [
+   3,
+   5,
+   10
+  ],
+  "frases": [
+   "This prayer is for those who have made illness a part of their identity.",
+   "Let us pray.",
+   "Blessed and sovereign God, owner of life,",
+   "we come before you, not by our own merits, but by the power of your grace, which is given to us in Christ Jesus.",
+   "We intercede before you for all those who have made an illness their own identity,",
+   "who no longer recognize themselves by their gifts and abilities because of their physical and emotional suffering.",
+   "Lord, minister to their hearts",
+   "and help them express their needs and feel loved, heard and valued, without the illness having to be the center of their lives.",
+   "Break every belief that makes them think they cannot move forward",
+   "or find a purpose beyond their physical limitations.",
+   "We also ask you to give them wisdom to take care of their health and to seek the medical and emotional help they need.",
+   "Lord Jesus, may they find a new hope in you",
+   "and discover that there are still reasons to smile, to dream and to give thanks."
+  ],
+  "clave": [
+   "grace",
+   "identity",
+   "loved",
+   "purpose",
+   "wisdom",
+   "hope",
+   "smile",
+   "life"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False), (\"THOSE\", False), (\"WHO\", False), (\"HAVE\", False), (\"MADE\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"ILLNESS\", True)], [(\"PART\", False), (\"OF\", False), (\"THEIR\", False)], [(\"IDENTITY\", True)]], 76, H * 0.26))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"INNER\", True), (\"HEALING\", True), (\"PRAYER\", True)]], 46, 240))",
+   "im.alpha_composite(texto([[(\"YOUR\", False), (\"ILLNESS\", False)], [(\"DOESN'T\", False), (\"DEFINE\", False)], [(\"YOUR\", False), (\"IDENTITY\", True)]], 88, 455))"
+  ],
+  "titulo": "Inner Healing Prayer | Your Illness Does Not Define Your Identity",
+  "descripcion": [
+   "A prayer for those who feel that an illness has become who they are. In Christ you are much more than a diagnosis: you are loved, and your life still has purpose.",
+   "\"Therefore, if anyone is in Christ, the new creation has come: The old has gone, the new is here!\" 2 Corinthians 5:17 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who needs to hear it today."
+  ],
+  "hashtags": "#shorts #prayer #innerhealing #identityinchrist #jesus #faith #2corinthians517 #christianprayer #hope #godisgood",
+  "pantalla": [
+   "Cover: INNER HEALING PRAYER · YOUR ILLNESS / DOESN'T DEFINE / YOUR **IDENTITY**",
+   "Opening title: PRAYER FOR THOSE WHO HAVE MADE · **ILLNESS** / PART OF THEIR / **IDENTITY**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "A sua doença não define a sua identidade",
+  "parrafos": [
+   3,
+   5,
+   10
+  ],
+  "frases": [
+   "Esta oração é para quem fez da enfermidade parte da sua identidade.",
+   "Oremos.",
+   "Deus bendito e soberano, dono da vida,",
+   "nos apresentamos diante de ti, não pelos nossos próprios méritos, mas pelo poder da tua graça, que nos é dada em Cristo Jesus.",
+   "Intercedemos diante de ti por todas as pessoas que fizeram de uma enfermidade a sua própria identidade,",
+   "que deixaram de se reconhecer pelas suas virtudes e capacidades por causa do sofrimento físico e emocional.",
+   "Senhor, ministra aos seus corações",
+   "e ajuda-as a expressar as suas necessidades e a se sentirem amadas, ouvidas e valorizadas, sem que a enfermidade precise ser o centro da sua vida.",
+   "Quebra toda crença que as faça pensar que não podem avançar",
+   "nem encontrar um propósito além das suas limitações físicas.",
+   "Também te pedimos que lhes concedas sabedoria para cuidar da sua saúde e buscar a ajuda médica e emocional de que precisam.",
+   "Senhor Jesus, que possam encontrar em ti uma nova esperança",
+   "e descobrir que ainda há motivos para sorrir, sonhar e agradecer."
+  ],
+  "clave": [
+   "graça",
+   "identidade",
+   "amadas",
+   "propósito",
+   "sabedoria",
+   "esperança",
+   "sorrir",
+   "vida"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"POR\", False), (\"QUEM\", False), (\"FEZ\", False), (\"DA\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"ENFERMIDADE\", True)], [(\"PARTE\", False), (\"DA\", False), (\"SUA\", False)], [(\"IDENTIDADE\", True)]], 76, H * 0.26))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"DE\", True), (\"CURA\", True), (\"INTERIOR\", True)]], 46, 240))",
+   "im.alpha_composite(texto([[(\"SUA\", False), (\"DOENÇA\", False), (\"NÃO\", False)], [(\"DEFINE\", False), (\"A\", False), (\"SUA\", False)], [(\"IDENTIDADE\", True)]], 88, 455))"
+  ],
+  "titulo": "Oração de cura interior | A sua doença não define a sua identidade",
+  "descripcion": [
+   "Uma oração para quem sente que uma doença se tornou quem você é. Em Cristo você é muito mais do que um diagnóstico: você é amado, e a sua vida ainda tem propósito.",
+   "\"Assim que, se alguém está em Cristo, nova criatura é; as coisas velhas já passaram; eis que tudo se fez novo.\" 2 Coríntios 5:17 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa ouvir isso hoje."
+  ],
+  "hashtags": "#shorts #oração #curainterior #identidadeemcristo #jesus #fé #2coríntios517 #oraçãopoderosa #esperança #palavradedeus",
+  "pantalla": [
+   "Capa: ORAÇÃO DE CURA INTERIOR · SUA DOENÇA NÃO / DEFINE A SUA / **IDENTIDADE**",
+   "Título de abertura: ORAÇÃO POR QUEM FEZ DA · **ENFERMIDADE** / PARTE DA SUA / **IDENTIDADE**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ]
+ }
+}

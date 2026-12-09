@@ -1,0 +1,157 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada-manos.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "pasillo",
+  null,
+  "olivo",
+  "manos-cama",
+  null,
+  "cuello",
+  "pie",
+  "manta",
+  "baston",
+  "radiografia",
+  "espera",
+  "hombro",
+  "espinas",
+  "biblia",
+  "diente-leon",
+  "roca",
+  "farol",
+  "candado",
+  "ancla",
+  "puente",
+  "girasoles"
+ ],
+ "foto_gracias": "caminar",
+ "foto_nombre": "cruz-tela",
+ "en": {
+  "nombre": "When there is no diagnosis",
+  "parrafos": [
+   8,
+   13,
+   18
+  ],
+  "notas": "Isaiah 53:5 quoted inside the prayer and in the description.",
+  "frases": [
+   "This prayer is for those who suffer from symptoms and ailments without a clear medical diagnosis.",
+   "Let us pray.",
+   "Heavenly Father and absolute sovereign, source of life and healing,",
+   "today we come into your presence in the mighty name of Jesus,",
+   "to ask for mercy for all those who are facing changes in their health;",
+   "who suffer from persistent symptoms, discomfort and lingering ailments,",
+   "pain that moves from one place to another,",
+   "unexplained weakness and exhaustion,",
+   "conditions that limit their mobility and daily life without an apparent cause.",
+   "When medical science cannot find a diagnosis that explains what is happening in the body,",
+   "the uncertainty can weigh as much as the symptoms themselves.",
+   "We ask you to stretch out your healing hand over each person going through this situation",
+   "and that they may receive the health that Christ Jesus gave us through his wounded body on the cross of Calvary.",
+   "May your Word come alive, for it is written: \"By his wounds we are healed.\"",
+   "Today we stand against everything that tries to steal our breath and our peace of mind.",
+   "We reject every abnormality in the name of Jesus Christ.",
+   "Lord, do not let fear take control or hopelessness put out our faith.",
+   "We tear down every mindset of defeat or surrender before any illness",
+   "and we hold on to hope through the sacrifice of Christ Jesus, who already paid the full price for our well-being.",
+   "We firmly declare that our faith does not depend on what our eyes can see;",
+   "we believe today, trusting that tomorrow we will see the glory of God at work in our lives."
+  ],
+  "clave": [
+   "healing",
+   "mercy",
+   "health",
+   "word",
+   "wounds",
+   "healed",
+   "peace",
+   "faith",
+   "hope",
+   "glory",
+   "diagnosis"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False), (\"THOSE\", False), (\"WITH\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"SYMPTOMS\", False), (\"AND\", False)], [(\"AILMENTS\", False), (\"WITHOUT\", False)], [(\"A\", False), (\"DIAGNOSIS\", True)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"HEALING\", True), (\"PRAYER\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"WHEN\", False), (\"THERE\", False)], [(\"IS\", False), (\"NO\", False)], [(\"DIAGNOSIS\", True)]], 104, 560))"
+  ],
+  "titulo": "Healing Prayer When There Is No Diagnosis | By His Wounds We Are Healed",
+  "descripcion": [
+   "A prayer for those living with symptoms that no one can explain yet. God sees what doctors cannot see, and He is with you in the waiting.",
+   "\"But he was pierced for our transgressions, he was crushed for our iniquities; the punishment that brought us peace was on him, and by his wounds we are healed.\" Isaiah 53:5 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who is waiting for answers today."
+  ],
+  "hashtags": "#shorts #prayer #prayerforhealing #healing #jesus #faith #isaiah535 #christianprayer #hope #godisgood",
+  "pantalla": [
+   "Cover: HEALING PRAYER · WHEN THERE / IS NO / **DIAGNOSIS**",
+   "Opening title: PRAYER FOR THOSE WITH · SYMPTOMS AND / AILMENTS WITHOUT / A **DIAGNOSIS**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "Quando não há diagnóstico",
+  "parrafos": [
+   8,
+   13,
+   18
+  ],
+  "notas": "Isaías 53:5 citado na oração e na descrição.",
+  "frases": [
+   "Esta oração é para quem sofre com sintomas e enfermidades sem um diagnóstico médico definido.",
+   "Oremos.",
+   "Pai celestial e soberano absoluto, fonte de vida e de cura,",
+   "hoje nos apresentamos diante da tua presença no poderoso nome de Jesus,",
+   "para pedir misericórdia por todas as pessoas que estão enfrentando alterações na sua saúde;",
+   "que sofrem com sintomas persistentes, incômodos e dores prolongadas,",
+   "dores que mudam de um lugar para outro,",
+   "fraqueza e cansaço inexplicáveis,",
+   "situações que limitam a sua mobilidade e o seu dia a dia sem uma causa aparente.",
+   "Quando a ciência médica não encontra um diagnóstico que explique o que está acontecendo no corpo,",
+   "a incerteza pode chegar a pesar tanto quanto os próprios sintomas.",
+   "Pedimos que estendas a tua mão curadora sobre cada pessoa que está passando por esta situação",
+   "e que recebam a saúde que Cristo Jesus nos concedeu com o seu corpo ferido na cruz do Calvário.",
+   "Que a tua Palavra se cumpra, porque está escrito: \"Pelas suas pisaduras fomos sarados.\"",
+   "Hoje nos levantamos contra tudo aquilo que tenta roubar o fôlego e a paz interior.",
+   "Rejeitamos toda anomalia no nome de Jesus Cristo.",
+   "Senhor, não permitas que o medo domine nem que o desânimo apague a fé.",
+   "Derrubamos todo pensamento de derrota ou de rendição diante de qualquer enfermidade",
+   "e nos apegamos à esperança por meio do sacrifício de Cristo Jesus, que já pagou o preço completo do nosso bem-estar.",
+   "Declaramos com firmeza que a nossa fé não depende do que os nossos olhos podem ver;",
+   "cremos hoje, confiando que amanhã contemplaremos a glória de Deus agindo em nossas vidas."
+  ],
+  "clave": [
+   "cura",
+   "misericórdia",
+   "saúde",
+   "palavra",
+   "pisaduras",
+   "sarados",
+   "paz",
+   "fé",
+   "esperança",
+   "glória",
+   "diagnóstico"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"POR\", False), (\"QUEM\", False), (\"TEM\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"SINTOMAS\", False), (\"E\", False)], [(\"DORES\", False), (\"SEM\", False)], [(\"DIAGNÓSTICO\", True)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"DE\", True), (\"CURA\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"QUANDO\", False), (\"NÃO\", False), (\"HÁ\", False)], [(\"DIAGNÓSTICO\", True)]], 104, 560))"
+  ],
+  "titulo": "Oração de cura quando não há diagnóstico | Pelas suas pisaduras fomos sarados",
+  "descripcion": [
+   "Uma oração para quem convive com sintomas que ninguém consegue explicar. Deus vê o que os médicos ainda não veem, e Ele está com você na espera.",
+   "\"Mas ele foi ferido pelas nossas transgressões e moído pelas nossas iniquidades; o castigo que nos traz a paz estava sobre ele, e pelas suas pisaduras fomos sarados.\" Isaías 53:5 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que está esperando respostas hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãodecura #cura #jesus #fé #isaías535 #oraçãopoderosa #esperança #palavradedeus",
+  "pantalla": [
+   "Capa: ORAÇÃO DE CURA · QUANDO NÃO HÁ / **DIAGNÓSTICO**",
+   "Título de abertura: ORAÇÃO POR QUEM TEM · SINTOMAS E / DORES SEM / **DIAGNÓSTICO**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ]
+ }
+}

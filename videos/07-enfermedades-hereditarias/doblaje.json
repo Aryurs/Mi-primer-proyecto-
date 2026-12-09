@@ -1,0 +1,138 @@
+{
+ "render": "render_short_v2.py",
+ "miniatura": "miniatura_short_v2.py",
+ "foto_portada": "fotos-v2/portada-valle.jpg",
+ "carpeta_fotos": "fotos-v2",
+ "fotos": [
+  "tunel-arboles",
+  null,
+  "nubes-amanecer",
+  "nido",
+  "raices",
+  "vitral",
+  "rio",
+  "dos-caminos",
+  "tormenta-mar",
+  "hasta-aqui",
+  "neblina-lago",
+  "nenufares",
+  "arbol-colina",
+  "aves",
+  "jardin",
+  "montanas-capas"
+ ],
+ "foto_gracias": "tres-arboles",
+ "foto_nombre": "trigo",
+ "en": {
+  "nombre": "Overcome the fear of hereditary diseases",
+  "parrafos": [
+   2,
+   7,
+   9,
+   13
+  ],
+  "frases": [
+   "This prayer is for everyone who lives in fear of facing hereditary diseases.",
+   "Let us pray.",
+   "Blessed and sovereign God, we magnify your name and proclaim your greatness.",
+   "We pray for all those who carry in their bodies the consequences",
+   "of a condition passed down from generation to generation.",
+   "Lord, we come to ask for your divine intervention,",
+   "so that the genetics of our ancestors will not make us carry a future full of uncertainty and anxiety about what may come.",
+   "May no one live under the idea that their destiny is already sealed.",
+   "Lord Jesus, just as you rebuked the waves of the sea and the raging winds,",
+   "lift up your voice of authority now against every genetic disease and stop its advance.",
+   "We reject panic and anxiety.",
+   "May no diagnosis be a reason to lose hope.",
+   "Lord, help us not to deny our physical reality,",
+   "but to face it with the firm confidence that you walk with us on the waters of adversity.",
+   "We place into your care the doctors, scientists and researchers,",
+   "so that they may find effective treatments that help preserve life."
+  ],
+  "clave": [
+   "greatness",
+   "name",
+   "generation",
+   "destiny",
+   "authority",
+   "hope",
+   "confidence",
+   "life",
+   "fear"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False), (\"THOSE\", False), (\"WHO\", False), (\"FEAR\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"FACING\", False)], [(\"HEREDITARY\", True)], [(\"DISEASES\", True)]], 76, H * 0.26))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"PRAYER\", True), (\"FOR\", True), (\"GENERATIONAL\", True), (\"HEALING\", True)]], 44, 170))",
+   "im.alpha_composite(texto([[(\"OVERCOME\", False), (\"THE\", False), (\"FEAR\", True)], [(\"OF\", False), (\"HEREDITARY\", False)], [(\"DISEASES\", False)]], 84, 395))"
+  ],
+  "titulo": "Prayer Against the Fear of Hereditary Diseases | Your Destiny Is Not Sealed",
+  "descripcion": [
+   "A prayer for those who live in fear because of an illness that runs in the family. Your history does not write your future: God holds your life in His hands.",
+   "\"So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.\" Isaiah 41:10 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who needs peace today."
+  ],
+  "hashtags": "#shorts #prayer #prayerforhealing #healing #jesus #faith #isaiah4110 #christianprayer #donotfear #godisgood",
+  "pantalla": [
+   "Cover: PRAYER FOR GENERATIONAL HEALING · OVERCOME THE **FEAR** / OF HEREDITARY / DISEASES",
+   "Opening title: PRAYER FOR THOSE WHO FEAR · FACING / **HEREDITARY** / **DISEASES**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "Vence o medo das doenças hereditárias",
+  "parrafos": [
+   2,
+   7,
+   9,
+   13
+  ],
+  "frases": [
+   "Esta oração é para todas as pessoas que vivem com medo de enfrentar doenças hereditárias.",
+   "Oremos.",
+   "Deus bendito e soberano, engrandecemos o teu nome e proclamamos a tua grandeza.",
+   "Suplicamos por todas as pessoas que carregam em seus corpos as consequências",
+   "de uma condição transmitida de geração em geração.",
+   "Senhor, viemos pedir a tua intervenção divina,",
+   "para que a genética dos nossos antepassados não seja motivo para carregar um futuro cheio de incertezas e de angústias antecipadas.",
+   "Que ninguém viva sob a ideia de que o seu destino já está marcado.",
+   "Senhor Jesus, assim como repreendeste as ondas do mar e os ventos furiosos,",
+   "levanta agora a tua voz de autoridade contra toda doença genética e detém o seu avanço.",
+   "Rejeitamos o pânico e a ansiedade.",
+   "Que nenhum diagnóstico seja motivo para perder a esperança.",
+   "Senhor, ajuda-nos a não negar a realidade física,",
+   "mas a enfrentá-la com a firme confiança de que tu caminhas conosco sobre as águas da adversidade.",
+   "Entregamos aos teus cuidados os médicos, cientistas e pesquisadores,",
+   "para que encontrem tratamentos eficazes que ajudem a preservar a vida."
+  ],
+  "clave": [
+   "grandeza",
+   "nome",
+   "geração",
+   "destino",
+   "autoridade",
+   "esperança",
+   "confiança",
+   "vida",
+   "medo"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"POR\", False), (\"QUEM\", False), (\"TEME\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"ENFRENTAR\", False)], [(\"DOENÇAS\", True)], [(\"HEREDITÁRIAS\", True)]], 76, H * 0.26))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"POR\", True), (\"CURA\", True), (\"GERACIONAL\", True)]], 44, 170))",
+   "im.alpha_composite(texto([[(\"VENCE\", False), (\"O\", False), (\"MEDO\", True)], [(\"DAS\", False), (\"DOENÇAS\", False)], [(\"HEREDITÁRIAS\", False)]], 84, 395))"
+  ],
+  "titulo": "Oração contra o medo das doenças hereditárias | O seu destino não está marcado",
+  "descripcion": [
+   "Uma oração para quem vive com medo por causa de uma doença que existe na família. A sua história não escreve o seu futuro: Deus tem a sua vida nas mãos.",
+   "\"Não temas, porque eu sou contigo; não te assombres, porque eu sou teu Deus; eu te esforço, e te ajudo, e te sustento com a destra da minha justiça.\" Isaías 41:10 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa de paz hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãodecura #cura #jesus #fé #isaías4110 #oraçãopoderosa #nãotemas #palavradedeus",
+  "pantalla": [
+   "Capa: ORAÇÃO POR CURA GERACIONAL · VENCE O **MEDO** / DAS DOENÇAS / HEREDITÁRIAS",
+   "Título de abertura: ORAÇÃO POR QUEM TEME · ENFRENTAR / **DOENÇAS** / **HEREDITÁRIAS**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ]
+ }
+}

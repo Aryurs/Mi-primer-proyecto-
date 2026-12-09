@@ -1,0 +1,151 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada-cielo.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "sobre",
+  null,
+  "agua",
+  "intercesion",
+  "pared",
+  "gota",
+  "lluvia-noche",
+  "abrazo-familia",
+  "estetoscopio",
+  "hoja",
+  "mano-tormenta",
+  "reloj-arena",
+  "grieta-luz",
+  "clavos",
+  "arcoiris",
+  "rebrote",
+  "rocio",
+  "fuego",
+  "ventana-abierta"
+ ],
+ "foto_gracias": "familia",
+ "foto_nombre": "rayos",
+ "en": {
+  "nombre": "God has the last word",
+  "parrafos": [
+   3,
+   6,
+   8,
+   10,
+   13,
+   15
+  ],
+  "frases": [
+   "This prayer is for everyone facing a discouraging medical diagnosis.",
+   "Let us pray.",
+   "Blessed and sovereign God, never-ending source of life and mercy,",
+   "we come into your presence in the name of Jesus Christ, who intercedes for us.",
+   "Beloved Father, today we place in your hands all those who are facing a medical diagnosis that, humanly speaking, seems to threaten their life and their future.",
+   "Lord, you know the deep emotional impact, the pain and the distress that overwhelm them,",
+   "and the fear and uncertainty that have replaced their peace.",
+   "Strengthen the hearts of their families,",
+   "and give the doctors and all the health care staff wisdom and discernment to make the best decisions.",
+   "Show your healing power in every organ, in every tissue and in every cell that is affected.",
+   "We believe that only you have the power to stop the progressive and degenerative advance of the disease.",
+   "When medical science reaches its limit and says there is no cure, that the damage cannot be undone,",
+   "we plead for your divine intervention.",
+   "May your healing power be made visible through the sacrifice of Christ Jesus, who was crushed, whipped and pierced, carrying in his body the weight of every sickness.",
+   "Today we hold on to the promises of the everlasting covenant,",
+   "trusting that nothing is impossible for you.",
+   "Holy Spirit, come down like refreshing dew,",
+   "consume every hidden root of disease",
+   "and show in each life the healing that Christ has already purchased for us."
+  ],
+  "clave": [
+   "mercy",
+   "healing",
+   "power",
+   "wisdom",
+   "families",
+   "covenant",
+   "impossible",
+   "spirit",
+   "life"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False), (\"THOSE\", False), (\"FACING\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"A\", False), (\"DISCOURAGING\", True)], [(\"DIAGNOSIS\", True)]], 84, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"PRAYER\", True), (\"FOR\", True), (\"A\", True)], [(\"DIFFICULT\", True), (\"DIAGNOSIS\", True)]], 46, 300))",
+   "im.alpha_composite(texto([[(\"GOD\", False), (\"HAS\", False), (\"THE\", False)], [(\"LAST\", True)], [(\"WORD\", False)]], 112, 580))"
+  ],
+  "titulo": "Prayer for a Difficult Diagnosis | God Has the Last Word",
+  "descripcion": [
+   "A prayer for you and your family when a diagnosis brings fear and uncertainty. Doctors give their best, and God has the last word.",
+   "\"I am the LORD, the God of all mankind. Is anything too hard for me?\" Jeremiah 32:27 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who is facing a hard diagnosis today."
+  ],
+  "hashtags": "#shorts #prayer #prayerforhealing #healing #jesus #faith #jeremiah3227 #christianprayer #hope #godisgood",
+  "pantalla": [
+   "Cover: PRAYER FOR A / DIFFICULT DIAGNOSIS · GOD HAS THE / **LAST** / WORD",
+   "Opening title: PRAYER FOR THOSE FACING · A **DISCOURAGING** / **DIAGNOSIS**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "Deus tem a última palavra",
+  "parrafos": [
+   3,
+   6,
+   8,
+   10,
+   13,
+   15
+  ],
+  "frases": [
+   "Esta oração é para todas as pessoas que estão enfrentando um diagnóstico médico desanimador.",
+   "Oremos.",
+   "Deus bendito e soberano, fonte inesgotável de vida e de misericórdia,",
+   "nos apresentamos diante da tua presença no nome de Jesus Cristo, que intercede por nós.",
+   "Pai amado, hoje colocamos em tuas mãos todas as pessoas que se encontram diante de um diagnóstico médico que, humanamente, parece ameaçar a sua vida e o seu futuro.",
+   "Senhor, tu conheces o profundo impacto emocional, a dor e a angústia que as invadem,",
+   "e o medo e a incerteza que tomaram o lugar da sua tranquilidade.",
+   "Fortalece o coração das suas famílias,",
+   "e concede aos médicos e a toda a equipe de saúde sabedoria e discernimento para tomar as melhores decisões.",
+   "Manifesta o teu poder de cura em cada órgão, em cada tecido e em cada célula que esteja afetada.",
+   "Cremos que somente tu tens o poder de deter o avanço progressivo e degenerativo da doença.",
+   "Quando a ciência médica chega ao seu limite e diz que não há cura, que o dano é irreversível,",
+   "suplicamos a tua intervenção divina.",
+   "Que o teu poder de cura se torne visível por meio do sacrifício de Cristo Jesus, que foi moído, açoitado e traspassado, levando em seu corpo o peso de todas as enfermidades.",
+   "Hoje nos apegamos às promessas da aliança eterna,",
+   "confiando que para ti não há nada impossível.",
+   "Espírito Santo, desce como orvalho refrescante,",
+   "consome toda raiz oculta de enfermidade",
+   "e manifesta em cada vida a cura que Cristo já conquistou para nós."
+  ],
+  "clave": [
+   "misericórdia",
+   "cura",
+   "poder",
+   "sabedoria",
+   "famílias",
+   "aliança",
+   "impossível",
+   "espírito",
+   "vida"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"POR\", False), (\"QUEM\", False), (\"ENFRENTA\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"UM\", False), (\"DIAGNÓSTICO\", True)], [(\"DESANIMADOR\", True)]], 84, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"DIANTE\", True), (\"DE\", True), (\"UM\", True)], [(\"DIAGNÓSTICO\", True), (\"DIFÍCIL\", True)]], 46, 300))",
+   "im.alpha_composite(texto([[(\"DEUS\", False), (\"TEM\", False), (\"A\", False)], [(\"ÚLTIMA\", True)], [(\"PALAVRA\", False)]], 112, 580))"
+  ],
+  "titulo": "Oração diante de um diagnóstico difícil | Deus tem a última palavra",
+  "descripcion": [
+   "Uma oração para você e a sua família quando um diagnóstico traz medo e incerteza. Os médicos fazem o seu melhor, e Deus tem a última palavra.",
+   "\"Eis que eu sou o Senhor, o Deus de toda a carne; acaso, haveria alguma coisa demasiado difícil para mim?\" Jeremias 32:27 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que está enfrentando um diagnóstico difícil hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãodecura #cura #jesus #fé #jeremias3227 #oraçãopoderosa #esperança #palavradedeus",
+  "pantalla": [
+   "Capa: ORAÇÃO DIANTE DE UM / DIAGNÓSTICO DIFÍCIL · DEUS TEM A / **ÚLTIMA** / PALAVRA",
+   "Título de abertura: ORAÇÃO POR QUEM ENFRENTA · UM **DIAGNÓSTICO** / **DESANIMADOR**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ]
+ }
+}

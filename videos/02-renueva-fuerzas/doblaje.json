@@ -1,0 +1,157 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada-ventana.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "manantial",
+  null,
+  null,
+  "oracion",
+  "ciudad",
+  "cansancio",
+  null,
+  "despertar",
+  null,
+  "taza",
+  "fisico",
+  "lluvia",
+  "mental",
+  "niebla",
+  "tormenta",
+  "clamor",
+  "tierra",
+  "aguila",
+  "brote",
+  "tumba",
+  null,
+  "cascada",
+  "sendero",
+  "victoria"
+ ],
+ "foto_gracias": "calma",
+ "foto_nombre": "vela",
+ "en": {
+  "nombre": "Renew my strength",
+  "parrafos": [
+   4,
+   13,
+   18
+  ],
+  "frases": [
+   "This prayer is to ask for renewed strength in the midst of deep exhaustion.",
+   "Let us pray.",
+   "Beloved heavenly Father, never-ending source of life and strength,",
+   "today we come into your presence in the mighty name of Jesus.",
+   "We acknowledge that nothing in our lives goes unnoticed before your eyes.",
+   "Lord, today we lay before you the tiredness, the deep exhaustion",
+   "and the accumulated weariness that have taken root in our bodies.",
+   "You know that we have had days when opening our eyes",
+   "and starting a new day takes more effort than usual,",
+   "and even the simplest tasks are hard for us to do,",
+   "because we feel a critical state of weakness",
+   "and physical, mental and emotional exhaustion.",
+   "Every day we search for strength to keep going,",
+   "because, although we are alive, we feel like we are only surviving.",
+   "Invincible God, mighty in battle,",
+   "to you we lift up our cry",
+   "and we ask for a radical restoration in our lives.",
+   "Renew our strength",
+   "and transform the areas that need your divine intervention.",
+   "We declare that the power that raised Christ Jesus from the dead",
+   "is present in our lives",
+   "to reverse everything that is robbing us of our strength, energy and vigor,",
+   "and that your restoring power leads us",
+   "into a new season of renewal, restoration and victory."
+  ],
+  "clave": [
+   "strength",
+   "restoration",
+   "renew",
+   "victory",
+   "power",
+   "cry",
+   "life"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", False), (\"FOR\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"RENEWED\", True), (\"STRENGTH\", True)], [(\"IN\", False), (\"DEEP\", False)], [(\"EXHAUSTION\", False)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"PRAYER\", True), (\"FOR\", True), (\"THE\", True), (\"WEARY\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"RENEW\", False)], [(\"MY\", False)], [(\"STRENGTH\", True)]], 112, 560))"
+  ],
+  "titulo": "Prayer for Renewed Strength | When You Are Exhausted (Isaiah 40:31)",
+  "descripcion": [
+   "A prayer for when you feel exhausted in body, mind and soul. God has not forgotten you: He renews the strength of those who hope in Him.",
+   "\"But those who hope in the LORD will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.\" Isaiah 40:31 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who needs strength today."
+  ],
+  "hashtags": "#shorts #prayer #christianprayer #strength #jesus #faith #isaiah4031 #prayertime #encouragement #godisgood",
+  "pantalla": [
+   "Cover: PRAYER FOR THE WEARY · RENEW / MY / **STRENGTH**",
+   "Opening title: PRAYER FOR · **RENEWED STRENGTH** / IN DEEP / EXHAUSTION",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ]
+ },
+ "pt": {
+  "nombre": "Renova as minhas forças",
+  "parrafos": [
+   4,
+   13,
+   18
+  ],
+  "frases": [
+   "Esta oração é para pedir a renovação das forças diante de um esgotamento profundo.",
+   "Oremos.",
+   "Amado Pai celestial, fonte inesgotável de vida e fortaleza,",
+   "hoje nos apresentamos diante da tua presença no poderoso nome de Jesus.",
+   "Reconhecemos que não há nenhuma circunstância da nossa vida que passe despercebida diante dos teus olhos.",
+   "Senhor, hoje colocamos diante de ti o cansaço, o esgotamento profundo",
+   "e o desgaste acumulado que se enraizaram em nosso corpo.",
+   "Tu sabes que temos tido dias em que abrir os olhos",
+   "e começar uma nova jornada exige um esforço maior do que o normal,",
+   "e até as atividades mais simples se tornam difíceis,",
+   "porque nos sentimos num estado crítico de fraqueza",
+   "e de esgotamento físico, mental e emocional.",
+   "Buscamos a cada dia forças para continuar,",
+   "porque, embora estejamos vivos, sentimos que estamos apenas sobrevivendo.",
+   "Deus invencível e poderoso na batalha,",
+   "a ti levantamos o nosso clamor",
+   "e pedimos uma restauração profunda em nossas vidas.",
+   "Renova as nossas forças",
+   "e transforma as áreas que precisam da tua intervenção divina.",
+   "Declaramos que o poder que ressuscitou Cristo Jesus dentre os mortos",
+   "se faz presente em nossas vidas",
+   "para reverter tudo aquilo que está roubando as nossas forças, a nossa energia e o nosso vigor,",
+   "e que o teu poder restaurador nos conduza",
+   "a um novo tempo de renovação, restituição e vitória."
+  ],
+  "clave": [
+   "forças",
+   "fortaleza",
+   "restauração",
+   "renova",
+   "vitória",
+   "poder",
+   "clamor",
+   "vida"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", False), (\"PARA\", False)]], 40, H * 0.14))\nTITULO.alpha_composite(capa_texto([[(\"RENOVAR\", True), (\"AS\", True), (\"FORÇAS\", True)], [(\"DIANTE\", False), (\"DO\", False)], [(\"ESGOTAMENTO\", False)]], 76, H * 0.25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"CONTRA\", True), (\"O\", True), (\"CANSAÇO\", True)]], 46, 330))",
+   "im.alpha_composite(texto([[(\"RENOVA\", False)], [(\"AS\", False), (\"MINHAS\", False)], [(\"FORÇAS\", True)]], 112, 560))"
+  ],
+  "titulo": "Oração para renovar as forças | Quando você está esgotado (Isaías 40:31)",
+  "descripcion": [
+   "Uma oração para quando você se sente esgotado no corpo, na mente e na alma. Deus não se esqueceu de você: Ele renova as forças dos que esperam nele.",
+   "\"Mas os que esperam no Senhor renovarão as suas forças; subirão com asas como águias; correrão e não se cansarão; caminharão e não se fatigarão.\" Isaías 40:31 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa de forças hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãopoderosa #forças #jesus #fé #isaías4031 #deus #palavradedeus #evangelho",
+  "pantalla": [
+   "Capa: ORAÇÃO CONTRA O CANSAÇO · RENOVA / AS MINHAS / **FORÇAS**",
+   "Título de abertura: ORAÇÃO PARA · **RENOVAR AS FORÇAS** / DIANTE DO / ESGOTAMENTO",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ]
+ }
+}
