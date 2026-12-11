@@ -18,7 +18,7 @@ Verticales, sin textos ni marcas. **Nada de dinero** (billetes, monedas, oro). N
 | 10 | construccion | «…a construir un futuro sólido,» | Casa de madera en construcción con el cielo del amanecer | `house frame construction sunrise` |
 | 11 | casa-terminada | «…estabilidad, independencia y tranquilidad.» | Casa terminada con porche (la casa de la 10 ya lista); recorte vertical sin el letrero de venta | — |
 | 12 | cascada | «…tu provisión sobreabunde.» | Cascada abundante entre vegetación verde | `lush waterfall` |
-| 13 | tumba-vacia | «…venció en la cruz del Calvario y resucitó con poder.» | Tumba vacía con la piedra corrida y luz, o tres cruces al amanecer | `empty tomb light` · `three crosses sunrise` |
+| 13 | tres-cruces + tumba-vacia | «…venció en la cruz del Calvario» (tres-cruces) / «…y resucitó con poder.» (tumba-vacia) | Tres cruces al atardecer (recorte vertical cx .59) y puerta de piedra con luz dorada | — |
 | 14 | arbol-frutos | «Gracias, Señor, porque tú tienes el control.» | Árbol cargado de frutos con luz de sol (el fruto restaurado) | `fruit tree orchard sunlight` |
 | 15 | amanecer-mar | «En el nombre poderoso de Jesús. Amén.» + llamado final | Amanecer dorado sobre el mar, cielo amplio y tranquilo | `golden sunrise ocean` |
 
