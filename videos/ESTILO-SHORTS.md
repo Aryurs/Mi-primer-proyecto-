@@ -77,6 +77,9 @@ botones (de ~45 % del alto hacia abajo) y la columna derecha con me gusta/coment
 La dueña notó que casi no se escuchaba con -22 dB, pero lo principal es la voz: solo un poco más alta.
 Ahora la música va a -19 dB antes de la mezcla (unos 10 dB por debajo de la voz; antes unos 12 dB).
 **Confirmado por la dueña con «Vence el temor…»: este es el volumen fijo para todos los videos siguientes.**
+**Actualización (diciembre de 2026):** con los doblajes la dueña pidió subirla «un poquitito más… no mucho»:
+ahora la música va a **-13 dB** y lo aprobó («Así está bien el volumen»). Se usa en todos los videos nuevos,
+en español y en los doblajes, desde «Estancamiento financiero» (10).
 Para remezclar un video ya hecho sin volver a armarlo, se rehace solo el audio con el mismo filtro y se une con `-c:v copy`.
 
 ## Margen de arriba en la portada (desde el 7 de diciembre de 2026)
