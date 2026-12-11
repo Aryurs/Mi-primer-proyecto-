@@ -255,6 +255,7 @@ def capa_bloque(b):
     return capa_texto([linea], px, sub_y(b["t0"]))
 
 FACEBOOK = "--facebook" in sys.argv
+INSTAGRAM = "--instagram" in sys.argv   # prueba: sin portada fija, frase gancho desde el primer cuadro
 PROGRESIVO = "--bloques" not in sys.argv     # estilo fijo: palabra por palabra (usa --bloques para el estilo anterior)
 
 def sub_y(t):
@@ -283,6 +284,8 @@ def sprites_bloque(b):
 TITULO = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 TITULO.alpha_composite(capa_texto([[("ORACIÓN", True), ("PARA", True), ("ROMPER", True), ("EL", True)]], 40, H * .14))
 TITULO.alpha_composite(capa_texto([[("ESTANCAMIENTO", False)], [("FINANCIERO", True)]], 84, H * .25))
+GANCHO = capa_texto([[("¿TRABAJAS", False), ("DURO", False)], [("Y", False), ("NADA", False), ("AVANZA?", True)]], 92, H * .22)
+FIN_GANCHO = 2.6
 OREMOS = capa_texto([[("O R E M O S", True)]], 80, H * .24)
 
 def emoji(ch, px):
@@ -301,7 +304,7 @@ def tarjeta_final():
     botones = []
     b1 = Image.new("RGBA", (580, 128), (0, 0, 0, 0)); d = ImageDraw.Draw(b1)
     # YouTube: «SUSCRÍBETE» en rojo · Facebook (--facebook): «SÍGUEME» en azul
-    etiqueta, color = ("SÍGUEME", (24, 119, 242)) if FACEBOOK else ("SUSCRÍBETE", (232, 52, 28))
+    etiqueta, color = ("SÍGUEME", (24, 119, 242)) if FACEBOOK else ("SÍGUEME", (221, 42, 123)) if INSTAGRAM else ("SUSCRÍBETE", (232, 52, 28))
     d.rounded_rectangle([0, 0, 579, 127], radius=26, fill=color, outline=BLANCO, width=5)
     f = F("Poppins-ExtraBold.ttf", 62); tw = d.textlength(etiqueta, font=f)
     d.text(((580 - tw) / 2, 20), etiqueta, font=f, fill=BLANCO); botones.append((b1, 640))
@@ -330,7 +333,12 @@ def cuadro(n):
         j = act[0]; im = Image.blend(plano(j, t), im, suave(t, PLANOS[i][1], PLANOS[j][2]))
     im = polvo(im, t).convert("RGBA")
     # Título y «Oremos»
-    a = suave(t, .2, .8) * (1 - suave(t, TF[1][0] - .5, TF[1][0]))
+    if INSTAGRAM:               # gancho visible desde el cuadro 0, luego el título
+        a = 1 - suave(t, FIN_GANCHO - .3, FIN_GANCHO)
+        if a > 0: im.alpha_composite(con_alfa(GANCHO, a))
+        a = suave(t, FIN_GANCHO - .3, FIN_GANCHO) * (1 - suave(t, TF[1][0] - .5, TF[1][0]))
+    else:
+        a = suave(t, .2, .8) * (1 - suave(t, TF[1][0] - .5, TF[1][0]))
     if a > 0: im.alpha_composite(con_alfa(TITULO, a))
     a = suave(t, TF[1][0], TF[1][0] + .3) * (1 - suave(t, TF[2][0] - .4, TF[2][0]))
     if a > 0: im.alpha_composite(con_alfa(OREMOS, a))
