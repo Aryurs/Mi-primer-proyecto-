@@ -16,7 +16,7 @@ Verticales, sin textos ni marcas. **Nada de dinero** (billetes, monedas, oro). N
 | 8 | piedras | «Restablece el equilibrio de sus economías.» | Piedras apiladas en equilibrio junto al mar o un río | `balanced stones beach` |
 | 9 | taller | «Permite que lleguen oportunidades laborales favorables…» | Taller de artesano o carpintero con luz de mañana por la ventana | `carpenter workshop window light` |
 | 10 | construccion | «…a construir un futuro sólido,» | Casa de madera en construcción con el cielo del amanecer | `house frame construction sunrise` |
-| 11 | cabana-lago | «…estabilidad, independencia y tranquilidad.» | Casa de campo junto a un lago en calma, en la mañana | `cabin lake calm morning` |
+| 11 | casa-terminada | «…estabilidad, independencia y tranquilidad.» | Casa terminada con porche (la casa de la 10 ya lista); recorte vertical sin el letrero de venta | — |
 | 12 | cascada | «…tu provisión sobreabunde.» | Cascada abundante entre vegetación verde | `lush waterfall` |
 | 13 | tumba-vacia | «…venció en la cruz del Calvario y resucitó con poder.» | Tumba vacía con la piedra corrida y luz, o tres cruces al amanecer | `empty tomb light` · `three crosses sunrise` |
 | 14 | arbol-frutos | «Gracias, Señor, porque tú tienes el control.» | Árbol cargado de frutos con luz de sol (el fruto restaurado) | `fruit tree orchard sunlight` |
