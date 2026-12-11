@@ -24,3 +24,7 @@ Verticales, sin textos ni marcas. **Nada de dinero** (billetes, monedas, oro). N
 
 Portada (exclusiva): camino que se abre hacia el amanecer entre montañas o campos, mucho cielo arriba para el título.
 `road sunrise valley`.
+
+Retoques: manos-biblia → tono cálido (la original en blanco y negro está en reservas/manos-biblia-bn.jpg).
+Retoques: taller → borrado el logo «Wickes» de la placa del esmeril (x .73-.83, y .43-.50); original en reservas/taller-original.jpg.
+Texto: planta-grieta → subtítulos más abajo (la planta ocupa la parte de arriba).
