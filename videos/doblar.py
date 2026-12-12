@@ -107,6 +107,7 @@ s = s.replace("(W - icono.width) // 2, 650)", "(W - icono.width) // 2, 230)")
 s = re.sub(r'\[\("¿TE", False\), \("BENDIJO", False\), \("ESTA", False\), \("ORACIÓN\?", False\)\]\], 50, \d+\)',
            COMUN["pregunta"] + "], 50, 560)", s)
 s = s.replace("botones.append((b1, 1085))", "botones.append((b1, 640))").replace("botones.append((b2, 1250))", "botones.append((b2, 800))")
+s = s.replace(' else ("SÍGUEME", (221, 42, 123)) if INSTAGRAM', '')   # la prueba de Instagram es solo en español
 s = rep(s, '("SÍGUEME", (24, 119, 242)) if FACEBOOK else ("SUSCRÍBETE", (232, 52, 28))',
         f'("{COMUN["fb"]}", (24, 119, 242)) if FACEBOOK else ("{COMUN["yt"]}", (232, 52, 28))')
 s = rep(s, '"DALE LIKE"', f'"{COMUN["like"]}"', 2)

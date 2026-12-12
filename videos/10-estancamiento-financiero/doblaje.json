@@ -1,0 +1,149 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "bote-varado",
+  null,
+  "cumbre",
+  null,
+  "manos-trabajo",
+  "hoja-comida",
+  "arbol-caido",
+  "manos-biblia",
+  "planta-grieta",
+  "piedras",
+  "taller",
+  "construccion",
+  "casa-terminada",
+  "cascada",
+  "tres-cruces",
+  "tumba-vacia"
+ ],
+ "fotos_cierre": [
+  "arbol-frutos",
+  "amanecer-mar",
+  null,
+  null,
+  null,
+  null
+ ],
+ "en": {
+  "nombre": "Financial stagnation",
+  "parrafos": [
+   3,
+   6,
+   8,
+   13
+  ],
+  "frases": [
+   "This prayer is for those going through times of financial stagnation.",
+   "Let us pray.",
+   "Blessed and sovereign God, we come before you with reverence, calling on the name of our Lord Jesus Christ,",
+   "to ask for your infinite compassion for those who are going through financial stagnation in their lives.",
+   "Even though they work hard and tirelessly,",
+   "they feel that an invisible force devours the fruit of their labor.",
+   "Every effort to move forward is interrupted by adverse circumstances, holding back their growth and financial progress.",
+   "Beloved Father, we believe that there is power in prayer.",
+   "We ask you to break every stronghold of financial oppression that keeps their lives under the rule of need.",
+   "Restore balance to their finances.",
+   "Open the door to good job opportunities",
+   "that lead them to build a solid future,",
+   "where they can find stability, independence and peace.",
+   "A future where your grace rests, your blessings remain, and your provision overflows.",
+   "We ask this in faith, firmly believing in the glorious name of Jesus, who triumphed on the cross of Calvary",
+   "and rose again in power."
+  ],
+  "clave": [
+   "stagnation",
+   "fruit",
+   "compassion",
+   "power",
+   "faith",
+   "calvary",
+   "rose",
+   "provision",
+   "blessings",
+   "future",
+   "grace"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", True), (\"TO\", True), (\"BREAK\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"FINANCIAL\", False)], [(\"STAGNATION\", True)]], 84, H * .25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"PRAYER\", True), (\"TO\", True), (\"BREAK\", True)]], 46, 300))",
+   "im.alpha_composite(texto([[(\"FINANCIAL\", False)], [(\"STAGNATION\", True)]], 104, 470))"
+  ],
+  "titulo": "Prayer to Break Financial Stagnation | God Protects the Fruit of Your Labor",
+  "descripcion": [
+   "A prayer for those who work hard and feel that the fruit of their effort is being lost. God sees your work, and He has the power to break every stagnation and open new doors for your life.",
+   "\"I will prevent pests from devouring your crops, and the vines in your fields will not drop their fruit before it is ripe,\" says the LORD Almighty. Malachi 3:11 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who needs it today."
+  ],
+  "hashtags": "#shorts #prayer #christianprayer #jesus #faith #provision #malachi311 #prayerforfinances #godisgood #prayertime",
+  "pantalla": [
+   "Cover and opening title: PRAYER TO BREAK · FINANCIAL / **STAGNATION**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ],
+  "notas": "Malachi 3:11 in the description. Facebook: same text without #shorts.",
+  "fin": 89.7334
+ },
+ "pt": {
+  "nombre": "Estagnação financeira",
+  "parrafos": [
+   3,
+   6,
+   8,
+   13
+  ],
+  "frases": [
+   "Esta oração é para quem está passando por tempos de estagnação financeira.",
+   "Oremos.",
+   "Deus bendito e soberano, nós nos apresentamos diante de ti com reverência, invocando o nome do nosso Senhor Jesus Cristo,",
+   "para pedir a tua infinita compaixão por aqueles que estão passando por estagnação financeira em suas vidas.",
+   "Mesmo trabalhando duro e incansavelmente,",
+   "sentem que uma força invisível devora o fruto do seu trabalho.",
+   "Cada esforço para seguir em frente é interrompido por circunstâncias adversas, impedindo o seu crescimento e progresso financeiro.",
+   "Pai amado, cremos que há poder na oração.",
+   "Pedimos que quebres toda estrutura de opressão financeira que mantém as suas vidas sob o domínio da necessidade.",
+   "Restabelece o equilíbrio das suas finanças.",
+   "Permite que cheguem boas oportunidades de trabalho",
+   "que os levem a construir um futuro sólido,",
+   "onde possam alcançar estabilidade, independência e tranquilidade.",
+   "Um futuro onde a tua graça repouse, as tuas bênçãos permaneçam e a tua provisão transborde.",
+   "Nós te pedimos com fé, crendo firmemente no nome glorioso de Jesus, que venceu na cruz do Calvário",
+   "e ressuscitou com poder."
+  ],
+  "clave": [
+   "estagnação",
+   "fruto",
+   "compaixão",
+   "poder",
+   "fé",
+   "calvário",
+   "ressuscitou",
+   "provisão",
+   "bênçãos",
+   "futuro",
+   "graça"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", True), (\"PARA\", True), (\"QUEBRAR\", True), (\"A\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"ESTAGNAÇÃO\", False)], [(\"FINANCEIRA\", True)]], 84, H * .25))",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ORAÇÃO\", True), (\"PARA\", True), (\"QUEBRAR\", True), (\"A\", True)]], 46, 300))",
+   "im.alpha_composite(texto([[(\"ESTAGNAÇÃO\", False)], [(\"FINANCEIRA\", True)]], 104, 470))"
+  ],
+  "titulo": "Oração para quebrar a estagnação financeira | Deus repreende o devorador",
+  "descripcion": [
+   "Uma oração para quem trabalha duro e sente que o fruto do seu esforço se perde. Deus vê o seu trabalho e tem poder para quebrar toda estagnação e abrir novas portas para a sua vida.",
+   "\"E, por causa de vós, repreenderei o devorador, e ele não destruirá o fruto da vossa terra; e a vide no campo não vos será estéril, diz o SENHOR dos Exércitos.\" Malaquias 3:11 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa dela hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãopoderosa #jesus #fé #provisão #malaquias311 #oraçãopelasfinanças #deus #palavradedeus",
+  "pantalla": [
+   "Capa e título de abertura: ORAÇÃO PARA QUEBRAR A · ESTAGNAÇÃO / **FINANCEIRA**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ],
+  "notas": "Malaquias 3:11 na descrição. Facebook: o mesmo texto, sem #shorts."
+ }
+}

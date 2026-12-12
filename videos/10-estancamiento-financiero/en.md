@@ -1,7 +1,7 @@
 # Financial stagnation · English (YouTube Shorts / Facebook Reels)
 
-Bible: NIV for Malachi 3:11 in the description. The NIV credit line goes in the description.
-Same photos and the same order as the Spanish video. Voice: Clara (ElevenLabs).
+Bible / Bíblia: NIV. Malachi 3:11 in the description. Facebook: same text without #shorts.
+Mismas fotos y mismo orden que el video en español. Voz: Clara - Relaxing, Calm and Soothing (s50, sim75, v4).
 
 ## Script for ElevenLabs
 
@@ -19,9 +19,7 @@ Restore balance to their finances. Open the door to good job opportunities that 
 
 We ask this in faith, firmly believing in the glorious name of Jesus, who triumphed on the cross of Calvary and rose again in power.
 
-Thank you, Lord, because you are in control.
-
-In the mighty name of Jesus. Amen.
+Thank you, Lord, because you are in control. In the mighty name of Jesus. Amen.
 
 If this prayer blessed your life, write AMEN, give it a like and share it. This way you help us carry God's message to more hearts.
 
@@ -46,8 +44,6 @@ Images from Unsplash and Pexels.
 This video was made with the help of AI tools (voice and editing).
 
 #shorts #prayer #christianprayer #jesus #faith #provision #malachi311 #prayerforfinances #godisgood #prayertime
-
-(Facebook: same text, without #shorts)
 
 ## Screen texts
 
