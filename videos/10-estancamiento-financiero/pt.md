@@ -1,6 +1,7 @@
 # Estagnação financeira · Português do Brasil (YouTube Shorts / Reels do Facebook)
 
-Bíblia: ARC em Malaquias 3:11 na descrição. As mesmas fotos, na mesma ordem do vídeo em espanhol. Voz: Aninha (ElevenLabs).
+Bible / Bíblia: ARC. Malaquias 3:11 na descrição. Facebook: o mesmo texto, sem #shorts.
+Mismas fotos y mismo orden que el video en español. Voz: Aninha - Warm, Calm and Soothing (s50, sim75, v4).
 
 ## Texto para o ElevenLabs
 
@@ -18,9 +19,7 @@ Restabelece o equilíbrio das suas finanças. Permite que cheguem boas oportunid
 
 Nós te pedimos com fé, crendo firmemente no nome glorioso de Jesus, que venceu na cruz do Calvário e ressuscitou com poder.
 
-Nós te agradecemos, Senhor, porque tu estás no controle.
-
-No poderoso nome de Jesus. Amém.
+Nós te agradecemos, Senhor, porque tu estás no controle. No poderoso nome de Jesus. Amém.
 
 Se esta oração abençoou a sua vida, escreva AMÉM, deixe o seu like e compartilhe. Assim você nos ajuda a levar a mensagem de Deus a mais corações.
 
@@ -45,8 +44,6 @@ Imagens do Unsplash e do Pexels.
 Este vídeo foi feito com a ajuda de ferramentas de IA (voz e edição).
 
 #shorts #oração #oraçãopoderosa #jesus #fé #provisão #malaquias311 #oraçãopelasfinanças #deus #palavradedeus
-
-(Facebook: o mesmo texto, sem #shorts)
 
 ## Textos da tela
 
