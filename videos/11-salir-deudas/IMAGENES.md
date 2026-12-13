@@ -13,7 +13,7 @@ Reglas: verticales, sin texto ni marcas, **sin dinero, billetes ni tarjetas** (r
 | 6 | rejas-luz | «…una prisión silenciosa…» | Ventana con rejas por donde entra luz | `prison window light` |
 | 7 | cabeza-baja | «…haciéndolas sentir abatidas, indignas…» | Persona sentada sola con la cabeza baja | `sad person sitting alone` |
 | 8 | tormenta-sol | «Señor Jesús… tu poder libertador» | El sol rompiendo nubes de tormenta | `storm clouds sunlight breaking` |
-| 9 | jaula-abierta | «…romper toda atadura…» | Pájaro saliendo de una jaula abierta | `bird flying out of open cage` |
+| 9 | atadura-rota | «…romper toda atadura…» | Cuerda rota o deshilachada (o, si no aparece: tranquera abierta a un campo, o semillas de diente de león volando) | `broken rope` · `open gate field` · `dandelion seeds wind` |
 | 10 | pajaros-cielo | «Proclamamos que en tu nombre hay libertad.» | Bandada de pájaros volando al amanecer | `birds flying sunrise sky` |
 | 11 | caminando-luz | «Que tu favor y tu gracia les permitan levantarse y avanzar…» | Persona caminando por un sendero hacia la luz | `woman walking path sunrise` |
 | 12 | trabajando | «…oportunidades laborales genuinas…» | Persona trabajando con gusto (costura, panadería, campo) | `seamstress sewing machine` |
