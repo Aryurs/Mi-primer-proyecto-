@@ -16,7 +16,7 @@ Reglas: verticales, sin texto ni marcas, **sin dinero, billetes ni tarjetas** (r
 | 9 | diente-leon | «…romper toda atadura…» | Cuerda rota o deshilachada (o, si no aparece: tranquera abierta a un campo, o semillas de diente de león volando) | `broken rope` · `open gate field` · `dandelion seeds wind` |
 | 10 | pajaros-cielo | «Proclamamos que en tu nombre hay libertad.» | Bandada de pájaros volando al amanecer | `birds flying sunrise sky` |
 | 11 | caminando-luz | «Que tu favor y tu gracia les permitan levantarse y avanzar…» | Persona caminando por un sendero hacia la luz | `woman walking path sunrise` |
-| 12 | trabajando | «…oportunidades laborales genuinas…» | Persona trabajando con gusto (costura, panadería, campo) | `seamstress sewing machine` |
+| 12 | apreton-manos | «…oportunidades laborales genuinas…» | Apretón de manos sobre un escritorio (un acuerdo de trabajo) | — |
 | 13 | paz-lago | «…dejar atrás la angustia y la incertidumbre…» | Persona tranquila mirando un lago o el horizonte | `woman peaceful lake morning` |
 | 14 | pradera | «Gracias, Señor, porque tú tienes el control.» | Pradera con flores silvestres y sol | `wildflower meadow sunlight` |
 | 15 | atardecer-dorado | «En el nombre poderoso de Jesús. Amén.» + cierre | Cielo dorado con nubes | `golden sunset clouds` |
