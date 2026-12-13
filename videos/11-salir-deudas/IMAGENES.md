@@ -24,3 +24,7 @@ Reglas: verticales, sin texto ni marcas, **sin dinero, billetes ni tarjetas** (r
 
 Voz: Jhenny, 110,47 s · fin de voz 110,37 s · 222 palabras · 5,06 sílabas/s.
 Gancho de Instagram: «¿LAS DEUDAS TE QUITAN LA PAZ?»
+
+## Notas de retoque
+- papeles: recibos difuminados (x 0–.62, y .58–.90) para que no se lean montos ni textos; original en `reservas/papeles-original.jpg`.
+- ventana-noche: en realidad es un hombre en silueta en una ventana al atardecer (sirve igual para «sus constantes luchas»).
