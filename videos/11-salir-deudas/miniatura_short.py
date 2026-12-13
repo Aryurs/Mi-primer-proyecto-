@@ -51,7 +51,6 @@ def texto(lineas, px, y_centro, interlinea=1.08):
     out.alpha_composite(s, (0, 6)); out.alpha_composite(b); out.alpha_composite(txt)
     return out
 
-im.alpha_composite(texto([[("ORACIÓN", True), ("PARA", True), ("SALIR", True), ("DE", True)]], 46, 300))
-im.alpha_composite(texto([[("LAS", False), ("DEUDAS", True)]], 120, 430))
+im.alpha_composite(texto([[("ROMPIENDO", False), ("LAS", False)], [("ATADURAS", False), ("DEL", False)], [("ENDEUDAMIENTO", True)]], 96, 420))
 im.convert("RGB").save(SALIDA, quality=94)
 print("listo", SALIDA)
