@@ -1,10 +1,40 @@
 {
- "render": "render_short.py", "miniatura": "miniatura_short.py", "foto_portada": "fotos/portada.jpg", "carpeta_fotos": "fotos",
- "fotos": ["escaleras", null, "bosque-luz", "arrodillada", "papeles", "ventana-noche", "rejas-luz", "cabeza-baja", "tormenta-sol", "diente-leon", "pajaros-cielo", "caminando-luz", "apreton-manos", "paz-lago"],
- "fotos_cierre": ["pradera", "atardecer-dorado", null, null, null, null],
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "escaleras",
+  null,
+  "bosque-luz",
+  "arrodillada",
+  "papeles",
+  "ventana-noche",
+  "rejas-luz",
+  "cabeza-baja",
+  "tormenta-sol",
+  "diente-leon",
+  "pajaros-cielo",
+  "caminando-luz",
+  "apreton-manos",
+  "paz-lago"
+ ],
+ "fotos_cierre": [
+  "pradera",
+  "atardecer-dorado",
+  null,
+  null,
+  null,
+  null
+ ],
  "en": {
   "nombre": "Getting out of debt",
-  "parrafos": [3, 5, 7, 10],
+  "parrafos": [
+   3,
+   5,
+   7,
+   10
+  ],
   "frases": [
    "This prayer is for those who struggle every day to get out of debt.",
    "Let us pray.",
@@ -21,9 +51,24 @@
    "opening doors to genuine job opportunities that help them restore their financial balance",
    "and leave behind the anguish and uncertainty that debt brings."
   ],
-  "clave": ["debt", "debts", "freedom", "mercy", "love", "prison", "chain", "power", "favor", "grace", "doors", "balance"],
+  "clave": [
+   "debt",
+   "debts",
+   "freedom",
+   "mercy",
+   "love",
+   "prison",
+   "chain",
+   "power",
+   "favor",
+   "grace",
+   "doors",
+   "balance"
+  ],
   "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", True), (\"TO\", True), (\"GET\", True), (\"OUT\", True), (\"OF\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"DEBT\", True)]], 110, H * .24))",
-  "portada": ["im.alpha_composite(texto([[(\"BREAKING\", False), (\"THE\", False)], [(\"CHAINS\", False), (\"OF\", False)], [(\"DEBT\", True)]], 96, 420))"],
+  "portada": [
+   "im.alpha_composite(texto([[(\"BREAKING\", False), (\"THE\", False)], [(\"CHAINS\", False), (\"OF\", False)], [(\"DEBT\", True)]], 96, 420))"
+  ],
   "titulo": "Prayer to Get Out of Debt | In Jesus' Name There Is Freedom",
   "descripcion": [
    "A prayer for those who struggle every day to get out of debt. God knows every burden you carry, and He has the power to break every chain and open new paths for your life.",
@@ -31,12 +76,22 @@
    "Write AMEN if you receive this prayer, and share it with someone who needs it today."
   ],
   "hashtags": "#shorts #prayer #christianprayer #jesus #faith #debtfree #freedom #john836 #prayerforfinances #godisgood",
-  "pantalla": ["Opening title: PRAYER TO GET OUT OF · **DEBT**", "Cover: BREAKING THE CHAINS OF **DEBT**", "Let us pray: L E T  U S  P R A Y", "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"],
+  "pantalla": [
+   "Opening title: PRAYER TO GET OUT OF · **DEBT**",
+   "Cover: BREAKING THE CHAINS OF **DEBT**",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ],
   "notas": "John 8:36 in the description. Facebook: same text without #shorts."
  },
  "pt": {
   "nombre": "Sair das dívidas",
-  "parrafos": [3, 5, 7, 10],
+  "parrafos": [
+   3,
+   5,
+   7,
+   10
+  ],
   "frases": [
    "Esta oração é para quem luta todos os dias para sair das dívidas.",
    "Oremos.",
@@ -53,9 +108,24 @@
    "abrindo portas para oportunidades de trabalho genuínas que as ajudem a recuperar o equilíbrio financeiro",
    "e a deixar para trás a angústia e a incerteza que as dívidas trazem."
   ],
-  "clave": ["dívidas", "liberdade", "misericórdia", "benignidade", "prisão", "corrente", "poder", "libertador", "favor", "graça", "portas", "equilíbrio"],
+  "clave": [
+   "dívidas",
+   "liberdade",
+   "misericórdia",
+   "benignidade",
+   "prisão",
+   "corrente",
+   "poder",
+   "libertador",
+   "favor",
+   "graça",
+   "portas",
+   "equilíbrio"
+  ],
   "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", True), (\"PARA\", True), (\"SAIR\", True), (\"DAS\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"DÍVIDAS\", True)]], 110, H * .24))",
-  "portada": ["im.alpha_composite(texto([[(\"QUEBRANDO\", False), (\"AS\", False)], [(\"CORRENTES\", False), (\"DO\", False)], [(\"ENDIVIDAMENTO\", True)]], 96, 420))"],
+  "portada": [
+   "im.alpha_composite(texto([[(\"QUEBRANDO\", False), (\"AS\", False)], [(\"CORRENTES\", False), (\"DO\", False)], [(\"ENDIVIDAMENTO\", True)]], 96, 420))"
+  ],
   "titulo": "Oração para sair das dívidas | No nome de Jesus há liberdade",
   "descripcion": [
    "Uma oração para quem luta todos os dias para sair das dívidas. Deus conhece cada peso que você carrega e tem poder para romper toda corrente e abrir novos caminhos para a sua vida.",
@@ -63,7 +133,13 @@
    "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa dela hoje."
   ],
   "hashtags": "#shorts #oração #oraçãopoderosa #jesus #fé #dívidas #liberdade #joão836 #oraçãopelasfinanças #deus",
-  "pantalla": ["Título de abertura: ORAÇÃO PARA SAIR DAS · **DÍVIDAS**", "Capa: QUEBRANDO AS CORRENTES DO **ENDIVIDAMENTO**", "Oremos: O R E M O S", "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"],
-  "notas": "João 8:36 na descrição. Facebook: o mesmo texto, sem #shorts."
+  "pantalla": [
+   "Título de abertura: ORAÇÃO PARA SAIR DAS · **DÍVIDAS**",
+   "Capa: QUEBRANDO AS CORRENTES DO **ENDIVIDAMENTO**",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ],
+  "notas": "João 8:36 na descrição. Facebook: o mesmo texto, sem #shorts.",
+  "fin": 108.809
  }
 }
