@@ -10,7 +10,7 @@ FOTOS, VOZ, MUSICA, FUENTES, SALIDA = sys.argv[1:6]
 TRABAJO = os.path.join(os.path.dirname(os.path.abspath(SALIDA)), "trabajo-" + os.path.splitext(os.path.basename(SALIDA))[0])
 os.makedirs(TRABAJO, exist_ok=True)
 W, H, FPS = 1080, 1920, 30
-FIN_VOZ = 110.37   # fin de la voz de Jhenny (ElevenLabs)
+FIN_VOZ = 110.03   # fin de la voz de Jhenny (ElevenLabs)
 TARJETA = 5.0                       # «¿Te bendijo esta oración?» al final
 DURACION = FIN_VOZ + TARJETA
 DORADO, BLANCO = (253, 184, 19), (255, 255, 255)
@@ -23,7 +23,7 @@ FRASES = [  # (texto, foto que entra con la frase)
  ("Oremos.", None),
  ("Padre celestial, ¡cuán preciosa, oh Dios, es tu misericordia!", "bosque-luz"),
  ("Nos presentamos ante ti con profunda reverencia para clamar por todas aquellas personas que atraviesan situaciones de endeudamiento.", "arrodillada"),
- ("Tú conoces cada cuenta que las agobia, cada factura que las amenaza y cada esfuerzo que realizan por cumplir con sus obligaciones financieras.", "papeles"),
+ ("Tú conoces cada cuenta que las agobia, cada factura que amenaza y cada esfuerzo que realizan por cumplir con sus obligaciones financieras.", "papeles"),
  ("Conoces también sus constantes luchas por saldar esas deudas que, a pesar de todos sus sacrificios, parecen interminables.", "ventana-noche"),
  ("Padre bueno, ten misericordia, porque las deudas pueden convertirse en una prisión silenciosa", "rejas-luz"),
  ("que oprime sus mentes y corazones, haciéndolas sentir abatidas, indignas y desesperanzadas.", "cabeza-baja"),
