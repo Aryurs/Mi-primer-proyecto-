@@ -117,8 +117,9 @@ open(os.path.join(CARPETA, f"render_short_{LG}.py"), "w", encoding="utf-8").writ
 # ---------- miniatura_short_<lg>.py ----------
 m = open(os.path.join(CARPETA, D["miniatura"]), encoding="utf-8").read()
 lineas = [l for l in m.split("\n") if l.startswith("im.alpha_composite(texto(")]
-assert len(lineas) == 2, lineas
-m = m.replace(lineas[0], C["portada"][0]).replace(lineas[1], C["portada"][1])
+assert lineas, lineas
+m = m.replace(lineas[0], "\n".join(C["portada"]))   # la portada puede tener una o varias líneas de texto
+for l in lineas[1:]: m = m.replace(l + "\n", "", 1)
 m = re.sub(r'^""".*$', f'"""Portada vertical del Short «{C["nombre"]}» ({LG}), hecha con doblar.py.', m, count=1, flags=re.M)
 open(os.path.join(CARPETA, f"miniatura_short_{LG}.py"), "w", encoding="utf-8").write(m)
 print("listo", CARPETA, LG, f"{len(frases)} frases")
