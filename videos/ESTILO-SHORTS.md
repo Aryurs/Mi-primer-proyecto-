@@ -90,3 +90,16 @@ que se ve bien con la etiqueta a y=240 y el título en tres líneas desde ~y=330
 Además, el botón de tres puntos de la cuadrícula tapa la esquina superior derecha: con la etiqueta a y=330 y
 de lado a lado («PRAYER FOR THE WEARY SOUL», 7 dic 2026) los puntos tocaban la última letra. Si la etiqueta es
 larga, bajarla a y≈380 o achicarla para que deje ~90 px libres a cada lado.
+
+## Estrategia Facebook EN/PT (desde la oración 12)
+
+Revisión del 15 dic 2026 (páginas de 8 días): todo publicado bien y las vistas vienen de Recomendaciones,
+pero la gente se va a los 5–7 s. Facebook empuja un Reel (~120 personas) y los siguientes casi no se muestran.
+Por eso, desde la próxima oración, los Reels de Facebook en inglés y en portugués usan el estilo de la versión
+de Instagram:
+- sin portada fija al inicio;
+- una pregunta gancho traducida desde el primer cuadro;
+- la voz desde el inicio.
+YouTube EN/PT se mantiene igual, con portada.
+Pendiente: doblar.py hoy quita la rama INSTAGRAM. Hay que darle soporte para `--instagram`, con el gancho
+traducido en doblaje.json (campo «gancho») y el botón FOLLOW/SIGA.
