@@ -6,7 +6,7 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 
 | # | Archivo | Frase (segundos) | Qué buscar | Palabras de búsqueda |
 |---|---|---|---|---|
-| 1 | familia-sentada | Intro + Oremos (0–8,5) | Familia de espaldas, sentada, mirando un campo o un valle | `family sitting together back view field` |
+| 1 | familia-playa ✅ | Intro + Oremos (0–8,5) | Familia de espaldas, abrazada, mirando el mar (reserva: familia-campo) | `family sitting together back view field` |
 | 2 | montanas-amanecer | «Bendito y soberano Dios…» (9–14) | Montañas con niebla al amanecer | `misty mountains sunrise` |
 | 3 | mano-cielo | «…al que cree todo le es posible.» (15–18) | Mano levantada hacia el sol | `hand reaching sun sky` |
 | 4 | casa-humilde | «…familias que, por generaciones, han estado atrapadas…» (18–29) | Casa vieja y humilde de madera en el campo | `old wooden house countryside` |
