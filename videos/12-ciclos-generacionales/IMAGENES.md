@@ -23,7 +23,7 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 | 15 | padre-hijo ✅ | «…las generaciones venideras ya no hereden cargas, sino bendiciones.» (88–93,5) | Padre con su hijo en los hombros, al atardecer | `father child shoulders sunset` |
 | 16 | emprendedora ✅ | «Levanta en estas familias personas emprendedoras… activa dones y capacidades» (93,5–101,5) | Mujer sonriente preparando café en su cafetería | — |
 | 16b | pintora ✅ | «inspira ideas creativas para que las derrotas del pasado…» (101,5–105,8) | Mujer pintando en un caballete en un campo dorado (reserva: pintora-taller) | — |
-| 17 | familia-alegre | «…testimonios de victoria que glorifiquen tu nombre.» (105,8–111) | Familia feliz caminando o saltando en un campo al atardecer | `happy family field sunset` |
+| 17 | familia-alegre ✅ | «…testimonios de victoria que glorifiquen tu nombre.» (105,8–111) | Padre alzando a su bebé y mamá sonriendo en un campo dorado (reservas: cometa, familia-nina-aire) | `happy family field sunset` |
 | 18 | valle-dorado | «Gracias, Señor… En el nombre poderoso de Jesús. Amén.» + cierre (111–132) | Valle con luz dorada y nubes | `golden light valley clouds` |
 | Portada | portada | — | Familia de la mano caminando hacia el amanecer | `family holding hands walking sunrise` |
 
