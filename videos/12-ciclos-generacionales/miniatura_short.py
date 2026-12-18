@@ -51,6 +51,6 @@ def texto(lineas, px, y_centro, interlinea=1.08):
     out.alpha_composite(s, (0, 6)); out.alpha_composite(b); out.alpha_composite(txt)
     return out
 
-im.alpha_composite(texto([[("ROMPIENDO", False), ("LOS", False)], [("CICLOS", False), ("DE", False)], [("ESCASEZ", True)]], 110, 430))
+im.alpha_composite(texto([[("ROMPIENDO", False), ("LOS", False)], [("CICLOS", False), ("DE", False), ("ESCASEZ", False)], [("GENERACIONALES", True)]], 92, 430))
 im.convert("RGB").save(SALIDA, quality=94)
 print("listo", SALIDA)
