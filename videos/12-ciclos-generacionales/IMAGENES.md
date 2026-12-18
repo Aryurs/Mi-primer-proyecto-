@@ -22,7 +22,7 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 | 14 | brujula ✅ | «Padre amado, traza un nuevo rumbo… nuevo legado…» (82–88) | Mano sosteniendo una brújula frente a un paisaje | `hand holding compass landscape` |
 | 15 | padre-hijo ✅ | «…las generaciones venideras ya no hereden cargas, sino bendiciones.» (88–93,5) | Padre con su hijo en los hombros, al atardecer | `father child shoulders sunset` |
 | 16 | emprendedora ✅ | «Levanta en estas familias personas emprendedoras… activa dones y capacidades» (93,5–101,5) | Mujer sonriente preparando café en su cafetería | — |
-| 16b | pintora ✅ | «inspira ideas creativas para que las derrotas del pasado…» (101,5–105,8) | Mujer pintando en un caballete | — |
+| 16b | pintora ✅ | «inspira ideas creativas para que las derrotas del pasado…» (101,5–105,8) | Mujer pintando en un caballete en un campo dorado (reserva: pintora-taller) | — |
 | 17 | familia-alegre | «…testimonios de victoria que glorifiquen tu nombre.» (105,8–111) | Familia feliz caminando o saltando en un campo al atardecer | `happy family field sunset` |
 | 18 | valle-dorado | «Gracias, Señor… En el nombre poderoso de Jesús. Amén.» + cierre (111–132) | Valle con luz dorada y nubes | `golden light valley clouds` |
 | Portada | portada | — | Familia de la mano caminando hacia el amanecer | `family holding hands walking sunrise` |
@@ -32,4 +32,4 @@ Gancho de Instagram / Facebook EN-PT: «¿LA ESCASEZ SE REPITE EN TU FAMILIA?»
 ## Notas de retoque
 - casa-humilde: interior humilde con mesa y sillas de madera. Se recortó el 6,5 % de abajo para quitar números de inventario pintados en las patas; original en `reservas/casa-humilde-original.jpg`. Reserva: `reservas/casa-campo.jpg` (casa de madera bajo un árbol).
 - emprendedora: carteles del menú (con precios) difuminados en la franja de arriba (y 0–.205); original en `reservas/emprendedora-original.jpg`.
-- pintora: letras escritas a mano en el caballete difuminadas; original en `reservas/pintora-original.jpg`.
+- pintora: la del campo dorado; etiqueta del caballete difuminada; original en `reservas/pintora-campo-original.jpg`. La del taller queda de reserva (`reservas/pintora-taller.jpg`, letras ya difuminadas).
