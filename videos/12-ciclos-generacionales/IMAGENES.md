@@ -16,9 +16,9 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 | 8 | camino-niebla ✅ | «…sin expectativas de progreso… futuro mejor.» (49,5–54,5) | Camino que se pierde en la niebla | `road disappearing in fog` |
 | 9 | adoracion ✅ | «Levantamos este clamor en el poderoso nombre de Jesucristo» (55–59,5) | Mujer de blanco con los brazos abiertos en lo alto, cielo de colores | — |
 | 10 | grieta-fuego ✅ | «…ningún patrón de esclavitud que su poder no pueda romper» (59,5–65) | Luz dorada que atraviesa una grieta en la roca | — |
-| 11 | cruz-amanecer | «…ni vínculo generacional que su sangre redentora no pueda anular.» (65–70,5) | Cruz de madera con luz cálida de amanecer (distinta a las anteriores) | `wooden cross sunrise light` |
-| 12 | nudo | «Ninguna atadura del pasado… puede prevalecer» (70,5–77) | Nudo de cuerda vieja | `old rope knot close up` |
-| 13 | alfarero | «…en Cristo Jesús toda historia puede ser transformada.» (77–82) | Manos de alfarero moldeando barro (Jeremías 18) | `potter hands clay wheel` |
+| 11 | cruz-amanecer ✅ | «…ni vínculo generacional que su sangre redentora no pueda anular.» (65–70,5) | Cruz de madera con luz cálida de amanecer (distinta a las anteriores) | `wooden cross sunrise light` |
+| 12 | nudo ✅ | «Ninguna atadura del pasado… puede prevalecer» (70,5–77) | Nudo de cuerda vieja | `old rope knot close up` |
+| 13 | alfarero ✅ | «…en Cristo Jesús toda historia puede ser transformada.» (77–82) | Manos de alfarero moldeando barro (Jeremías 18) | `potter hands clay wheel` |
 | 14 | brujula | «Padre amado, traza un nuevo rumbo… nuevo legado…» (82–88) | Mano sosteniendo una brújula frente a un paisaje | `hand holding compass landscape` |
 | 15 | padre-hijo | «…las generaciones venideras ya no hereden cargas, sino bendiciones.» (88–93,5) | Padre con su hijo en los hombros, al atardecer | `father child shoulders sunset` |
 | 16 | emprendedora | «Levanta en estas familias personas emprendedoras… ideas creativas» (93,5–103,5) | Mujer trabajando contenta en su pequeño negocio (panadería, costura, taller), sin letreros | `woman small business owner bakery` |
