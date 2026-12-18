@@ -101,13 +101,16 @@ if "SUB_Y = {" in s:
 else:   # estilo más antiguo: subtítulos fijos al centro
     s = s.replace("H * .55", "H * .30")
 a = s.index("TITULO.alpha_composite("); b = s.index("\n", s.index("OREMOS = capa_texto"))
-s = s[:a] + C["titulo_apertura"] + "\n" + COMUN["oremos"] + s[b:]
+gancho = ""
+if "GANCHO = " in s[a:b]:   # versión con frase gancho (Instagram, y desde la oración 12 los Reels de Facebook EN/PT)
+    gancho = "GANCHO = " + C["gancho"] + "\nFIN_GANCHO = 2.6\n"
+s = s[:a] + C["titulo_apertura"] + "\n" + gancho + COMUN["oremos"] + s[b:]
 s = re.sub(r"volume=-\d+dB,afade=t=in", "volume=-13dB,afade=t=in", s)   # música de fondo audible en el teléfono
 s = s.replace("(W - icono.width) // 2, 650)", "(W - icono.width) // 2, 230)")
 s = re.sub(r'\[\("¿TE", False\), \("BENDIJO", False\), \("ESTA", False\), \("ORACIÓN\?", False\)\]\], 50, \d+\)',
            COMUN["pregunta"] + "], 50, 560)", s)
 s = s.replace("botones.append((b1, 1085))", "botones.append((b1, 640))").replace("botones.append((b2, 1250))", "botones.append((b2, 800))")
-s = s.replace(' else ("SÍGUEME", (221, 42, 123)) if INSTAGRAM', '')   # la prueba de Instagram es solo en español
+s = s.replace(' else ("SÍGUEME", (221, 42, 123)) if INSTAGRAM', '')   # EN/PT: con --instagram --facebook sale FOLLOW/SIGA en azul
 s = rep(s, '("SÍGUEME", (24, 119, 242)) if FACEBOOK else ("SUSCRÍBETE", (232, 52, 28))',
         f'("{COMUN["fb"]}", (24, 119, 242)) if FACEBOOK else ("{COMUN["yt"]}", (232, 52, 28))')
 s = rep(s, '"DALE LIKE"', f'"{COMUN["like"]}"', 2)

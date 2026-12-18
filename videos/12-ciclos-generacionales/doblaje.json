@@ -1,0 +1,173 @@
+{
+ "render": "render_short.py",
+ "miniatura": "miniatura_short.py",
+ "foto_portada": "fotos/portada.jpg",
+ "carpeta_fotos": "fotos",
+ "fotos": [
+  "familia-playa",
+  null,
+  "montanas-amanecer",
+  "mano-cielo",
+  "casa-humilde",
+  "olas-rocas",
+  "pensativa",
+  "plato-vacio",
+  "camino-niebla",
+  "adoracion",
+  "grieta-fuego",
+  "cruz-amanecer",
+  "nudo",
+  "alfarero",
+  "brujula",
+  "padre-hijo",
+  "emprendedora",
+  "pintora",
+  "familia-alegre"
+ ],
+ "fotos_cierre": [
+  "valle-dorado",
+  null,
+  null,
+  "silueta-playa",
+  null,
+  null
+ ],
+ "en": {
+  "nombre": "Generational cycles of scarcity",
+  "parrafos": [
+   3,
+   8,
+   13,
+   15
+  ],
+  "frases": [
+   "This prayer is for families who long to break the cycles of scarcity that repeat from generation to generation.",
+   "Let us pray.",
+   "Blessed and sovereign God, we come into your presence in faith,",
+   "because everything is possible for one who believes.",
+   "We lift up a cry for all those families who, for generations, have been trapped under a destructive pattern of poverty and financial lack,",
+   "facing again and again repeated cycles of hardship, scarcity and financial frustration.",
+   "Families who have also carried limiting thoughts",
+   "that made them believe that poverty is their destiny, and need, a way of life,",
+   "with no expectation of progress and no hope of reaching a better future.",
+   "We lift up this cry in the mighty name of Jesus Christ,",
+   "because there is no pattern of bondage that his power cannot break,",
+   "and no generational bond that his redeeming blood cannot cancel.",
+   "No chain from the past, however old or deep, can prevail,",
+   "because in Christ Jesus every story can be transformed.",
+   "Beloved Father, chart a new course and establish a new financial legacy,",
+   "where future generations no longer inherit burdens, but blessings.",
+   "Raise up in these families people of initiative and vision, awaken gifts and abilities,",
+   "inspire creative ideas so that the defeats of the past",
+   "are replaced by testimonies of victory that glorify your name."
+  ],
+  "clave": [
+   "families",
+   "generations",
+   "scarcity",
+   "faith",
+   "possible",
+   "bondage",
+   "break",
+   "blood",
+   "chain",
+   "transformed",
+   "course",
+   "legacy",
+   "blessings",
+   "vision",
+   "creative",
+   "victory",
+   "generational"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"PRAYER\", True), (\"TO\", True), (\"BREAK\", True), (\"THE\", True), (\"CYCLES\", True), (\"OF\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"GENERATIONAL\", False)], [(\"SCARCITY\", True)]], 84, H * .25))",
+  "gancho": "capa_texto([[(\"IS\", False), (\"SCARCITY\", True)], [(\"REPEATING\", False), (\"IN\", False)], [(\"YOUR\", False), (\"FAMILY?\", False)]], 92, H * .22)",
+  "portada": [
+   "im.alpha_composite(texto([[(\"BREAKING\", False), (\"THE\", False)], [(\"GENERATIONAL\", False)], [(\"CYCLES\", False), (\"OF\", False), (\"SCARCITY\", True)]], 92, 430))"
+  ],
+  "titulo": "Prayer to Break Generational Cycles of Scarcity | In Christ Your Story Can Be Transformed",
+  "descripcion": [
+   "A prayer for families who, generation after generation, have lived through cycles of scarcity and lack. In Christ Jesus no chain from the past can prevail: God can chart a new course and a new legacy for your family.",
+   "\"'If you can'?\" said Jesus. \"Everything is possible for one who believes.\" Mark 9:23 (NIV)",
+   "Write AMEN if you receive this prayer, and share it with someone who needs it today."
+  ],
+  "hashtags": "#shorts #prayer #christianprayer #jesus #faith #family #generationalblessing #mark923 #prayerforfinances #godisgood",
+  "pantalla": [
+   "Opening title: PRAYER TO BREAK THE CYCLES OF · GENERATIONAL / **SCARCITY**",
+   "Cover: BREAKING THE GENERATIONAL CYCLES OF **SCARCITY**",
+   "Facebook hook: IS **SCARCITY** REPEATING IN YOUR FAMILY?",
+   "Let us pray: L E T  U S  P R A Y",
+   "End card: DID THIS PRAYER BLESS YOU? · SUBSCRIBE (YouTube) / FOLLOW (Facebook) · LIKE"
+  ],
+  "notas": "Mark 9:23 in the description. Facebook: same text without #shorts; the Facebook Reel uses the hook version."
+ },
+ "pt": {
+  "nombre": "Ciclos de escassez geracional",
+  "parrafos": [
+   3,
+   8,
+   13,
+   15
+  ],
+  "frases": [
+   "Esta oração é para as famílias que desejam romper os ciclos de escassez que se repetem por gerações.",
+   "Oremos.",
+   "Bendito e soberano Deus, nós nos achegamos à tua presença com fé,",
+   "porque tudo é possível ao que crê.",
+   "Levantamos um clamor por todas as famílias que, por gerações, estão presas a um padrão destrutivo de miséria e carências econômicas,",
+   "enfrentando repetidas vezes ciclos de sofrimento, escassez e frustração financeira.",
+   "Famílias que, além disso, carregam pensamentos limitantes",
+   "que as fizeram acreditar que a pobreza é o seu destino e a necessidade, uma condição de vida,",
+   "sem expectativa de progresso nem esperança de alcançar um futuro melhor.",
+   "Levantamos este clamor no poderoso nome de Jesus Cristo,",
+   "porque não existe nenhum padrão de escravidão que o seu poder não possa romper,",
+   "nem vínculo geracional que o seu sangue redentor não possa anular.",
+   "Nenhuma amarra do passado, por mais antiga ou profunda que seja, pode prevalecer,",
+   "porque em Cristo Jesus toda história pode ser transformada.",
+   "Pai amado, traça um novo rumo e estabelece um novo legado financeiro,",
+   "onde as gerações futuras já não herdem fardos, mas bênçãos.",
+   "Levanta nestas famílias pessoas empreendedoras e visionárias, ativa dons e capacidades,",
+   "inspira ideias criativas para que as derrotas do passado",
+   "sejam substituídas por testemunhos de vitória que glorifiquem o teu nome."
+  ],
+  "clave": [
+   "famílias",
+   "gerações",
+   "escassez",
+   "fé",
+   "possível",
+   "escravidão",
+   "romper",
+   "sangue",
+   "amarra",
+   "transformada",
+   "rumo",
+   "legado",
+   "bênçãos",
+   "empreendedoras",
+   "criativas",
+   "vitória",
+   "geracional"
+  ],
+  "titulo_apertura": "TITULO.alpha_composite(capa_texto([[(\"ORAÇÃO\", True), (\"PARA\", True), (\"ROMPER\", True), (\"OS\", True), (\"CICLOS\", True), (\"DE\", True)]], 40, H * .14))\nTITULO.alpha_composite(capa_texto([[(\"ESCASSEZ\", False)], [(\"GERACIONAL\", True)]], 84, H * .25))",
+  "gancho": "capa_texto([[(\"A\", False), (\"ESCASSEZ\", True)], [(\"SE\", False), (\"REPETE\", False), (\"NA\", False)], [(\"SUA\", False), (\"FAMÍLIA?\", False)]], 92, H * .22)",
+  "portada": [
+   "im.alpha_composite(texto([[(\"ROMPENDO\", False), (\"OS\", False)], [(\"CICLOS\", False), (\"DE\", False), (\"ESCASSEZ\", False)], [(\"GERACIONAIS\", True)]], 92, 430))"
+  ],
+  "titulo": "Oração para romper os ciclos de escassez geracional | Em Cristo a sua história pode ser transformada",
+  "descripcion": [
+   "Uma oração pelas famílias que, geração após geração, viveram ciclos de escassez e falta. Em Cristo Jesus nenhuma amarra do passado pode prevalecer: Deus pode traçar um novo rumo e um novo legado para a sua família.",
+   "\"E Jesus disse-lhe: Se tu podes crer, tudo é possível ao que crê.\" Marcos 9:23 (ARC)",
+   "Escreva AMÉM se você recebe esta oração e compartilhe com alguém que precisa dela hoje."
+  ],
+  "hashtags": "#shorts #oração #oraçãopoderosa #jesus #fé #família #gerações #marcos923 #oraçãopelasfinanças #deus",
+  "pantalla": [
+   "Título de abertura: ORAÇÃO PARA ROMPER OS CICLOS DE · ESCASSEZ / **GERACIONAL**",
+   "Capa: ROMPENDO OS CICLOS DE ESCASSEZ **GERACIONAIS**",
+   "Gancho do Facebook: A **ESCASSEZ** SE REPETE NA SUA FAMÍLIA?",
+   "Oremos: O R E M O S",
+   "Tela final: ESSA ORAÇÃO TE ABENÇOOU? · INSCREVA-SE (YouTube) / SIGA (Facebook) · CURTIR"
+  ],
+  "notas": "Marcos 9:23 na descrição. Facebook: o mesmo texto, sem #shorts; o Reel do Facebook usa a versão com gancho."
+ }
+}
