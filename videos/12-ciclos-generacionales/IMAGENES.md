@@ -13,9 +13,9 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 | 5 | olas-rocas ✅ | «…ciclos repetitivos de padecimientos, escasez…» (29–38) | Olas golpeando las rocas una y otra vez (o, si no: planta seca y marchita) | `waves crashing rocks` · `withered dry plant` |
 | 6 | pensativa ✅ | «Familias que… han cargado con pensamientos limitantes» (38–43) | Silueta de mujer de perfil al atardecer | — |
 | 7 | plato-vacio ✅ | «…la pobreza es su destino… una condición de vida» (43–49,5) | Plato vacío sobre una mesa de madera (blanco y negro) | — |
-| 8 | camino-niebla | «…sin expectativas de progreso… futuro mejor.» (49,5–54,5) | Camino que se pierde en la niebla | `road disappearing in fog` |
-| 9 | adoracion | «Levantamos este clamor en el poderoso nombre de Jesucristo» (55–59,5) | Silueta de mujer con las manos alzadas al atardecer | `woman worship hands raised sunset silhouette` |
-| 10 | grilletes | «…ningún patrón de esclavitud que su poder no pueda romper» (59,5–65) | Grilletes o esposas antiguas abiertas | `open old shackles` |
+| 8 | camino-niebla ✅ | «…sin expectativas de progreso… futuro mejor.» (49,5–54,5) | Camino que se pierde en la niebla | `road disappearing in fog` |
+| 9 | adoracion ✅ | «Levantamos este clamor en el poderoso nombre de Jesucristo» (55–59,5) | Mujer de blanco con los brazos abiertos en lo alto, cielo de colores | — |
+| 10 | grieta-fuego ✅ | «…ningún patrón de esclavitud que su poder no pueda romper» (59,5–65) | Luz dorada que atraviesa una grieta en la roca | — |
 | 11 | cruz-amanecer | «…ni vínculo generacional que su sangre redentora no pueda anular.» (65–70,5) | Cruz de madera con luz cálida de amanecer (distinta a las anteriores) | `wooden cross sunrise light` |
 | 12 | nudo | «Ninguna atadura del pasado… puede prevalecer» (70,5–77) | Nudo de cuerda vieja | `old rope knot close up` |
 | 13 | alfarero | «…en Cristo Jesús toda historia puede ser transformada.» (77–82) | Manos de alfarero moldeando barro (Jeremías 18) | `potter hands clay wheel` |
