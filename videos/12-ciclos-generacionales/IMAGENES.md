@@ -7,9 +7,9 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 | # | Archivo | Frase (segundos) | Qué buscar | Palabras de búsqueda |
 |---|---|---|---|---|
 | 1 | familia-playa ✅ | Intro + Oremos (0–8,5) | Familia de espaldas, abrazada, mirando el mar (reserva: familia-campo) | `family sitting together back view field` |
-| 2 | montanas-amanecer | «Bendito y soberano Dios…» (9–14) | Montañas con niebla al amanecer | `misty mountains sunrise` |
-| 3 | mano-cielo | «…al que cree todo le es posible.» (15–18) | Mano levantada hacia el sol | `hand reaching sun sky` |
-| 4 | casa-humilde | «…familias que, por generaciones, han estado atrapadas…» (18–29) | Casa vieja y humilde de madera en el campo | `old wooden house countryside` |
+| 2 | montanas-amanecer ✅ | «Bendito y soberano Dios…» (9–14) | Montañas con niebla al amanecer | `misty mountains sunrise` |
+| 3 | mano-cielo ✅ | «…al que cree todo le es posible.» (15–18) | Mano levantada hacia el sol | `hand reaching sun sky` |
+| 4 | casa-humilde ✅ | «…familias que, por generaciones, han estado atrapadas…» (18–29) | Casa vieja y humilde de madera en el campo | `old wooden house countryside` |
 | 5 | olas-rocas | «…ciclos repetitivos de padecimientos, escasez…» (29–38) | Olas golpeando las rocas una y otra vez (o, si no: planta seca y marchita) | `waves crashing rocks` · `withered dry plant` |
 | 6 | pensativa | «Familias que… han cargado con pensamientos limitantes» (38–43) | Mujer sentada, pensativa, mirando al suelo | `pensive woman sitting thinking` |
 | 7 | zapatos-gastados | «…la pobreza es su destino… una condición de vida» (43–49,5) | Zapatos viejos y gastados en el suelo | `old worn out shoes` |
@@ -28,3 +28,5 @@ rebrote, cruces, trigal, cumbre, brazos abiertos…). Sin niños en situación d
 
 Voz: Jhenny, 132,0 s · fin de voz 131,76 s · 258 palabras · 5,17 sílabas/s.
 Gancho de Instagram / Facebook EN-PT: «¿LA ESCASEZ SE REPITE EN TU FAMILIA?»
+## Notas de retoque
+- casa-humilde: interior humilde con mesa y sillas de madera. Se recortó el 6,5 % de abajo para quitar números de inventario pintados en las patas; original en `reservas/casa-humilde-original.jpg`. Reserva: `reservas/casa-campo.jpg` (casa de madera bajo un árbol).
