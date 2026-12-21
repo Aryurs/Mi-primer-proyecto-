@@ -25,3 +25,5 @@ Voz Jhenny: 132,1 s (fin de voz 131,90). Todas verticales, sin texto, marcas, di
 | 19 | Gracias, Señor, porque tú tienes el control | Montañas con mar de nubes al amanecer |
 | 20 | Si esta oración bendijo tu vida… | Campo de flores al atardecer |
 | P | Portada | Mujer orando con las manos sobre una Biblia, luz cálida de ventana |
+
+Nota: hormigas.jpg es horizontal; en el render usar cx ≈ .38 (recorte vertical con las tres hormigas con hojas).
