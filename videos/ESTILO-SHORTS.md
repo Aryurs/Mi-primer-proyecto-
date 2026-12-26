@@ -103,3 +103,5 @@ de Instagram:
 YouTube EN/PT se mantiene igual, con portada.
 Pendiente: doblar.py hoy quita la rama INSTAGRAM. Hay que darle soporte para `--instagram`, con el gancho
 traducido en doblaje.json (campo «gancho») y el botón FOLLOW/SIGA.
+
+- Imágenes: incluir siempre varios paisajes naturales (montañas, lagos, bosques, amaneceres) alternados con las fotos de personas; la portada, de preferencia, un paisaje.
