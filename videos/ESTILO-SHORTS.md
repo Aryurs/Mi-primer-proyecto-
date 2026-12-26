@@ -101,7 +101,7 @@ de Instagram:
 - una pregunta gancho traducida desde el primer cuadro;
 - la voz desde el inicio.
 YouTube EN/PT se mantiene igual, con portada.
-Pendiente: doblar.py hoy quita la rama INSTAGRAM. Hay que darle soporte para `--instagram`, con el gancho
-traducido en doblaje.json (campo «gancho») y el botón FOLLOW/SIGA.
+Actualización (oración 13): la usuaria prefiere los Reels de Facebook EN/PT normales, igual que antes:
+render con `--facebook` solamente (título de apertura, sin gancho, botón azul FOLLOW/SIGA). No usar `--instagram` en EN/PT.
 
 - Imágenes: incluir siempre varios paisajes naturales (montañas, lagos, bosques, amaneceres) alternados con las fotos de personas; la portada, de preferencia, un paisaje.
