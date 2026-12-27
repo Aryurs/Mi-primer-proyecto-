@@ -13,7 +13,7 @@ Voz Jhenny: 140,4 s (fin de voz 140,23). Todas verticales, sin texto, marcas, di
 | 7 | …cuidar y proteger a quienes amamos | Hija tomando del brazo a su madre mayor en un paseo |
 | 8 | …momentos sencillos que nos permitieron disfrutar y reír | Niños riendo jugando en el pasto |
 | 9 | Gracias por cada ingreso… para sostener a nuestras familias | Panadero sacando pan del horno |
-| 10 | …nunca faltó el alimento en nuestra mesa | Olla de sopa caliente en la mesa familiar |
+| 10 | …nunca faltó el alimento en nuestra mesa | Canasta de frutas y verduras frescas sobre una mesa de madera |
 | 11 | Gracias por aquellas provisiones… en el momento oportuno | Pajarito comiendo semillas de una mano (Mateo 6:26) |
 | 12 | …tu infinita bondad y tu amor inagotable | Aurora boreal sobre montañas |
 | 13 | Padre amado… sostenernos en los momentos difíciles y de tristeza | Bosque otoñal con neblina 🌄 |
