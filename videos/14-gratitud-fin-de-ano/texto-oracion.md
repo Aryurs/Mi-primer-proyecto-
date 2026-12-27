@@ -17,6 +17,7 @@ Una oración para dar gracias a Dios por todo lo vivido este año: la familia, l
 Escribe AMÉN si recibes esta oración y compártela con alguien a quien quieras bendecir en este fin de año.
 
 Imágenes tomadas de Unsplash y Pexels.
+Este video fue hecho con la ayuda de herramientas de IA (voz y edición).
 
 #shorts #oración #oracióndegratitud #gratitud #findeaño #añonuevo #fe #Dios #Jesús #1tesalonicenses518
 

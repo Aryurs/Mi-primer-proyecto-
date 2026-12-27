@@ -105,3 +105,4 @@ Actualización (oración 13): la usuaria prefiere los Reels de Facebook EN/PT no
 render con `--facebook` solamente (título de apertura, sin gancho, botón azul FOLLOW/SIGA). No usar `--instagram` en EN/PT.
 
 - Imágenes: incluir siempre varios paisajes naturales (montañas, lagos, bosques, amaneceres) alternados con las fotos de personas; la portada, de preferencia, un paisaje.
+- Descripción en español: igual que en EN/PT, añadir después de «Imágenes tomadas de Unsplash y Pexels.» la línea «Este video fue hecho con la ayuda de herramientas de IA (voz y edición).» (desde la oración 14).
