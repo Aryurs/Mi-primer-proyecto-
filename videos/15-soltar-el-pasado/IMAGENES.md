@@ -19,7 +19,7 @@ Pedido: SOLO naturaleza, paisajes serenos y caminos, sin personas. Renovación, 
 | 12 | …promesas incumplidas y las decepciones que robaron nuestra alegría | Flor creciendo entre las piedras |
 | 13 | Líbranos de vivir atados a los recuerdos y de cargar con culpas | Bandada de aves volando libres en el cielo |
 | 14 | Ayúdanos a perdonar… humildad para reconocer nuestros errores | Lago en calma reflejando el cielo |
-| 15 | …las oportunidades que no se concretaron, los planes que tomaron otro rumbo | Camino que se divide en dos en el bosque |
+| 15 | …las oportunidades que no se concretaron, los planes que tomaron otro rumbo | Carretera con curvas entre montañas (vista desde arriba) |
 | 16 | …los sueños que no pudimos cumplir | Cielo estrellado sobre las montañas |
 | 17 | Renunciamos al miedo… comenzar de nuevo | Brote verde saliendo de la tierra |
 | 18 | …toda incertidumbre… lo que está por venir | Faro en la costa al atardecer |
