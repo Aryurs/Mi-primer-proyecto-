@@ -10,3 +10,8 @@
 3. **Páginas de Facebook en inglés y portugués** (portadas ya hechas en `idiomas/imagenes/`).
 4. **Doblaje** de los videos ya hechos a inglés y portugués para los canales nuevos: elegir voces nativas en
    ElevenLabs, traducir y revisar textos, armar los videos con las mismas fotos.
+
+## Lo que mejor funciona (diciembre 2026)
+
+- Las oraciones de **gratitud** son las que mejor responden en los tres canales (ES, EN, PT). Incluir una de agradecimiento con frecuencia (p. ej. cada 3 o 4 oraciones) y meter un momento de gratitud en las demás.
+- En Instagram, los Reels con **pregunta gancho** al inicio rinden mucho más que los de título normal.
