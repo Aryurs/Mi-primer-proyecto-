@@ -106,3 +106,4 @@ render con `--facebook` solamente (título de apertura, sin gancho, botón azul 
 
 - Imágenes: incluir siempre varios paisajes naturales (montañas, lagos, bosques, amaneceres) alternados con las fotos de personas; la portada, de preferencia, un paisaje.
 - Descripción en español: igual que en EN/PT, añadir después de «Imágenes tomadas de Unsplash y Pexels.» la línea «Este video fue hecho con la ayuda de herramientas de IA (voz y edición).» (desde la oración 14).
+- Reel de Instagram (desde la oración 16): sin pregunta gancho. La usuaria revisó los números (1 ene 2027) y no ve que el gancho funcione; usar la misma apertura normal que Facebook (título de apertura) con el botón rosado SÍGUEME de Instagram. Adaptar render_short.py para que `--instagram` ya no muestre el GANCHO.
